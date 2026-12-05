@@ -1,0 +1,154 @@
+{
+  "schema": "bravais-bridge/environment-lock@1",
+  "owner_gap": "G42",
+  "status": "CLOSED_BY_CONTENT_AND_RUNTIME_PINNING",
+  "closure_semantics": "G42 closes identity drift, not model validity: future ReaxFF launches fail before execution unless the production LAMMPS binary and force-field bytes match this lock; historical DFT logs retain only the explicitly pinned software/resource identity and their existing scientific scope.",
+  "observation": {
+    "path": "benchmarks/environment/production-environment-2026-08-03.json",
+    "sha256": "97dd2b6638e67728dd6e897a1d84253e745e305910a97e7437ca663d60080f63"
+  },
+  "analysis_environment": {
+    "implementation": "CPython",
+    "python_major_minor": "3.13",
+    "requirements": {
+      "path": "requirements.txt",
+      "sha256": "0e7e297ba1fb25822d2f39110e6d6d8e62b4d0bbeee63fa243f8d2599c197711"
+    },
+    "packages": {
+      "mpmath": "1.3.0",
+      "numpy": "2.5.1",
+      "scipy": "1.18.0",
+      "sympy": "1.14.0"
+    },
+    "remote_server_python_approved": false
+  },
+  "reaxff": {
+    "name": "ffield.reax.SiOH-npj2023",
+    "repository_file": {
+      "path": "benchmarks/s5/oracle-sources/npj2023_MOESM1.txt",
+      "sha256": "f1603bf25487013141779dac7f83db017c9f8242eb0fa2295a50c74a5a11242f"
+    },
+    "remote_path": "/private-research/bravais-b4/s2/b4/potentials/ffield.reax.SiOH-npj2023",
+    "source_doi": "10.1038/s41524-023-01112-6",
+    "server_manifest": {
+      "path": "benchmarks/_server_archive/SERVER-MANIFEST.json",
+      "sha256": "e145486e08ea8ef7aad6bb9e5b27aa55030629f39f02c5ed54b2bc8c3a48ea4b"
+    }
+  },
+  "lammps": {
+    "production_path": "/private-research/lammps/bin/lmp",
+    "sha256": "b8ad49de7850006b03707461462291575bc6099deb5878116cca1cb2a134126d",
+    "help_header": "Large-scale Atomic/Molecular Massively Parallel Simulator - 22 Jul 2025 - Update 4",
+    "log_header": "LAMMPS (22 Jul 2025 - Update 4)",
+    "required_packages": [
+      "MANYBODY",
+      "QEQ",
+      "REAXFF"
+    ],
+    "required_styles": [
+      "pair_style reaxff",
+      "fix qeq/reaxff"
+    ],
+    "runtime_gate": "tools/environment_lock_lint.py --runtime",
+    "guarded_launcher": "tools/remote_launch_guarded.sh"
+  },
+  "active_identity_records": [
+    {
+      "id": "e2e_v3c_bs13",
+      "path": "benchmarks/e2e/PREREG-V3C-BS13-RELAX.md",
+      "sha256": "ece095806706aa1b6e01b9e729fd8092573b27778714df10b67025143e96c647",
+      "requires": [
+        "lammps",
+        "reaxff"
+      ]
+    },
+    {
+      "id": "m3b_t3_bs13",
+      "path": "benchmarks/s2/m3/PREREG-M3B-T3-BS13.md",
+      "sha256": "8ee53bb123edb18a73d8aec335ce5daa6077f86c71cb70fbc671e87eabf47ba8",
+      "requires": [
+        "lammps",
+        "reaxff"
+      ]
+    },
+    {
+      "id": "b4_t3_basin_v2",
+      "path": "benchmarks/s2/b4/PREREG-B4-T3-BASIN-V2.md",
+      "sha256": "f0c7d54db017506dbb64aaca4531cab9bacf52ca3cca82515a4de5cf34ccb50d",
+      "requires": [
+        "lammps"
+      ]
+    },
+    {
+      "id": "pit9_time_convergence",
+      "path": "benchmarks/p1/PREREG-PIT9-TIME-CONVERGENCE.md",
+      "sha256": "84954caa13c49e8ade6fd11bb1328fc66164a2710772fd3009b26d7f48bdd2d4",
+      "requires": [
+        "lammps"
+      ]
+    },
+    {
+      "id": "g1_strict_look2",
+      "path": "benchmarks/s5/PREREG-G1-STRICT-LOOK2.md",
+      "sha256": "48a3157cb9ca9c9215f7fd4c88f5035eddc08be48ef889c788f8bfc4f6302704",
+      "requires": [
+        "lammps",
+        "reaxff"
+      ]
+    }
+  ],
+  "lammps_log_evidence": [
+    "benchmarks/e2e/e2e_v3c_relax.log",
+    "benchmarks/s2/m3/m3b_t3.log",
+    "benchmarks/p1/pit9_time_v1/d200_s211/run.log"
+  ],
+  "abacus": {
+    "version": "3.10.1",
+    "commit": "4d3cbab",
+    "resource_identity_availability": "REMOTE_HASH_AND_IDENTIFIER_ONLY",
+    "resources": {
+      "Si_ONCV_PBE-1.0.upf": "481a5fae1167fd712d4e8e2e4df33f8bfc1e7d2abbc0565290d39fbba9dccb41",
+      "O_ONCV_PBE-1.0.upf": "8e871106df466470da52be4481695062782fb6c774bfd6079f4a2b1ae49a6139",
+      "Si_gga_8au_100Ry_2s2p1d.orb": "28d0c1c16399423e4c8c1dd1795b707fd467838ac6153162eb9734ab4f3cb8a2",
+      "O_gga_7au_100Ry_2s2p1d.orb": "d92618d1bc3bae683d4240d80d76a6d8e64f11d920e79aec6d816dddad9332f5"
+    },
+    "logs": [
+      {
+        "path": "benchmarks/s6/prod/prod_A/OUT.aSiO2/running_scf.log",
+        "sha256": "31536515db4e9687f89af787ffb79b358aa239ba352d7ee403da5bbfed7cabdb"
+      },
+      {
+        "path": "benchmarks/s6/prod/prod_B/OUT.aSiO2/running_scf.log",
+        "sha256": "0d7bbef8cb2e98dd02cd293f79b7dd9be9a3cc9fc161d4aca7e9bcc8ce60d385"
+      },
+      {
+        "path": "benchmarks/_server_archive/p1/dft_gb/OUT.gb/running_scf.log",
+        "sha256": "ad51c61c7c4eedacc13d590e02f962cb81ce012ca5254709ee8fee2dd075ac89"
+      }
+    ],
+    "structures": [
+      {
+        "path": "benchmarks/s6/prod/prod_A/STRU",
+        "sha256": "5f79e78d4b9bd3d5924d3b87d4df4ae6bdd824f766fc9d87522e11b493bfef1e"
+      },
+      {
+        "path": "benchmarks/s6/prod/prod_B/STRU",
+        "sha256": "fbc35cee1d8eeef3b52d24b517a247eaeda2abf3356dadba5ccba5f413281eff"
+      }
+    ]
+  },
+  "policy": {
+    "future_reaxff_launch_on_identity_mismatch": "FAIL_BEFORE_LAUNCH",
+    "unlocked_analysis_environment": "NON_AUTHORITATIVE",
+    "remote_python_may_run_analysis": false,
+    "missing_abacus_resource_bytes_for_future_rerun": "BLOCK_RERUN_UNTIL_HASH_MATCHED_RESOURCES_ARE_RESTORED"
+  },
+  "nonclaims": {
+    "identity_pin_validates_force_field_physics": false,
+    "identity_pin_validates_dft_functional_accuracy": false,
+    "remote_abacus_resources_are_archived_in_repository": false,
+    "ssh_host_identity_is_out_of_band_verified": false,
+    "all_historical_runners_embedded_environment_identity": false,
+    "second_observation_channel_is_complete": false
+  }
+}

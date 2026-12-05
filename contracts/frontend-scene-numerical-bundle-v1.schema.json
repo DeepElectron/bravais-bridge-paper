@@ -1,0 +1,200 @@
+{
+  "$id": "bravais-bridge/frontend-scene-numerical-bundle-v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "A complete, hash-bound pair of typed numerical outcomes for every canonical frontend Three.js scene.",
+  "properties": {
+    "bundles": {
+      "items": {
+        "$ref": "#/$defs/bundle"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "required_outcomes": {
+      "const": [
+        "full_scene_mlip_static",
+        "local_vasp_coupons"
+      ]
+    },
+    "scene_inventory_glob": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "schema": {
+      "const": "bravais-bridge/frontend-scene-numerical-bundle-index@1"
+    }
+  },
+  "required": [
+    "schema",
+    "scene_inventory_glob",
+    "required_outcomes",
+    "bundles"
+  ],
+  "title": "Frontend scene numerical bundle index v1",
+  "type": "object",
+  "$defs": {
+    "artifact": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "role": {
+          "$ref": "#/$defs/stableId"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "role"
+      ],
+      "type": "object"
+    },
+    "atomMapping": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "ledger": {
+              "additionalProperties": false,
+              "properties": {
+                "ledger_schema": {"const": "bravais-bridge/csg-atom-lineage-ledger@1"},
+                "mapping_id": {"$ref": "#/$defs/stableId"},
+                "path": {"type": "string", "minLength": 1},
+                "sha256": {"$ref": "#/$defs/sha256"}
+              },
+              "required": ["path", "sha256", "ledger_schema", "mapping_id"],
+              "type": "object"
+            },
+            "status": {"const": "MAPPED"}
+          },
+          "required": ["status", "ledger"],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "artifacts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/artifact"}},
+            "code": {"enum": ["BLOCKED_NO_ATOM_MAPPING", "MAPPED_LEGACY_ORDER_BOUND"]},
+            "status": {"enum": ["BLOCKED", "LEGACY_MAPPED"]},
+            "summary": {"type": "string", "minLength": 1}
+          },
+          "required": ["status", "code", "summary", "artifacts"],
+          "type": "object"
+        }
+      ]
+    },
+    "bundle": {
+      "additionalProperties": false,
+      "properties": {
+        "atom_mapping": {
+          "$ref": "#/$defs/atomMapping"
+        },
+        "bundle_id": {
+          "$ref": "#/$defs/stableId"
+        },
+        "outcomes": {
+          "additionalProperties": false,
+          "properties": {
+            "full_scene_mlip_static": {
+              "$ref": "#/$defs/outcome"
+            },
+            "local_vasp_coupons": {
+              "$ref": "#/$defs/outcome"
+            }
+          },
+          "required": [
+            "full_scene_mlip_static",
+            "local_vasp_coupons"
+          ],
+          "type": "object"
+        },
+        "scene": {
+          "$ref": "#/$defs/scene"
+        }
+      },
+      "required": [
+        "atom_mapping",
+        "bundle_id",
+        "scene",
+        "outcomes"
+      ],
+      "type": "object"
+    },
+    "outcome": {
+      "additionalProperties": false,
+      "properties": {
+        "artifacts": {
+          "items": {
+            "$ref": "#/$defs/artifact"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "code": {
+          "pattern": "^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+$",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "VALID",
+            "NO_GO",
+            "BLOCKED"
+          ]
+        },
+        "summary": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "code",
+        "summary",
+        "artifacts"
+      ],
+      "type": "object"
+    },
+    "scene": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "scene_id": {
+          "$ref": "#/$defs/stableId"
+        },
+        "scene_schema": {
+          "enum": [
+            "bravais-bridge/threejs-semiconductor-scene@1",
+            "bravais-bridge/threejs-semiconductor-scene@2"
+          ]
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "scene_id",
+        "scene_schema"
+      ],
+      "type": "object"
+    },
+    "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "stableId": {
+      "pattern": "^[a-z][a-z0-9]*(?:[-_][a-z0-9]+)*$",
+      "type": "string"
+    }
+  }
+}

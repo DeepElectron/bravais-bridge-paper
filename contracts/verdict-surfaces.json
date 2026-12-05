@@ -1,0 +1,1708 @@
+{
+  "schema": "bravais-bridge/verdict-surfaces@1",
+  "note": "G08 全仓裁决表面清单。artifact policy 是穷举白名单：任何带 verdict/decision/acceptance/outcome/disposition 字段或受监控旧 token 的新 JSON 都须先登记；fields 可用字段名或 $.path 精确区分同名嵌套字段。producer policy 同理覆盖所有会写裁决字段的 Python；受控豁免仅限不可消费原始审计、负例或控制面。",
+  "candidate_field_names": [
+    "verdict",
+    "verdict_type",
+    "overall_verdict_type",
+    "statistical_verdict",
+    "structural_verdict",
+    "acceptance",
+    "decision",
+    "outcome",
+    "audit_disposition",
+    "sample_disposition"
+  ],
+  "artifact_policies": [
+    {
+      "id": "g1-acceptance",
+      "schema": "bravais-bridge/g1-acceptance-result@1",
+      "mode": "ACTIVE",
+      "fields": {
+        "overall_verdict_type": "endpoint",
+        "verdict_type": "endpoint",
+        "statistical_verdict": "statistical_raw_with_typed_sibling",
+        "legacy_statistical_overall": "statistical_raw_with_typed_sibling",
+        "reason": "sample_disposition"
+      }
+    },
+    {
+      "id": "official-values",
+      "schema": "bravais-bridge/official-values@1",
+      "mode": "ACTIVE",
+      "fields": {
+        "verdict_type": "endpoint",
+        "statistical_verdict": "statistical_raw_with_typed_sibling",
+        "$.values.density_confirmation.machine.retirement_decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "manifest-active-v5",
+      "paths": ["benchmarks/e2e/trust-manifest-pilot-v5.json"],
+      "mode": "ACTIVE",
+      "fields": {
+        "acceptance": "manifest_acceptance",
+        "verdict": "manifest_slot",
+        "user_acceptance": "artifact_reference_list"
+      }
+    },
+    {
+      "id": "manifest-v4-history",
+      "paths": ["benchmarks/e2e/trust-manifest-pilot-v4.json"],
+      "mode": "HISTORICAL_NONCONSUMABLE",
+      "fields": {
+        "acceptance": "manifest_acceptance",
+        "verdict": "manifest_slot",
+        "user_acceptance": "artifact_reference_list"
+      }
+    },
+    {
+      "id": "manifest-v2-v3-history",
+      "paths": [
+        "benchmarks/e2e/trust-manifest-pilot-v2.json",
+        "benchmarks/e2e/trust-manifest-pilot-v3.json"
+      ],
+      "mode": "HISTORICAL_NONCONSUMABLE",
+      "fields": {
+        "acceptance": "manifest_acceptance",
+        "verdict": "legacy_manifest_slot",
+        "user_acceptance": "artifact_reference_list"
+      }
+    },
+    {
+      "id": "manifest-v1-history",
+      "paths": ["benchmarks/e2e/trust-manifest-pilot.json"],
+      "mode": "HISTORICAL_NONCONSUMABLE",
+      "fields": {"verdict": "legacy_v1_manifest"}
+    },
+    {
+      "id": "deliverable-legacy-manifest",
+      "schema": "bravais-bridge/trust-manifest@0.1",
+      "mode": "LEGACY_NONCONSUMABLE",
+      "fields": {"verdict": "legacy_manifest_label"}
+    },
+    {
+      "id": "m3b-structural",
+      "schema": "bravais-bridge/m3b-t3-verdict@1",
+      "mode": "ACTIVE",
+      "fields": {
+        "verdict": "structural_gate",
+        "structural_verdict": "structural_gate"
+      }
+    },
+    {
+      "id": "e2e-v3-structural",
+      "paths": [
+        "benchmarks/e2e/e2e_v3_verdict.json",
+        "benchmarks/e2e/e2e_v3c_verdict.json",
+        "benchmarks/e2e/e2e_v3c_relax_structural.json"
+      ],
+      "mode": "FROZEN_ACTIVE_MEASUREMENT",
+      "fields": {
+        "c1": "structural_gate",
+        "c3": "structural_gate",
+        "c4": "structural_gate"
+      },
+      "required_fields": ["c1", "c3", "c4"]
+    },
+    {
+      "id": "minimization-audit",
+      "schema": "bravais-bridge/minimization-audit@1",
+      "mode": "ACTIVE_VALIDITY_GATE",
+      "fields": {"verdict": "numerical_gate"}
+    },
+    {
+      "id": "g52-intercalibration-frozen-case",
+      "schema": "bravais-bridge/g52-intercalibration-case@1",
+      "mode": "FROZEN_RAW_NUMERICAL_DIAGNOSTIC",
+      "fields": {
+        "$.measurement.stop": "g52_stop"
+      }
+    },
+    {
+      "id": "g52-intercalibration-adapted-case",
+      "schema": "bravais-bridge/g52-intercalibration-adapted-case@1",
+      "mode": "POST_DATA_DIAGNOSTIC_NONCONFIRMATORY_NONCONSUMABLE",
+      "fields": {
+        "$.frozen_measurement.stop": "g52_stop",
+        "$.measurement.stop": "g52_stop"
+      }
+    },
+    {
+      "id": "g52-intercalibration-response",
+      "schema": "bravais-bridge/g52-intercalibration-response@1",
+      "mode": "POST_DATA_RESPONSE_INVALID_FAIL_CLOSED",
+      "fields": {
+        "$.analysis.intercalibration_state": "g52_intercalibration_state"
+      },
+      "required_fields": ["analysis"]
+    },
+    {
+      "id": "reaxff-control-policy",
+      "schema": "bravais-bridge/reaxff-control-policy@1",
+      "mode": "ACTIVE_FAIL_CLOSED_PREREQUISITE",
+      "fields": {
+        "$.decision": "artifact_reference_object",
+        "$.historical_disposition": "object_container",
+        "$.historical_disposition.e2e_v3c": "prose",
+        "$.historical_disposition.m3b_t3": "prose",
+        "$.independent_engine_boundary_confirmation.verdict_type": "endpoint",
+        "$.independent_engine_boundary_confirmation.candidate_decision": "prose"
+      },
+      "required_fields": ["decision", "historical_disposition"]
+    },
+    {
+      "id": "g62-reaxff-continuity-v1-plan",
+      "schema": "bravais-bridge/g62-reaxff-continuity-plan@1",
+      "mode": "FROZEN_PRERESPONSE_NONLAUNCHABLE",
+      "fields": {
+        "$.decision_mapping.continuity_failure.verdict_type": "endpoint",
+        "$.decision_mapping.continuity_failure.candidate_decision": "prose",
+        "$.decision_mapping.perturbation_failure.verdict_type": "endpoint",
+        "$.decision_mapping.perturbation_failure.candidate_decision": "prose",
+        "$.decision_mapping.all_local_gates_pass.verdict_type": "endpoint",
+        "$.decision_mapping.all_local_gates_pass.candidate_decision": "prose"
+      }
+    },
+    {
+      "id": "g62-reaxff-continuity-v1-response",
+      "schema": "bravais-bridge/g62-reaxff-continuity-response@1",
+      "mode": "ACTIVE_NONCONSUMABLE_LOCAL_CONFIRMATION",
+      "fields": {
+        "$.verdict_type": "endpoint",
+        "$.candidate_decision": "prose"
+      },
+      "required_fields": ["verdict_type", "candidate_decision"]
+    },
+    {
+      "id": "g62-jaxmd-reaxff-independent-v1-plan",
+      "schema": "bravais-bridge/g62-jaxmd-reaxff-independent-plan@1",
+      "mode": "FROZEN_PRERESPONSE_INDEPENDENT_ENGINE_NONLAUNCHABLE",
+      "fields": {
+        "$.decision_mapping.any_numeric_gate_fails.verdict_type": "endpoint",
+        "$.decision_mapping.any_numeric_gate_fails.candidate_decision": "prose",
+        "$.decision_mapping.all_numeric_gates_pass.verdict_type": "endpoint",
+        "$.decision_mapping.all_numeric_gates_pass.candidate_decision": "prose"
+      }
+    },
+    {
+      "id": "g62-jaxmd-reaxff-independent-v1-response",
+      "schema": "bravais-bridge/g62-jaxmd-reaxff-independent-response@1",
+      "mode": "ACTIVE_NONCONSUMABLE_INDEPENDENT_ENGINE_BOUNDARY_CONFIRMATION",
+      "fields": {
+        "$.verdict_type": "endpoint",
+        "$.candidate_decision": "prose"
+      },
+      "required_fields": ["verdict_type", "candidate_decision"]
+    },
+    {
+      "id": "g62-production-linux-equivalence-v1-run-spec",
+      "schema": "bravais-bridge/g62-production-linux-equivalence-run-spec@1",
+      "mode": "FROZEN_PRERESPONSE_ZERO_ACTION_RUN_SPEC",
+      "fields": {
+        "$.decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "g62-production-linux-equivalence-v1-plan",
+      "schema": "bravais-bridge/g62-production-linux-equivalence-plan@1",
+      "mode": "FROZEN_PRERESPONSE_REMOTE_UNAUTHORIZED",
+      "fields": {
+        "$.decision_mapping.valid_raw_original_gate_failure.verdict_type": "endpoint",
+        "$.decision_mapping.valid_raw_original_gate_failure.candidate_decision": "prose",
+        "$.decision_mapping.valid_raw_equivalence_gate_failure.verdict_type": "endpoint",
+        "$.decision_mapping.valid_raw_equivalence_gate_failure.candidate_decision": "prose",
+        "$.decision_mapping.all_valid_raw_gates_pass.verdict_type": "endpoint",
+        "$.decision_mapping.all_valid_raw_gates_pass.candidate_decision": "prose"
+      }
+    },
+    {
+      "id": "future-protocol-freezes",
+      "schema": "bravais-bridge/future-protocol-freezes@1",
+      "mode": "CONTROL_PLANE_ZERO_ACTION_FREEZE_REGISTRY",
+      "fields": {
+        "$.freezes[0].decision": "artifact_reference_object",
+        "$.freezes[1].decision": "artifact_reference_object",
+        "$.freezes[1].launcher_safety_amendment_v2_1.decision": "artifact_reference_object",
+        "$.freezes[1].promotion_compatibility.safety_decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "grace-e2e-v1-smoke-launcher-safety-amendment-v2-decision",
+      "schema": "bravais-bridge/grace-e2e-v1-smoke-launcher-safety-amendment-v2-decision@1",
+      "mode": "FROZEN_STRICT_PRIOR_ZERO_ACTION_REJECTED_V2_SAFETY_DECISION",
+      "fields": {
+        "$.historical_baselines.smoke_protocol_decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "grace-e2e-v1-smoke-launcher-safety-corrective-amendment-v2.1-decision",
+      "schema": "bravais-bridge/grace-e2e-v1-smoke-launcher-safety-corrective-amendment-v2.1-decision@1",
+      "mode": "FROZEN_STRICT_PRIOR_ZERO_ACTION_DIRECT_LAUNCHER_V2_1_CORRECTIVE_DECISION",
+      "fields": {
+        "$.frozen_baselines.smoke_protocol_decision": "artifact_reference_object",
+        "$.frozen_baselines.launcher_safety_v2_decision": "artifact_reference_object",
+        "$.frozen_baselines.launcher_safety_v2_implementation.disposition": "prose",
+        "$.corrective_finding.decision": "prose"
+      }
+    },
+    {
+      "id": "g62-dft-quartz-anchor-v1-plan",
+      "schema": "bravais-bridge/g62-dft-quartz-anchor-plan@1",
+      "mode": "FROZEN_PRERESPONSE_NONLAUNCHABLE",
+      "fields": {
+        "$.decision_mapping.runtime_or_scf_failure.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.runtime_or_scf_failure.candidate_decision": "prose",
+        "$.decision_mapping.uninformative_dft_response.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.uninformative_dft_response.candidate_decision": "prose",
+        "$.decision_mapping.regularization_or_nondegradation_failure.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.regularization_or_nondegradation_failure.candidate_decision": "prose",
+        "$.decision_mapping.all_local_gates_pass.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.all_local_gates_pass.candidate_decision": "prose"
+      }
+    },
+    {
+      "id": "g62-dft-quartz-anchor-v1-retirement",
+      "schema": "bravais-bridge/g62-dft-quartz-anchor-retirement@1",
+      "mode": "ZERO_RESPONSE_RUNTIME_RETIREMENT",
+      "fields": {
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "g62-dft-quartz-anchor-v2-plan",
+      "schema": "bravais-bridge/g62-dft-quartz-anchor-plan@2",
+      "mode": "FROZEN_PRERESPONSE_NONLAUNCHABLE",
+      "fields": {
+        "$.decision_mapping.runtime_or_scf_failure.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.runtime_or_scf_failure.candidate_decision": "prose",
+        "$.decision_mapping.uninformative_dft_response.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.uninformative_dft_response.candidate_decision": "prose",
+        "$.decision_mapping.regularization_or_nondegradation_failure.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.regularization_or_nondegradation_failure.candidate_decision": "prose",
+        "$.decision_mapping.all_local_gates_pass.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.all_local_gates_pass.candidate_decision": "prose"
+      }
+    },
+    {
+      "id": "g62-dft-quartz-anchor-v2-retirement",
+      "schema": "bravais-bridge/g62-dft-quartz-anchor-retirement@2",
+      "mode": "NO_PERSISTED_RESPONSE_EXECUTION_RETIREMENT",
+      "fields": {
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "g62-dft-quartz-anchor-v3-plan",
+      "schema": "bravais-bridge/g62-dft-quartz-anchor-plan@3",
+      "mode": "FROZEN_DURABLE_PRERESPONSE_NONLAUNCHABLE",
+      "fields": {
+        "$.decision_mapping.runtime_or_scf_failure.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.runtime_or_scf_failure.candidate_decision": "prose",
+        "$.decision_mapping.uninformative_dft_response.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.uninformative_dft_response.candidate_decision": "prose",
+        "$.decision_mapping.regularization_or_nondegradation_failure.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.regularization_or_nondegradation_failure.candidate_decision": "prose",
+        "$.decision_mapping.all_local_gates_pass.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.decision_mapping.all_local_gates_pass.candidate_decision": "prose"
+      }
+    },
+    {
+      "id": "g62-dft-quartz-anchor-v3-response",
+      "schema": "bravais-bridge/g62-dft-quartz-anchor-response@3",
+      "mode": "ACTIVE_NONCONSUMABLE_LOCAL_DFT_CONFIRMATION",
+      "fields": {
+        "$.verdict_type": "g62_dft_anchor_verdict_type",
+        "$.candidate_decision": "prose"
+      },
+      "required_fields": ["verdict_type", "candidate_decision"]
+    },
+    {
+      "id": "g62-dft-quartz-anchor-v3-resume-audit",
+      "schema": "bravais-bridge/g62-dft-quartz-anchor-resume-audit@1",
+      "mode": "POST_DATA_CONTROL_PLANE_NONCONSUMABLE",
+      "fields": {
+        "$.scientific_numeric_values_used_for_resume_decision": "boolean_nonclaim",
+        "$.decision": "object_container",
+        "$.decision.verdict": "prose"
+      }
+    },
+    {
+      "id": "e2e-launch",
+      "paths": [
+        "benchmarks/e2e/e2e_v3c_relax_launch.json",
+        "benchmarks/s2/m3/m3b_t3_launch.json"
+      ],
+      "mode": "ACTIVE_VALIDITY_GATE",
+      "fields": {
+        "$.status": "launch_outcome",
+        "$.outcome": "launch_outcome",
+        "$.construction_gate.status": "prose"
+      }
+    },
+    {
+      "id": "pit9-launch",
+      "paths": ["benchmarks/p1/pit9_time_launch.json"],
+      "mode": "FROZEN_ACTIVE_LAUNCH",
+      "fields": {
+        "$.status": "prose",
+        "$.outcome": "pit9",
+        "$.construction_gate.status": "prose"
+      }
+    },
+    {
+      "id": "star5-dft-launch",
+      "paths": ["benchmarks/p1/star5_dft_spacing_launch.json"],
+      "mode": "FROZEN_FUTURE_LAUNCH_AWAITING_USER",
+      "fields": {
+        "$.status": "prose",
+        "$.construction_gate.status": "prose",
+        "$.smoke_evidence.status": "prose",
+        "$.authorization_gate.status": "prose",
+        "$.cost_budget.overrun_verdict_type": "star5_verdict_type"
+      }
+    },
+    {
+      "id": "pit9-m3-time-launch",
+      "paths": [
+        "benchmarks/s2/m3/pit9_m3_time_launch.json"
+      ],
+      "mode": "FROZEN_FUTURE_LAUNCH_AWAITING_USER",
+      "fields": {
+        "$.status": "prose",
+        "$.construction_gate.status": "prose",
+        "$.smoke_evidence.status": "prose",
+        "$.authorization_gate.status": "prose",
+        "$.cost_budget.overrun_verdict_type": "pit9_m3_verdict_type"
+      }
+    },
+    {
+      "id": "g1-look2-launch",
+      "paths": ["benchmarks/s5/g1_strict_look2_launch.json"],
+      "mode": "RETIRED_NEVER_RUN_LAUNCH_ARCHIVE",
+      "fields": {
+        "$.status": "prose",
+        "$.outcome": "prose",
+        "$.authorization_gate.status": "prose",
+        "$.construction_gate.status": "prose",
+        "$.cost_budget.overrun_verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "g1-look2-workflow-pin-reattestation",
+      "schema": "bravais-bridge/retired-dependency-reattestation@1",
+      "mode": "POST_RETIREMENT_CONTROL_PLANE_AUDIT_NONCONSUMABLE",
+      "fields": {
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "launch-workflow-control",
+      "paths": ["contracts/launch-workflow.json"],
+      "mode": "CONTROL_PLANE_G17_G19",
+      "fields": {
+        "$.retired_jobs[0].budget.overrun_verdict_type": "endpoint",
+        "$.active_jobs[0].budget.overrun_verdict_type": "star5_verdict_type",
+        "$.active_jobs[1].budget.overrun_verdict_type": "pit9_m3_verdict_type"
+      }
+    },
+    {
+      "id": "g1-look2-retirement",
+      "schema": "bravais-bridge/g1-look2-retirement@1",
+      "mode": "ZERO_RESPONSE_REPORT_ONLY_LIFECYCLE",
+      "fields": {
+        "$.density_report.statistical_verdict": "statistical_raw_with_typed_sibling",
+        "$.density_report.verdict_type": "endpoint",
+        "$.density_report.consumption": "prose",
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "terminal-reidentification-result",
+      "schema": "bravais-bridge/terminal-reidentification@1",
+      "mode": "POST_DATA_DIAGNOSTIC_FAIL_CLOSED",
+      "fields": {
+        "$.frame_integrity.numerical_convergence_verdict": "manifest_slot",
+        "$.beam_reidentification.no_new_grain_boundary_verdict": "manifest_slot",
+        "$.shell_reidentification.shell_phase_verdict": "manifest_slot"
+      }
+    },
+    {
+      "id": "g47-zone-domain-coverage-result",
+      "schema": "bravais-bridge/g47-zone-domain-coverage@1",
+      "mode": "POST_DATA_DIAGNOSTIC_FAIL_CLOSED",
+      "fields": {
+        "$.verdict": "manifest_slot",
+        "$.core_domain_measurability.empty_population_verdict": "manifest_slot",
+        "$.scope.physical_subsurface_acceptance": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "g47-zone-domain-control",
+      "paths": [
+        "contracts/zone-domain-coverage.json",
+        "contracts/active-zone-partition.json"
+      ],
+      "mode": "CONTROL_PLANE_G47",
+      "fields": {
+        "$.evidence.required_verdict": "manifest_slot",
+        "$.empty_core_policy.empty_population_verdict": "manifest_slot",
+        "$.domain_coverage.thin_component_rule.empty_core_verdict": "manifest_slot"
+      }
+    },
+    {
+      "id": "g47-supersession-reattestation",
+      "schema": "bravais-bridge/g47-supersession-reattestation@1",
+      "mode": "POST_DATA_CONTROL_PLANE_AUDIT_NONCONSUMABLE",
+      "fields": {
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "terminal-reidentification-control",
+      "paths": [
+        "contracts/terminal-reidentification-policy.json",
+        "contracts/active-terminal-reidentification.json"
+      ],
+      "mode": "CONTROL_PLANE_G15",
+      "fields": {
+        "$.classifiers.silica_phase.required_current_verdict": "manifest_slot",
+        "$.frame_validity_gate.current_audit_verdict": "numerical_gate",
+        "$.frame_validity_gate.current_typed_projection": "manifest_slot",
+        "$.current_frame_verdict": "manifest_slot",
+        "$.current_shell_phase_verdict": "manifest_slot"
+      }
+    },
+    {
+      "id": "assembly-transfer",
+      "paths": ["contracts/assembly-transfer.json"],
+      "mode": "ACTIVE",
+      "fields": {
+        "required_verdict": "structural_gate",
+        "observed_verdict": "assembly_observation",
+        "combined_verdict": "audit_recompute",
+        "cross_condition_max_acceptance": "manifest_acceptance",
+        "invalid_numerical_max_acceptance": "manifest_acceptance",
+        "physical_acceptance": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "physical-acceptance-nonclaim",
+      "paths": [
+        "contracts/interaction-matrix.json",
+        "contracts/texture-domain.json"
+      ],
+      "mode": "ACTIVE_NONCLAIM",
+      "fields": {"physical_acceptance": "boolean_nonclaim"}
+    },
+    {
+      "id": "stopping-rule-verdict-references",
+      "paths": ["contracts/stopping-rules.json"],
+      "mode": "FROZEN_CONTRACT_REFERENCES",
+      "fields": {
+        "verdict": "artifact_reference_object",
+        "$.sequential_look_plans.density_g_cm3.status.retirement_decision": "artifact_reference_object",
+        "$.power_cost_gate.applied.density_g_cm3.retirement_decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "g23-oo-estimator-upgrade-audit",
+      "paths": ["benchmarks/s5/g23-oo-estimator-upgrade.json"],
+      "mode": "RETROSPECTIVE_METHOD_AUDIT_NONCONSUMABLE",
+      "fields": {
+        "$.held_out_replay.statistical_verdict": "statistical_raw_with_typed_sibling",
+        "$.held_out_replay.verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "g23-power-cost-control",
+      "paths": ["contracts/power-cost-gate.json"],
+      "mode": "CONTROL_PLANE_FAIL_CLOSED",
+      "fields": {
+        "$.endpoints.oo_first_peak_A.disposition": "object_container",
+        "$.endpoints.density_g_cm3.retirement.decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "g53-rate-trend-retrospective-audit",
+      "schema": "bravais-bridge/g53-rate-trend-audit@1",
+      "mode": "RETROSPECTIVE_METHOD_AUDIT_NONCONSUMABLE",
+      "fields": {
+        "$.claim_disposition": "object_container",
+        "$.statistics.small_ring_3plus4_count.equivalence_verdict": "prose",
+        "$.statistics.ring_5to7_fraction.equivalence_verdict": "prose"
+      }
+    },
+    {
+      "id": "g53-rate-trend-claim-policy",
+      "schema": "bravais-bridge/rate-trend-claims@1",
+      "mode": "ACTIVE_FAIL_CLOSED_NONCONSUMABLE_POLICY",
+      "fields": {
+        "$.expected_result.small_ring_3plus4_count.equivalence_verdict": "prose",
+        "$.expected_result.ring_5to7_fraction.equivalence_verdict": "prose",
+        "$.expected_result.claim_disposition": "prose"
+      }
+    },
+    {
+      "id": "g27-joint-power-admission",
+      "schema": "bravais-bridge/g27-joint-power@1",
+      "mode": "ACTIVE_FAILSAFE_POWER_ADMISSION",
+      "fields": {
+        "$.plan_inventory[0].source_verdict": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "verdict-backfill-lifecycle",
+      "paths": ["contracts/verdict-backfill.json"],
+      "mode": "ACTIVE_TYPED_BACKFILL_LIFECYCLE",
+      "fields": {
+        "$.backfill[6].retirement_decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "manifest-schema-control",
+      "paths": ["contracts/trust-manifest-v2.schema.json"],
+      "mode": "CONTROL_PLANE_SCHEMA",
+      "fields": {
+        "acceptance": "schema_node",
+        "verdict": "schema_node",
+        "user_acceptance": "schema_node"
+      }
+    },
+    {
+      "id": "artifact-identity-enforcement",
+      "schema": "bravais-bridge/artifact-identity@1",
+      "mode": "ACTIVE_CONTRACT",
+      "fields": {"unregistered_duplicate_action": "enforcement_action"}
+    },
+    {
+      "id": "shell-domain-contract",
+      "paths": ["contracts/shell-domain.json"],
+      "mode": "ACTIVE",
+      "fields": {
+        "required_acceptance": "manifest_acceptance",
+        "required_slot_verdict": "manifest_slot",
+        "active_shell_acceptance": "manifest_acceptance"
+      }
+    },
+    {
+      "id": "shell-domain-result",
+      "paths": ["benchmarks/e2e/shell_measurability.json"],
+      "mode": "ACTIVE",
+      "fields": {"verdict": "endpoint"}
+    },
+    {
+      "id": "shell-region-audit",
+      "schema": "bravais-bridge/g50-shell-region-audit@1",
+      "mode": "ACTIVE",
+      "fields": {
+        "domain_verdict": "object_container",
+        "verdict": "numerical_gate",
+        "active_shell_acceptance": "manifest_acceptance"
+      }
+    },
+    {
+      "id": "b4-basin-v2",
+      "schema": "bravais-bridge/b4-t3-basin-v2@1",
+      "mode": "ACTIVE",
+      "fields": {"verdict": "b4_basin"}
+    },
+    {
+      "id": "b4-domain-reference",
+      "schema": "bravais-bridge/b4-t3-basin-domain@1",
+      "mode": "ACTIVE_CONTRACT",
+      "fields": {"verdict": "artifact_reference"}
+    },
+    {
+      "id": "g60-plan-reference",
+      "schema": "bravais-bridge/g60-si-sw-plan@1",
+      "mode": "FROZEN_PLAN",
+      "fields": {"verdict": "artifact_reference"}
+    },
+    {
+      "id": "g60-v2-plan",
+      "schema": "bravais-bridge/g60-eos-v2-plan@1",
+      "mode": "FROZEN_FUTURE",
+      "fields": {
+        "all_within": "g60_v2_estimator",
+        "all_outside": "g60_v2_estimator",
+        "cross_boundary": "g60_v2_estimator"
+      }
+    },
+    {
+      "id": "star5-dft-plan",
+      "schema": "bravais-bridge/star5-dft-spacing-plan@1",
+      "mode": "FROZEN_FUTURE_AWAITING_USER_AUTHORIZATION",
+      "fields": {
+        "$.decision": "object_container",
+        "$.decision.mapping.complete_valid_and_both_spacing_gates_pass.outcome": "star5_dft",
+        "$.decision.mapping.complete_valid_and_both_spacing_gates_pass.verdict_type": "star5_verdict_type",
+        "$.decision.mapping.complete_valid_but_any_spacing_gate_fails.outcome": "star5_dft",
+        "$.decision.mapping.complete_valid_but_any_spacing_gate_fails.verdict_type": "star5_verdict_type",
+        "$.decision.mapping.any_sw_or_scf_not_converged.outcome": "star5_dft",
+        "$.decision.mapping.any_sw_or_scf_not_converged.verdict_type": "star5_verdict_type",
+        "$.decision.mapping.paired_bulk_energy_per_atom_drift_above_gate.outcome": "star5_dft",
+        "$.decision.mapping.paired_bulk_energy_per_atom_drift_above_gate.verdict_type": "star5_verdict_type",
+        "$.decision.mapping.identity_or_frozen_input_mismatch.outcome": "star5_dft",
+        "$.decision.mapping.identity_or_frozen_input_mismatch.verdict_type": "star5_verdict_type",
+        "$.decision.mapping.missing_or_duplicate_case.outcome": "star5_dft",
+        "$.decision.mapping.missing_or_duplicate_case.verdict_type": "star5_verdict_type",
+        "$.budget.overrun_outcome": "star5_dft"
+      }
+    },
+    {
+      "id": "pit9-m3-time-plan-and-results",
+      "schemas": [
+        "bravais-bridge/pit9-m3-time-plan@1",
+        "bravais-bridge/pit9-m3-time-convergence@1",
+        "bravais-bridge/pit9-m3-time-crosscheck@1",
+        "bravais-bridge/pit9-m3-time-implementation-agreement@1",
+        "bravais-bridge/pit9-m3-time-smoke@1"
+      ],
+      "mode": "FROZEN_FUTURE_AWAITING_USER_AUTHORIZATION",
+      "fields": {
+        "decision": "object_container",
+        "outcome": "pit9_m3",
+        "verdict": "pit9_m3",
+        "verdict_type": "pit9_m3_verdict_type",
+        "structure_verdict": "pit9_m3",
+        "numerical_verdict": "pit9_m3"
+      }
+    },
+    {
+      "id": "pit9-m3-construction",
+      "schema": "bravais-bridge/pit9-m3-construction@1",
+      "mode": "FROZEN_CONSTRUCTION_DIAGNOSTIC",
+      "fields": {
+        "$.metrics.orientation_gate.verdict": "construction_diagnostic",
+        "$.metrics.neutral_surface_gate.verdict": "construction_diagnostic",
+        "$.metrics.surface_facet_gate.verdict": "construction_diagnostic"
+      }
+    },
+    {
+      "id": "g60-si-sw",
+      "schema": "bravais-bridge/g60-si-sw-verdict@1",
+      "mode": "ACTIVE_NONCONSUMABLE",
+      "fields": {"verdict": "g60_route"}
+    },
+    {
+      "id": "g60-sige-legacy-schema",
+      "paths": ["benchmarks/mlip/g60_sige_verdict.json"],
+      "mode": "ACTIVE_NONCONSUMABLE",
+      "fields": {"verdict": "g60_route"}
+    },
+    {
+      "id": "g60-estimator-audit",
+      "schema": "bravais-bridge/g60-eos-estimator-audit@1",
+      "mode": "POST_DATA_DIAGNOSTIC",
+      "fields": {
+        "audit_disposition": "endpoint",
+        "primary_mace_verdict": "artifact_reference_object",
+        "primary_si_sw_verdict": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "pit9-main",
+      "schemas": [
+        "bravais-bridge/pit9-time-convergence@1",
+        "bravais-bridge/pit9-time-crosscheck@1",
+        "bravais-bridge/pit9-time-implementation-agreement@1",
+        "bravais-bridge/pit9-smoke-audit@1"
+      ],
+      "mode": "ACTIVE",
+      "fields": {
+        "decision": "object_container",
+        "verdict": "pit9"
+      }
+    },
+    {
+      "id": "g05-skill",
+      "paths": ["benchmarks/p1/g05_partial_corr.json"],
+      "mode": "ACTIVE_SCOPE_LIMITED",
+      "fields": {"verdict": "g05_skill"}
+    },
+    {
+      "id": "g06-cluster",
+      "schema": "bravais-bridge/g06-cluster-contrast@1",
+      "mode": "AUDIT_REPLAY",
+      "fields": {
+        "verdict": "g06_cluster",
+        "audit_verdict": "g06_audit"
+      }
+    },
+    {
+      "id": "g06-dyadic-area",
+      "schema": "bravais-bridge/g06-dyadic-area@1",
+      "mode": "AUDIT_REPLAY",
+      "fields": {
+        "decision": "object_container",
+        "audit_verdict": "g06_audit"
+      }
+    },
+    {
+      "id": "g34-prereg-amendment-audit",
+      "schema": "bravais-bridge/g34-prereg-amendment-audit@1",
+      "mode": "AUDIT_REPLAY_NONCONSUMABLE",
+      "fields": {
+        "$.inputs.confirmation_verdict": "artifact_reference_object",
+        "decision": "object_container",
+        "statistical_verdict": "statistical_raw_with_typed_sibling",
+        "verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "g06-negative-fixture",
+      "schema": "bravais-bridge/g06-cluster-negative@1",
+      "mode": "NEGATIVE_FIXTURE",
+      "fields": {"verdict": "g06_cluster"}
+    },
+    {
+      "id": "g06-dyadic-negative-fixture",
+      "schema": "bravais-bridge/g06-dyadic-area-negative@1",
+      "mode": "NEGATIVE_FIXTURE",
+      "fields": {"expected_decision": "g06_audit"}
+    },
+    {
+      "id": "sigma5-model-bias",
+      "paths": ["benchmarks/p1/sigma5_sw_vs_lit.json"],
+      "mode": "ACTIVE_SCOPE_LIMITED",
+      "fields": {"verdict": "model_bias"}
+    },
+    {
+      "id": "material-coverage",
+      "schema": "bravais-bridge/material-coverage@2",
+      "mode": "ACTIVE_CONTRACT",
+      "fields": {
+        "verdict": "endpoint",
+        "primary_confirmatory_verdict": "g60_route"
+      }
+    },
+    {
+      "id": "ring-diversity-plan",
+      "schema": "bravais-bridge/ring-diversity-v2-plan@1",
+      "mode": "FROZEN_FUTURE",
+      "fields": {"historical_verdict": "endpoint"}
+    },
+    {
+      "id": "retired-criteria",
+      "schema": "bravais-bridge/retired-criteria@1",
+      "mode": "ACTIVE_CONTRACT",
+      "fields": {
+        "required_acceptance": "manifest_acceptance",
+        "required_verdict": "e2e_control",
+        "required_slot_verdict": "manifest_slot"
+      }
+    },
+    {
+      "id": "g4-audit-history",
+      "schema": "bravais-bridge/g4-audit-result@1",
+      "mode": "AUDIT_REPLAY",
+      "fields": {
+        "verdict": "route_gate",
+        "overall": "route_gate",
+        "legacy_overall": "route_gate"
+      }
+    },
+    {
+      "id": "g4-legacy-results",
+      "paths": [
+        "benchmarks/s5/g4-results.json",
+        "benchmarks/s5/g4-uniform-results.json",
+        "benchmarks/s5/g4-final-results.json"
+      ],
+      "mode": "HISTORICAL_REPLAY",
+      "fields": {
+        "verdict": "route_gate",
+        "overall": "route_gate"
+      }
+    },
+    {
+      "id": "g09-20260720-closure-audit",
+      "paths": ["methodology/audits/g09-legacy-20260720-nonexempt.json"],
+      "mode": "AUDIT_REPLAY_NONCONSUMABLE",
+      "fields": {
+        "$.measurements.historical_report.historical_uniform.overall": "route_gate",
+        "$.measurements.historical_report.current_g4_boundary.overall": "route_gate"
+      }
+    },
+    {
+      "id": "g09-20260723-closure-audit",
+      "paths": ["methodology/audits/g09-legacy-20260723-nonexempt.json"],
+      "mode": "AUDIT_REPLAY_NONCONSUMABLE",
+      "fields": {
+        "$.measurements.m3b_t3_current.overall": "numerical_gate"
+      }
+    },
+    {
+      "id": "g09-undated-closure-audit",
+      "paths": ["methodology/audits/g09-legacy-undated-nonexempt.json"],
+      "mode": "AUDIT_REPLAY_NONCONSUMABLE",
+      "fields": {
+        "$.measurements.g1_historical_replay.current_authority.overall_verdict_type": "endpoint",
+        "$.measurements.www_and_s5_authority.current_g4.overall": "route_gate"
+      }
+    },
+    {
+      "id": "beta-correction-history",
+      "paths": ["benchmarks/s2/b4/beta-correction-result.json"],
+      "mode": "HISTORICAL_NONCONSUMABLE",
+      "fields": {"verdict": "criterion_diagnostic"}
+    },
+    {
+      "id": "g1-sample-disposition",
+      "paths": [
+        "benchmarks/s5/_g1v3/*_result.json",
+        "benchmarks/_server_archive/s2/b4/_g1v3/*_result.json"
+      ],
+      "mode": "ACTIVE_AND_ARCHIVED_SAMPLE_LEDGER",
+      "fields": {
+        "status": "sample_disposition",
+        "reason": "sample_disposition"
+      }
+    },
+    {
+      "id": "g1-run-sample-disposition",
+      "paths": [
+        "benchmarks/s5/g1-v04-confirmation-run.json",
+        "benchmarks/s5/g1-strict-v3-confirmation-run.json"
+      ],
+      "mode": "FROZEN_RUN_SPEC",
+      "fields": {"reason": "sample_disposition"}
+    },
+    {
+      "id": "e2e-control",
+      "paths": ["benchmarks/e2e/e2e_ctrl_verdict.json"],
+      "mode": "AUDIT_REPLAY",
+      "fields": {"verdict": "e2e_control"}
+    },
+    {
+      "id": "critical-recompute",
+      "schema": "bravais-bridge/critical-recomputes@1",
+      "mode": "QUALITY_CONTROL",
+      "fields": {
+        "verdict": "audit_recompute",
+        "verdict_type": "endpoint",
+        "all_verdict": "route_gate",
+        "combined_verdict": "audit_recompute",
+        "$.g15.beam.frame_verdict": "manifest_slot",
+        "$.g15.shell.phase_verdict": "manifest_slot",
+        "$.g47.empty_core_verdict": "manifest_slot",
+        "$.g18.g52_input.response_state": "g52_intercalibration_state",
+        "$.g18.terminal_native.construction_verdict": "www_source_geometry_screen",
+        "$.g18.terminal_native_v3.construction_verdict": "www_source_geometry_screen",
+        "$.g18.terminal_native_v4.construction_verdict": "www_source_geometry_screen",
+        "$.g18.terminal_native_v5.construction_verdict": "www_source_geometry_screen",
+        "$.g18.terminal_native_v5.independent_serialized_verdict": "www_source_geometry_screen",
+        "reason": "sample_disposition",
+        "acceptance": "manifest_acceptance"
+      }
+    },
+    {
+      "id": "device-spec-prose",
+      "paths": ["benchmarks/e2e/device-spec.json"],
+      "mode": "SPECIFICATION_PROSE",
+      "fields": {"acceptance": "prose"}
+    },
+    {
+      "id": "waiver-decision-prose",
+      "schema": "bravais-bridge/waiver@1",
+      "mode": "USER_DECISION_PROSE",
+      "fields": {
+        "original_verdict": "prose",
+        "decision": "prose",
+        "basis_at_decision": "prose",
+        "information_seen_at_decision": "string_list_prose",
+        "required_decision": "prose"
+      }
+    },
+    {
+      "id": "audit-governance-contract",
+      "paths": ["contracts/audit-governance.json"],
+      "mode": "CONTROL_PLANE_G09",
+      "fields": {"verdict": "structural_gate"}
+    },
+    {
+      "id": "project-acceptance-control",
+      "paths": ["contracts/project-acceptance.json"],
+      "mode": "CONTROL_PLANE_G36_FAIL_CLOSED_REQUIREMENTS",
+      "fields": {
+        "$.scope_decision": "object_container",
+        "$.claim_profile.requirements.e2e_endpoint.required_numerical_verdict": "numerical_gate",
+        "$.claim_profile.requirements.e2e_endpoint.required_structural_verdict": "structural_gate",
+        "$.claim_profile.requirements.e2e_endpoint.required_combined_verdict": "structural_gate",
+        "$.claim_profile.requirements.relative_ranking.forward_acceptance_decision": "artifact_reference_object",
+        "$.claim_profile.requirements.relative_ranking.active_target.required_certificate_status": "prose",
+        "$.claim_profile.requirements.relative_ranking.active_target.required_certificate_verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "relative-core-ranking-certificate",
+      "schema": "bravais-bridge/relative-core-ranking-certificate@1",
+      "mode": "CONFIRMATORY_TERMINAL_CERTIFICATE",
+      "fields": {"verdict_type": "endpoint"}
+    },
+    {
+      "id": "relative-core-ranking-terminal-registration",
+      "schema": "bravais-bridge/relative-core-ranking-terminal-registration@1",
+      "mode": "POST_RESPONSE_LIFECYCLE_CONTROL_NONPROMOTING",
+      "fields": {
+        "$.registered_outcome": "object_container",
+        "$.registered_outcome.verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "mlip-dft-force-evaluation",
+      "schema": "bravais-bridge/mlip-dft-force-evaluation@0",
+      "mode": "PROJECT_SPECIFIC_FORCE_ATTRIBUTION",
+      "fields": {"$.attribution.verdict": "sio2_force_attribution"}
+    },
+    {
+      "id": "sio2-validation-cohort-evaluation-v2",
+      "schema": "bravais-bridge/sio2-validation-cohort-evaluation@2",
+      "mode": "EXACT_FROZEN_COHORT_SCREEN_NO_POPULATION_OR_MATERIAL_TRANSFER",
+      "fields": {"promotion_verdict": "sio2_cohort_screen"}
+    },
+    {
+      "id": "sio2-reference-sensitivity",
+      "schema": "bravais-bridge/sio2-reference-sensitivity@0",
+      "mode": "EXACT_SAME_CONFIGURATION_NUMERICAL_RESOLUTION_CHECK_NO_POPULATION_TRANSFER",
+      "fields": {
+        "$.baseline_attribution.verdict": "sio2_force_attribution",
+        "$.tight_attribution.verdict": "sio2_force_attribution"
+      }
+    },
+    {
+      "id": "sio2-sevennet-relax-terminal-audit",
+      "schema": "bravais-bridge/sio2-sevennet-relax-terminal-audit@0",
+      "mode": "POST_DATA_FAIL_ONLY_INPUT_ADAPTER_NONCONSUMABLE",
+      "fields": {
+        "verdict": "sio2_local_relaxation_screen",
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "www-construction-v2-response",
+      "schema": "bravais-bridge/www-construction-v2-response@0",
+      "mode": "POST_DATA_FAIL_ONLY_INVALID_EXECUTION_NONCONSUMABLE",
+      "fields": {
+        "construction_verdict": "www_source_geometry_screen",
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "www-construction-v3-plan",
+      "paths": ["benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_construction_v3/www-construction-v3-plan.json"],
+      "mode": "FROZEN_PRE_RESPONSE_CONTROL",
+      "fields": {"$.predecessor_failure.response.verdict": "www_source_geometry_screen"}
+    },
+    {
+      "id": "www-construction-v3-response",
+      "schema": "bravais-bridge/www-construction-v3-response@0",
+      "mode": "FROZEN_TERMINAL_INVALID_DURABLE_SOURCE_SCREEN_NONCONSUMABLE",
+      "fields": {
+        "construction_verdict": "www_source_geometry_screen",
+        "$.disposition": "object_container"
+      }
+    },
+    {
+      "id": "www-construction-v3-checkpoint-audit",
+      "schema": "bravais-bridge/www-construction-v3-checkpoint-audit@0",
+      "mode": "POST_DATA_CHECKPOINT_DIAGNOSTIC_NONCONSUMABLE",
+      "fields": {"$.disposition": "object_container"}
+    },
+    {
+      "id": "www-construction-v4-response",
+      "schema": "bravais-bridge/www-construction-v4-response@0",
+      "mode": "FROZEN_TERMINAL_INVALID_UNSEEN_SEED_SOURCE_SCREEN_NONCONSUMABLE",
+      "fields": {"construction_verdict": "www_source_geometry_screen", "$.disposition": "object_container"}
+    },
+    {
+      "id": "www-construction-v5-response",
+      "schema": "bravais-bridge/www-construction-v5-response@0",
+      "mode": "FROZEN_TERMINAL_PASS_UNSEEN_SEED_ENGINEERING_SOURCE_SCREEN",
+      "fields": {
+        "construction_verdict": "www_source_geometry_screen",
+        "$.execution.scramble_rejected_before_acceptance": "numeric_nonclaim"
+      }
+    },
+    {
+      "id": "www-construction-v5-serialized-audit",
+      "schema": "bravais-bridge/www-construction-v5-serialized-audit@0",
+      "mode": "POST_DATA_INDEPENDENT_SERIALIZED_ENGINEERING_REPLAY",
+      "fields": {
+        "independent_verdict": "www_source_geometry_screen",
+        "terminal_receipt_verdict": "www_source_geometry_screen"
+      }
+    },
+    {
+      "id": "www-v5-mlip-static-plan",
+      "schema": "bravais-bridge/www-v5-mlip-static-plan@0",
+      "mode": "FROZEN_PRE_RESPONSE_CONTROL",
+      "fields": {
+        "$.source.independent_source_audit.required_verdict": "www_source_geometry_screen"
+      }
+    },
+    {
+      "id": "www-v5-mlip-static-screen",
+      "schema": "bravais-bridge/www-v5-mlip-static-screen@0",
+      "mode": "FROZEN_TERMINAL_PRE_DFT_ENGINEERING_ADMISSION",
+      "fields": {
+        "verdict": "www_v5_mlip_static_screen",
+        "$.sources.independent_source_audit.required_verdict": "www_source_geometry_screen"
+      }
+    },
+    {
+      "id": "www-v5-paired-dft-plan",
+      "schema": "bravais-bridge/www-v5-paired-dft-plan@0",
+      "mode": "FROZEN_PRE_DFT_RESPONSE_CONTROL",
+      "fields": {"$.source.mlip_static_screen.required_verdict": "www_v5_mlip_static_screen"}
+    },
+    {
+      "id": "www-v5-paired-dft-evaluation",
+      "schema": "bravais-bridge/www-v5-paired-dft-evaluation@0",
+      "mode": "FROZEN_TERMINAL_EXACT_SINGLE_CONFIGURATION_FORCE_GATE",
+      "fields": {"verdict": "www_v5_dft_force_validation"}
+    },
+    {
+      "id": "www-v5-paired-dft-independent-audit",
+      "schema": "bravais-bridge/www-v5-paired-dft-independent-audit@0",
+      "mode": "PRE_TERMINAL_FROZEN_INDEPENDENT_NONPROMOTING_CROSS_CHECK",
+      "fields": {"status": "prose", "verdict": "prose", "authority": "prose"}
+    },
+    {
+      "id": "www-v5-grace-guarded-relaxation-plan",
+      "schema": "bravais-bridge/www-v5-grace-guarded-relaxation-plan@0",
+      "mode": "FROZEN_PRE_RELAXATION_RESPONSE_CONTROL",
+      "fields": {"$.source.paired_dft_evaluation.required_verdict": "www_v5_dft_force_validation"}
+    },
+    {
+      "id": "www-v5-grace-guarded-relaxation-plan-v1",
+      "schema": "bravais-bridge/www-v5-grace-guarded-relaxation-plan@1",
+      "mode": "FROZEN_PRE_RELAXATION_RESPONSE_DOMAIN_CORRECTION_CONTROL",
+      "fields": {"$.source.paired_dft_evaluation.required_verdict": "www_v5_dft_force_validation"}
+    },
+    {
+      "id": "www-v5-grace-guarded-relaxation-plan-v2",
+      "schema": "bravais-bridge/www-v5-grace-guarded-relaxation-plan@2",
+      "mode": "FROZEN_PRE_RELAXATION_RESPONSE_DFT_VALIDATED_SEGMENT_CONTROL",
+      "fields": {
+        "$.source.boundary_dft_evaluation.required_verdict": "www_v5_grace_boundary_dft",
+        "$.source.boundary_geometry_audit.required_verdict": "prose"
+      }
+    },
+    {
+      "id": "www-v5-grace-guard-failure-diagnosis",
+      "schema": "bravais-bridge/www-v5-grace-guard-failure-diagnosis@0",
+      "mode": "POST_DATA_NONCONSUMABLE_GUARD_FAILURE_DIAGNOSTIC",
+      "fields": {"status": "prose", "marker": "prose", "scientific_credit": "prose", "diagnosis": "prose"}
+    },
+    {
+      "id": "www-v5-grace-trajectory-audit",
+      "schema": "bravais-bridge/www-v5-grace-trajectory-audit@0",
+      "mode": "POST_DATA_NONCONSUMABLE_TRAJECTORY_REPLAY",
+      "fields": {"status": "prose", "marker": "prose", "independent_verdict": "prose", "receipt_verdict": "prose"}
+    },
+    {
+      "id": "www-v5-grace-trajectory-audit-v1",
+      "schema": "bravais-bridge/www-v5-grace-trajectory-audit@1",
+      "mode": "POST_DATA_NONCONSUMABLE_DOMAIN_CORRECTED_TRAJECTORY_REPLAY",
+      "fields": {"status": "prose", "marker": "prose", "independent_verdict": "prose", "receipt_verdict": "prose"}
+    },
+    {
+      "id": "www-v5-grace-guarded-relaxation",
+      "schema": "bravais-bridge/www-v5-grace-guarded-relaxation@0",
+      "mode": "FROZEN_TERMINAL_STEPWISE_TOPOLOGY_GUARDED_RELAXATION_SCREEN",
+      "fields": {"status": "prose", "verdict": "www_v5_guarded_relaxation", "next_gate_authorized": "prose"}
+    },
+    {
+      "id": "www-v5-grace-guarded-relaxation-v1",
+      "schema": "bravais-bridge/www-v5-grace-guarded-relaxation@1",
+      "mode": "FROZEN_TERMINAL_DOMAIN_CORRECTED_STEPWISE_GUARDED_RELAXATION_SCREEN",
+      "fields": {"status": "prose", "verdict": "www_v5_guarded_relaxation", "next_gate_authorized": "prose"}
+    },
+    {
+      "id": "www-v5-grace-guarded-relaxation-v2",
+      "schema": "bravais-bridge/www-v5-grace-guarded-relaxation@2",
+      "mode": "FROZEN_TERMINAL_DFT_VALIDATED_SECOND_SEGMENT_GUARDED_RELAXATION_SCREEN",
+      "fields": {"status": "prose", "verdict": "www_v5_guarded_relaxation", "next_gate_authorized": "prose"}
+    },
+    {
+      "id": "www-v5-grace-trajectory-audit-v2",
+      "schema": "bravais-bridge/www-v5-grace-trajectory-audit@2",
+      "mode": "PRE_TERMINAL_FROZEN_INDEPENDENT_SECOND_SEGMENT_TRAJECTORY_REPLAY",
+      "fields": {"status": "prose", "independent_verdict": "prose", "receipt_verdict": "prose", "authority": "prose"}
+    },
+    {
+      "id": "www-v5-grace-segment2-failure-diagnosis",
+      "schema": "bravais-bridge/www-v5-grace-segment2-failure-diagnosis@0",
+      "mode": "POST_DATA_NONCONSUMABLE_TOPOLOGY_PRECURSOR_DIAGNOSIS",
+      "fields": {"status": "prose", "marker": "prose", "diagnosis": "prose", "$.decision": "object_container"}
+    },
+    {
+      "id": "www-v5-grace-boundary-audit",
+      "schema": "bravais-bridge/www-v5-grace-boundary-audit@0",
+      "mode": "POST_DATA_NONCONSUMABLE_DETERMINISTIC_BOUNDARY_REPLAY",
+      "fields": {"status": "prose", "independent_verdict": "prose"}
+    },
+    {
+      "id": "www-v5-grace-boundary-dft-plan",
+      "schema": "bravais-bridge/www-v5-grace-boundary-dft-plan@0",
+      "mode": "FROZEN_PRE_BOUNDARY_DFT_RESPONSE_CONTROL",
+      "fields": {"$.source.boundary_audit.required_verdict": "prose"}
+    },
+    {
+      "id": "www-v5-grace-boundary-dft-evaluation",
+      "schema": "bravais-bridge/www-v5-grace-boundary-dft-evaluation@0",
+      "mode": "FROZEN_TERMINAL_SINGLE_CONFIGURATION_TRUST_BOUNDARY_GATE",
+      "fields": {"verdict": "www_v5_grace_boundary_dft", "next_gate_authorized": "prose"}
+    },
+    {
+      "id": "www-v5-grace-boundary-dft-independent-audit",
+      "schema": "bravais-bridge/www-v5-grace-boundary-dft-independent-audit@0",
+      "mode": "PRE_TERMINAL_FROZEN_INDEPENDENT_NONPROMOTING_CROSS_CHECK",
+      "fields": {"status": "prose", "verdict": "prose", "primary_verdict": "www_v5_grace_boundary_dft", "authority": "prose"}
+    },
+    {
+      "id": "relative-core-ranking-plan",
+      "paths": ["benchmarks/e2e/relative-core-ranking-v1-plan.json"],
+      "mode": "FROZEN_PROFILE_B_PRE_DATA_CONTROL",
+      "fields": {
+        "$.decision_mapping.invalid_identity_or_numerics.status": "prose",
+        "$.decision_mapping.invalid_identity_or_numerics.verdict_type": "manifest_slot",
+        "$.decision_mapping.insufficient_reference_resolution.status": "prose",
+        "$.decision_mapping.insufficient_reference_resolution.verdict_type": "endpoint",
+        "$.decision_mapping.measurable_but_rank_gate_fails.status": "prose",
+        "$.decision_mapping.measurable_but_rank_gate_fails.verdict_type": "endpoint",
+        "$.decision_mapping.all_rank_gates_pass.status": "prose",
+        "$.decision_mapping.all_rank_gates_pass.verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-plan",
+      "schema": "bravais-bridge/relative-core-ranking-v2-plan@1",
+      "mode": "FROZEN_PROSPECTIVE_EXACT_STATE_RANKING_ZERO_ACTION_CONTROL",
+      "fields": {
+        "$.calibration.registered_outcome": "object_container",
+        "$.calibration.registered_outcome.verdict_type": "endpoint",
+        "$.candidate_design.rotation_selection.candidate_trace[0].decision": "prose",
+        "$.candidate_design.rotation_selection.candidate_trace[1].decision": "prose",
+        "$.candidate_design.rotation_selection.candidate_trace[2].decision": "prose",
+        "$.candidate_design.rotation_selection.candidate_trace[3].decision": "prose",
+        "$.folding_control.failure_status": "prose",
+        "$.decision_mapping.identity_or_nonfinite_or_order_failure.status": "prose",
+        "$.decision_mapping.identity_or_nonfinite_or_order_failure.verdict_type": "manifest_slot",
+        "$.decision_mapping.folding_failure.status": "prose",
+        "$.decision_mapping.folding_failure.verdict_type": "manifest_slot",
+        "$.decision_mapping.cross_backend_disagreement.status": "prose",
+        "$.decision_mapping.cross_backend_disagreement.verdict_type": "manifest_slot",
+        "$.decision_mapping.fewer_than_12_resolved_pairs_or_any_block_below_3.verdict_type": "endpoint",
+        "$.decision_mapping.measurable_but_any_pass_gate_fails.verdict_type": "endpoint",
+        "$.decision_mapping.all_gates_pass.verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-runtime-freeze",
+      "schema": "bravais-bridge/relative-core-ranking-v2-runtime-freeze@1",
+      "mode": "FROZEN_PRE_RESPONSE_RUNTIME_ZERO_ACTION_CONTROL",
+      "fields": {
+        "$.scientific_credit": "prose",
+        "$.authorization.remote_action_authorized": "boolean_nonclaim",
+        "$.authorization.workflow_registered": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-runtime-deployment",
+      "schema": "bravais-bridge/relative-core-ranking-v2-runtime-deployment@1",
+      "mode": "REGISTERED_PRE_RESPONSE_RUNTIME_ZERO_ACTION_CONTROL",
+      "fields": {
+        "$.scientific_credit": "prose",
+        "$.authorization.remote_action_authorized": "boolean_nonclaim",
+        "$.authorization.active_workflow_registered": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-environment-preflight-plan",
+      "schema": "bravais-bridge/rcrv2-environment-preflight-plan@1",
+      "mode": "FROZEN_V1_SUPERSEDED_NONEXECUTABLE_CONTROL",
+      "fields": {
+        "$.scientific_credit": "prose",
+        "$.authorization.remote_action_authorized": "boolean_nonclaim",
+        "$.authorization.active_workflow_registered": "boolean_nonclaim",
+        "$.classification.provider_invoice_semantics": "prose"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-environment-preflight-registration",
+      "schema": "bravais-bridge/rcrv2-environment-preflight-registration@1",
+      "mode": "HISTORICAL_V1_REGISTRATION_SUPERSEDED_NONEXECUTABLE_CONTROL",
+      "fields": {
+        "$.scientific_credit": "prose",
+        "$.authorization.remote_action_authorized": "boolean_nonclaim",
+        "$.authorization.active_workflow_registered": "boolean_nonclaim",
+        "$.classification_contract.vendor_billing_semantics": "prose"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-environment-preflight-v2-plan",
+      "schema": "bravais-bridge/rcrv2-environment-preflight-v2-plan@1",
+      "mode": "HISTORICAL_V2_TOKEN_SCHEMA_FORBIDDEN_NONEXECUTABLE_CONTROL",
+      "fields": {
+        "$.scientific_credit": "prose",
+        "$.authorization_graph.current.remote_action_authorized": "boolean_nonclaim",
+        "$.supersession.v1_status": "prose"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-environment-preflight-v2-registration",
+      "schema": "bravais-bridge/rcrv2-environment-preflight-v2-registration@1",
+      "mode": "HISTORICAL_V2_REGISTRATION_TOKEN_SCHEMA_FORBIDDEN_CONTROL",
+      "fields": {
+        "$.scientific_credit": "prose",
+        "$.authorization.remote_action_authorized": "boolean_nonclaim",
+        "$.authorization.active_workflow_registered": "boolean_nonclaim",
+        "$.supersession.v1_status": "prose"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-environment-preflight-v2-1-plan",
+      "schema": "bravais-bridge/rcrv2-environment-preflight-v2.1-plan@1",
+      "mode": "FROZEN_PRE_RESPONSE_V2_1_SNAPSHOT_ZERO_ACTION_CONTROL",
+      "fields": {
+        "$.authorized_bytes.safety_decision": "artifact_reference_object",
+        "$.scientific_credit": "prose",
+        "$.authorization_graph.current.remote_action_authorized": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "relative-core-ranking-v2-environment-preflight-v2-1-registration",
+      "schema": "bravais-bridge/rcrv2-environment-preflight-v2.1-registration-amendment@1",
+      "mode": "REGISTERED_PRE_RESPONSE_V2_1_SNAPSHOT_ZERO_ACTION_CONTROL",
+      "fields": {
+        "$.safety_decision": "artifact_reference_object",
+        "$.authorized_bytes.safety_decision": "artifact_reference_object",
+        "$.authorization.remote_action_authorized": "boolean_nonclaim",
+        "$.scientific_credit": "prose"
+      }
+    },
+    {
+      "id": "exact-historical-transition-authority",
+      "schema": "bravais-bridge/exact-historical-transition-authority@1",
+      "mode": "CONTROL",
+      "effect": "EXACT_HISTORICAL_TRANSITION_AUTHORITY_AUDIT_REPLAY_ZERO_CREDIT",
+      "scientific_credit": "NONE",
+      "fields": {
+        "$.fail_closed.effect": "prose",
+        "$.fail_closed.consumable": "boolean_nonclaim",
+        "$.fail_closed.scientific_credit": "boolean_nonclaim",
+        "$.fail_closed.promotion_authorized": "boolean_nonclaim",
+        "$.fail_closed.remote_action_authorized": "boolean_nonclaim",
+        "$.fail_closed.external_action_performed": "boolean_nonclaim",
+        "$.fail_closed.approved_core_hours": "numeric_nonclaim",
+        "$.fail_closed.approved_gpu_hours": "numeric_nonclaim",
+        "$.disposition": "object_container",
+        "$.disposition.preserve_consumer_bytes": "boolean_nonclaim",
+        "$.disposition.preserve_consumer_bytes_excludes_active_fail_closed_ids": "boolean_nonclaim",
+        "$.disposition.active_fail_closed_consumer_bound_historical_pins_frozen": "boolean_nonclaim",
+        "$.disposition.active_fail_closed_consumer_separate_change_control_required": "boolean_nonclaim",
+        "$.disposition.verify_old_and_new_git_blobs": "boolean_nonclaim",
+        "$.disposition.treat_historical_pin_as_current": "boolean_nonclaim",
+        "$.disposition.reactivate_historical_route": "boolean_nonclaim",
+        "$.disposition.promotion_authorized": "boolean_nonclaim",
+        "$.disposition.scientific_credit": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "grace-e2e-production-endpoint-v1-criteria",
+      "schema": "bravais-bridge/grace-e2e-production-endpoint-criteria@1",
+      "mode": "HISTORICAL_SUPERSEDED_NONPROMOTABLE_ZERO_CREDIT_CONTROL",
+      "fields": {
+        "$.credit.current_endpoint_credit": "boolean_nonclaim",
+        "$.credit.current_consumable": "boolean_nonclaim",
+        "$.credit.material_truth": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "grace-e2e-production-endpoint-v1-registration",
+      "schema": "bravais-bridge/grace-e2e-production-endpoint-registration@1",
+      "mode": "HISTORICAL_V1_REGISTRATION_SUPERSEDED_NONPROMOTABLE",
+      "fields": {
+        "$.promotion_policy.current_endpoint_credit": "boolean_nonclaim",
+        "$.promotion_policy.current_consumable": "boolean_nonclaim",
+        "$.promotion_policy.material_truth": "boolean_nonclaim",
+        "$.scientific_credit": "prose"
+      }
+    },
+    {
+      "id": "grace-e2e-production-endpoint-v2-criteria",
+      "schema": "bravais-bridge/grace-e2e-production-endpoint-criteria@2",
+      "mode": "FIXED_CRITERIA_ONLY_NONPROMOTING_CONTROL",
+      "fields": {
+        "$.supersession.decision": "artifact_reference_object",
+        "$.credit.current_endpoint_credit": "boolean_nonclaim",
+        "$.credit.current_consumable": "boolean_nonclaim",
+        "$.credit.material_truth": "boolean_nonclaim",
+        "$.credit.physical_validation": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "grace-e2e-production-endpoint-v2-registration",
+      "schema": "bravais-bridge/grace-e2e-production-endpoint-registration@2",
+      "mode": "REGISTERED_FIXED_CRITERIA_ONLY_NONPROMOTING_CONTROL",
+      "fields": {
+        "$.supersession_decision": "artifact_reference_object",
+        "$.historical_v1.future_endpoint_credit_eligible": "boolean_nonclaim",
+        "$.historical_v1.consumable": "boolean_nonclaim",
+        "$.authorization_and_credit.current_endpoint_credit": "boolean_nonclaim",
+        "$.authorization_and_credit.current_consumable": "boolean_nonclaim",
+        "$.authorization_and_credit.material_truth": "boolean_nonclaim",
+        "$.authorization_and_credit.scientific_credit": "prose"
+      }
+    },
+    {
+      "id": "grace-e2e-production-endpoint-v2-provenance-decision",
+      "paths": ["decisions/ADR-0009-endpoint-execution-provenance-amendment.json"],
+      "mode": "STRICT_PRIOR_PROVENANCE_NARROWING_ZERO_ACTION_CONTROL",
+      "fields": {
+        "$.evidence_anchors.strict_lineage.v2_supersession_decision": "artifact_reference_object",
+        "$.evidence_anchors.strict_lineage.v2_freeze.strict_descendant_of_supersession_decision": "boolean_nonclaim",
+        "$.required_future_provenance_consumer.must_be_frozen_after_this_decision": "boolean_nonclaim"
+      }
+    },
+    {
+      "id": "grace-e2e-production-endpoint-v2-provenance-amendment",
+      "schema": "bravais-bridge/grace-e2e-production-endpoint-v2-execution-provenance-amendment@1",
+      "mode": "FROZEN_PREAUTHORITY_PRE_RESPONSE_ZERO_CREDIT_CONTROL",
+      "fields": {
+        "$.strict_prior_decision": "artifact_reference_object",
+        "$.current_state.execution_provenance_verified": "boolean_nonclaim",
+        "$.current_state.future_endpoint_credit_eligible": "boolean_nonclaim",
+        "$.current_state.endpoint_credit": "boolean_nonclaim",
+        "$.current_state.consumable": "boolean_nonclaim",
+        "$.current_state.scientific_credit": "prose"
+      }
+    },
+    {
+      "id": "grace-e2e-production-endpoint-v2-provenance-registration",
+      "schema": "bravais-bridge/grace-e2e-production-endpoint-v2-provenance-registration@1",
+      "mode": "REGISTERED_PREAUTHORITY_PRE_RESPONSE_ZERO_CREDIT_CONTROL",
+      "fields": {
+        "$.strict_prior_decision": "artifact_reference_object",
+        "$.authorization_and_credit.execution_provenance_verified": "boolean_nonclaim",
+        "$.authorization_and_credit.future_endpoint_credit_eligible": "boolean_nonclaim",
+        "$.authorization_and_credit.endpoint_credit": "boolean_nonclaim",
+        "$.authorization_and_credit.consumable": "boolean_nonclaim",
+        "$.authorization_and_credit.scientific_credit": "prose"
+      }
+    },
+    {
+      "id": "final-profile-b-audit-protocol-v1",
+      "schema": "bravais-bridge/final-profile-b-audit-protocol@1",
+      "mode": "CONTROL_PENDING_EXTERNAL_AUDITORS_ZERO_REAL_ROUNDS",
+      "fields": {
+        "$.check_specs[7].replay_spec.observation.expected.verdict_type": "endpoint"
+      }
+    },
+    {
+      "id": "final-profile-b-audit-schema-v1",
+      "paths": ["contracts/final-profile-b-audit-schema-v1.json"],
+      "mode": "CONTROL_PLANE_SCHEMA_PENDING_EXTERNAL_AUDITORS",
+      "allow_uncontrolled": true,
+      "reason": "冻结的最终审计 JSON Schema 只约束未来 scope/seal/submission/result/agreement；当前 external auditors=PENDING、real rounds=0，由 lifecycle lint 逐项强制，schema 元数据本身不取得信用"
+    },
+    {
+      "id": "grace-e2e-v1-smoke-plan",
+      "schema": "bravais-bridge/grace-e2e-v1-smoke-plan@1",
+      "mode": "FROZEN_PRE_DATA_DEPLOYMENT_SMOKE_ZERO_ACTION_CONTROL",
+      "fields": {
+        "$.decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "profile-b-scope-archive-references",
+      "paths": [
+        "deliverables/pitfall-status.json",
+        "tools/fixtures/g36-stop-dashboard-negative.json"
+      ],
+      "mode": "G36_SCOPE_ARCHIVE_CONTROL_AND_FIXTURE",
+      "fields": {
+        "scope_decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "audit-governance-schema",
+      "paths": ["contracts/audit-governance.schema.json"],
+      "mode": "CONTROL_PLANE_SCHEMA",
+      "allow_uncontrolled": true,
+      "reason": "G09 schema 自身定义 promotion.audit.verdict=PASS；由 exemption_lint 逐项验证，避免裁决词表递归套用 schema 元数据"
+    },
+    {
+      "id": "label-lattice-control",
+      "paths": [
+        "contracts/label-lattice.json",
+        "contracts/active-label-meet.json"
+      ],
+      "mode": "CONTROL_PLANE_G12",
+      "allow_uncontrolled": true,
+      "reason": "G12 合同与 meet sidecar 必须列出整套受控标签；由 label_lattice_lint 对 schema 枚举、原因投影、见证 zone、源 SHA 与顶层上界逐项复算"
+    },
+    {
+      "id": "score-policy-control",
+      "paths": [
+        "contracts/m4-score-policy.json"
+      ],
+      "mode": "CONTROL_PLANE_G13",
+      "allow_uncontrolled": true,
+      "reason": "G13 评分政策必须声明完整逐项状态与历史 surface 模式；由 score_lint 独立复算常数来源、算术、生产者库存和消费上界"
+    },
+    {
+      "id": "g44-annealing-protocol-control",
+      "paths": [
+        "contracts/annealing-protocols.json"
+      ],
+      "mode": "CONTROL_PLANE_G44_NONCONSUMABLE",
+      "fields": {
+        "invalid_verdict": "prose",
+        "status": "prose"
+      }
+    },
+    {
+      "id": "g33-statistical-strength-control",
+      "paths": [
+        "contracts/statistical-strength.json"
+      ],
+      "mode": "CONTROL_PLANE_G33_NONCONSUMABLE",
+      "fields": {
+        "current_state": "prose"
+      }
+    },
+    {
+      "id": "implementation-freeze-control-plane",
+      "paths": ["contracts/impl-freeze.json"],
+      "mode": "CONTROL_PLANE_FROZEN_LINEAGE_AND_ZERO_ACTION_AMENDMENTS",
+      "fields": {
+        "safety_decision": "artifact_reference_object",
+        "strict_prior_decision": "artifact_reference_object"
+      }
+    },
+    {
+      "id": "verdict-contract-metadata",
+      "paths": [
+        "contracts/verdict-enum.json",
+        "contracts/verdict-enum-v2.json",
+        "contracts/verdict-surfaces.json"
+      ],
+      "mode": "CONTROL_PLANE",
+      "allow_uncontrolled": true,
+      "reason": "本清单与枚举自身包含被定义的 token/domain 名，递归套用 artifact policy 会产生自指"
+    },
+    {
+      "id": "verdict-negative-fixtures",
+      "paths": [
+        "tools/fixtures/g08-verdict-negative.json",
+        "tools/fixtures/g18-asbuilt-negative-cases.json",
+        "tools/fixtures/final-profile-b-audit-negative.json"
+      ],
+      "mode": "NEGATIVE_FIXTURE",
+      "allow_uncontrolled": true,
+      "reason": "故意携带未知或失败 token 的负例输入，只能由对应 self-test 消费"
+    },
+    {
+      "id": "raw-audit-archive",
+      "paths": ["methodology/audits/raw/*.json"],
+      "mode": "ARCHIVE_NONCONSUMABLE",
+      "allow_uncontrolled": true,
+      "reason": "第三方原始审计响应，仅作取证；任何承重结论须先进入类型化台账"
+    },
+    {
+      "id": "g38-label-physics-control-plane",
+      "paths": ["contracts/label-physics-evidence.json"],
+      "mode": "CONTROL_PLANE",
+      "allow_uncontrolled": true,
+      "reason": "G38 合同登记审计的原始 prose review_result 与预期值；可消费范围由 label_physics_lint 独立强制，不把该 token 当裁决端点"
+    },
+    {
+      "id": "csg-atom-mapping-construction-credit",
+      "paths": [
+        "benchmarks/nanosheet/threejs-gaa-contact-spacer-atomization-recipe-v1.json",
+        "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-lineage-v1.json"
+      ],
+      "mode": "CONSTRUCTION_ONLY_NO_NUMERICAL_PHYSICAL_OR_DECISION_CREDIT",
+      "fields": {
+        "decision": "prose"
+      }
+    },
+    {
+      "id": "csg-atom-mapping-contract-schemas",
+      "paths": [
+        "contracts/csg-atomization-recipe-v1.schema.json",
+        "contracts/csg-atom-lineage-ledger-v1.schema.json",
+        "contracts/frontend-scene-numerical-bundle-v1.schema.json"
+      ],
+      "mode": "CONTROL_PLANE_CONSTRUCTION_MAPPING_SCHEMAS",
+      "fields": {
+        "decision": "schema_node",
+        "outcome": "schema_node"
+      }
+    },
+    {
+      "id": "gaa-grace-interface-capability-plan",
+      "paths": [
+        "benchmarks/nanosheet/csg_grace_capability_v1/plan.json"
+      ],
+      "mode": "PRE_REGISTERED_NUMERICAL_CAPABILITY_ONLY_NO_MATERIAL_PHYSICAL_OR_DECISION_CREDIT",
+      "fields": {
+        "acceptance": "object_container"
+      }
+    }
+  ],
+  "producer_policies": [
+    {"path": "benchmarks/s5/g1_acceptance.py", "mode": "ACTIVE", "domains": ["endpoint", "statistical_raw_with_typed_sibling", "sample_disposition"]},
+    {"path": "benchmarks/s5/g1_look2_density.py", "mode": "ACTIVE_ADAPTER", "domains": ["endpoint", "statistical_raw_with_typed_sibling"]},
+    {"path": "benchmarks/s5/g1_look2_retire.py", "mode": "ZERO_RESPONSE_REPORT_ONLY_LIFECYCLE", "domains": ["endpoint", "statistical_raw_with_typed_sibling"]},
+    {"path": "benchmarks/s5/g1_look2_smoke_gate.py", "mode": "FROZEN_FUTURE_VALIDITY_GATE", "domains": ["numerical_gate"]},
+    {"path": "benchmarks/s5/equiv_test.py", "mode": "ACTIVE_LIBRARY", "domains": ["route_gate"]},
+    {"path": "tools/statistical_decision.py", "mode": "ACTIVE_SHARED_STATISTICAL_DECISION_G33", "domains": ["endpoint"]},
+    {"path": "benchmarks/s5/population_criteria.py", "mode": "ACTIVE_LIBRARY", "domains": ["route_gate"]},
+    {"path": "benchmarks/s5/ring_diversity_v2.py", "mode": "FROZEN_FUTURE", "domains": ["endpoint", "statistical_raw_with_typed_sibling"]},
+    {"path": "benchmarks/s5/g4_routes.py", "mode": "HISTORICAL_LIBRARY", "domains": ["route_gate"]},
+    {"path": "benchmarks/s5/g4_report.py", "mode": "AUDIT_REPLAY", "domains": ["route_gate"]},
+    {"path": "tools/minimization_audit.py", "mode": "ACTIVE_VALIDITY_GATE", "domains": ["numerical_gate"]},
+    {"path": "benchmarks/p1/g52_intercalibration.py", "mode": "FROZEN_EXECUTION_AND_ONE_TIME_RESPONSE_PRODUCER", "domains": ["g52_stop", "g52_intercalibration_state"]},
+    {"path": "benchmarks/p1/g52_postdata_parser_adapter.py", "mode": "POST_DATA_DIAGNOSTIC_ADAPTER_NONCONFIRMATORY_NONCONSUMABLE", "domains": ["g52_stop", "g52_intercalibration_state"]},
+    {"path": "benchmarks/s2/b4/b4_t3_basin_v2.py", "mode": "FROZEN_ACTIVE", "domains": ["b4_basin", "numerical_gate"]},
+    {"path": "benchmarks/s2/m3/m3b_t3_verdict.py", "mode": "FROZEN_ACTIVE", "domains": ["structural_gate"]},
+    {"path": "benchmarks/e2e/e2e_v3_verdict.py", "mode": "FROZEN_ACTIVE", "domains": ["structural_gate"]},
+    {"path": "benchmarks/e2e/e2e_v3c_verdict.py", "mode": "FROZEN_INPUT_ADAPTER", "domains": ["structural_gate"]},
+    {"path": "benchmarks/e2e/e2e_v3c_relax_verdict.py", "mode": "POST_DATA_INPUT_ADAPTER", "domains": ["structural_gate"]},
+    {"path": "benchmarks/e2e/e2e_ctrl_verdict_adapter.py", "mode": "AUDIT_REPLAY", "domains": ["e2e_control", "structural_gate"]},
+    {"path": "benchmarks/e2e/shell_region_audit.py", "mode": "ACTIVE_DOMAIN_AUDIT", "domains": ["numerical_gate"]},
+    {"path": "benchmarks/e2e/e2e_terminal_reidentify.py", "mode": "POST_DATA_DIAGNOSTIC_FAIL_CLOSED", "domains": ["manifest_slot"]},
+    {"path": "benchmarks/e2e/e2e_zone_domain_coverage.py", "mode": "POST_DATA_DIAGNOSTIC_FAIL_CLOSED_AND_ACTIVE_MANIFEST_REFINEMENT", "domains": ["manifest_acceptance", "manifest_slot"]},
+    {"path": "tools/zone_partition_lint.py", "mode": "CONTROL_PLANE_G14_G47_PARTITION_WRITER", "domains": ["manifest_slot"]},
+    {"path": "benchmarks/p1/pit9_time_convergence.py", "mode": "FROZEN_ACTIVE", "domains": ["pit9", "numerical_gate"]},
+    {"path": "benchmarks/p1/pit9_time_crosscheck.py", "mode": "FROZEN_ACTIVE", "domains": ["pit9"]},
+    {"path": "benchmarks/p1/pit9_time_compare.py", "mode": "FROZEN_ACTIVE", "domains": ["pit9"]},
+    {"path": "benchmarks/s2/m3/pit9_m3_input.py", "mode": "FROZEN_FUTURE_CONSTRUCTOR", "domains": ["construction_diagnostic"]},
+    {"path": "benchmarks/s2/m3/pit9_m3_time.py", "mode": "FROZEN_FUTURE_AWAITING_USER_AUTHORIZATION", "domains": ["pit9_m3", "pit9_m3_verdict_type"]},
+    {"path": "benchmarks/s2/m3/pit9_m3_time_crosscheck.py", "mode": "FROZEN_FUTURE_AWAITING_USER_AUTHORIZATION", "domains": ["pit9_m3", "pit9_m3_verdict_type"]},
+    {"path": "benchmarks/s2/m3/pit9_m3_time_compare.py", "mode": "FROZEN_FUTURE_AWAITING_USER_AUTHORIZATION", "domains": ["pit9_m3"]},
+    {"path": "benchmarks/mlip/g60_ev_gate.py", "mode": "FROZEN_LEGACY", "domains": ["g60_route"]},
+    {"path": "benchmarks/mlip/g60_si_sw.py", "mode": "FROZEN_ACTIVE", "domains": ["g60_route"]},
+    {"path": "benchmarks/mlip/g60_ev_gate_v2.py", "mode": "FROZEN_FUTURE", "domains": ["g60_v2_estimator"]},
+    {"path": "benchmarks/mlip/evaluate_dft_force_validation_v0.py", "mode": "FROZEN_SINGLE_CONFIGURATION_ATTRIBUTION", "domains": ["sio2_force_attribution"]},
+    {"path": "benchmarks/mlip/evaluate_sio2_validation_cohort_v0.py", "mode": "FROZEN_INITIAL_SUPERSEDED_EVALUATOR", "domains": ["sio2_cohort_screen"]},
+    {"path": "benchmarks/mlip/evaluate_sio2_validation_cohort_v1.py", "mode": "FORMAT_REPAIR_SUPERSEDED_EVALUATOR", "domains": ["sio2_cohort_screen"]},
+    {"path": "benchmarks/mlip/evaluate_sio2_validation_cohort_v2.py", "mode": "ACTIVE_TYPED_LINEAGE_EVALUATOR", "domains": ["sio2_cohort_screen"]},
+    {"path": "benchmarks/mlip/evaluate_sio2_reference_sensitivity_v0.py", "mode": "FROZEN_NUMERICAL_RESOLUTION_EVALUATOR", "domains": ["sio2_force_attribution"]},
+    {"path": "benchmarks/mlip/audit_sio2_sevennet_relax_v0_failure.py", "mode": "POST_DATA_FAIL_ONLY_INPUT_ADAPTER", "domains": ["sio2_local_relaxation_screen"]},
+    {"path": "benchmarks/mlip/www_construction_v2.py", "mode": "FROZEN_TERMINAL_INVALID_SOURCE_GEOMETRY_SCREEN", "domains": ["www_source_geometry_screen"]},
+    {"path": "benchmarks/mlip/audit_www_construction_v2_failure.py", "mode": "POST_DATA_FAIL_ONLY_INVALID_EXECUTION_ADAPTER", "domains": ["www_source_geometry_screen"]},
+    {"path": "benchmarks/mlip/www_construction_v3.py", "mode": "FROZEN_TERMINAL_INVALID_BONDED_DOMAIN_DURABLE_SOURCE_GEOMETRY_SCREEN", "domains": ["www_source_geometry_screen"]},
+    {"path": "benchmarks/mlip/audit_www_construction_v3_checkpoint.py", "mode": "POST_DATA_CHECKPOINT_DIAGNOSTIC_NONCONSUMABLE", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/www_construction_v4.py", "mode": "FROZEN_TERMINAL_INVALID_UNSEEN_SEED_ADAPTIVE_SOURCE_GEOMETRY_SCREEN", "domains": ["www_source_geometry_screen"]},
+    {"path": "benchmarks/mlip/audit_www_construction_v4_checkpoint.py", "mode": "POST_DATA_CHECKPOINT_DIAGNOSTIC_NONCONSUMABLE", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/www_construction_v5.py", "mode": "FROZEN_TERMINAL_PASS_UNSEEN_SEED_TWO_SIDED_BONDED_SOURCE_SCREEN", "domains": ["www_source_geometry_screen"]},
+    {"path": "benchmarks/mlip/audit_www_construction_v5_serialized.py", "mode": "POST_DATA_INDEPENDENT_SERIALIZED_ENGINEERING_REPLAY", "domains": ["www_source_geometry_screen"]},
+    {"path": "benchmarks/mlip/www_v5_mlip_static_candidate_v0.py", "mode": "FROZEN_FUTURE_STATIC_MEASUREMENT_PRODUCER", "domains": ["www_source_geometry_screen"]},
+    {"path": "benchmarks/mlip/evaluate_www_v5_mlip_static_v0.py", "mode": "FROZEN_FUTURE_PRE_DFT_ENGINEERING_ADMISSION", "domains": ["www_v5_mlip_static_screen"]},
+    {"path": "benchmarks/mlip/prepare_abacus_www_v5_static_v0.py", "mode": "FROZEN_FUTURE_DFT_INPUT_GENERATOR", "domains": ["www_v5_mlip_static_screen"]},
+    {"path": "benchmarks/mlip/evaluate_www_v5_paired_dft_v0.py", "mode": "FROZEN_TERMINAL_EXACT_CELL_DFT_EVALUATOR", "domains": ["www_v5_dft_force_validation"]},
+    {"path": "benchmarks/mlip/audit_www_v5_paired_dft_independent_v0.py", "mode": "PRE_TERMINAL_FROZEN_INDEPENDENT_NONPROMOTING_CROSS_CHECK", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/relax_www_v5_grace_guarded_v0.py", "mode": "FROZEN_TERMINAL_STEPWISE_TOPOLOGY_GUARDED_RELAXATION_SCREEN", "domains": ["www_v5_guarded_relaxation"]},
+    {"path": "benchmarks/mlip/audit_www_v5_grace_trajectory_v0.py", "mode": "POST_DATA_PARTIAL_TRAJECTORY_NONCONSUMABLE_ENGINEERING_REPLAY", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/diagnose_www_v5_grace_guard_failure_v0.py", "mode": "POST_DATA_NONCONSUMABLE_GUARD_FAILURE_DIAGNOSTIC", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/relax_www_v5_grace_guarded_v1.py", "mode": "FROZEN_FUTURE_DOMAIN_CORRECTED_STEPWISE_GUARDED_RELAXATION_SCREEN", "domains": ["www_v5_guarded_relaxation"]},
+    {"path": "benchmarks/mlip/relax_www_v5_grace_guarded_v2.py", "mode": "FROZEN_TERMINAL_DFT_VALIDATED_SECOND_SEGMENT_GUARDED_RELAXATION_SCREEN", "domains": ["www_v5_guarded_relaxation"]},
+    {"path": "benchmarks/mlip/audit_www_v5_grace_trajectory_v2.py", "mode": "PRE_TERMINAL_FROZEN_INDEPENDENT_SECOND_SEGMENT_TRAJECTORY_REPLAY", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/diagnose_www_v5_grace_segment2_failure_v0.py", "mode": "POST_DATA_NONCONSUMABLE_TOPOLOGY_PRECURSOR_DIAGNOSIS", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_guarded_relax_v2/response/control/relax_www_v5_grace_guarded_v0.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["www_v5_guarded_relaxation"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_guarded_relax_v2/response/control/relax_www_v5_grace_guarded_v1.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["www_v5_guarded_relaxation"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_guarded_relax_v2/response/control/relax_www_v5_grace_guarded_v2.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["www_v5_guarded_relaxation"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_guarded_relax_v2/response/control/www_v5_mlip_static_candidate_v0.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/audit_www_v5_grace_trajectory_v1.py", "mode": "POST_DATA_NONCONSUMABLE_DOMAIN_CORRECTED_TRAJECTORY_REPLAY", "domains": ["prose"]},
+    {"path": "tools/extract_www_v5_grace_boundary_v0.py", "mode": "POST_DATA_DETERMINISTIC_BOUNDARY_DERIVATION_CONTROL", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/audit_www_v5_grace_boundary_v0.py", "mode": "POST_DATA_NONCONSUMABLE_DETERMINISTIC_BOUNDARY_REPLAY", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/measure_www_v5_grace_boundary_v0.py", "mode": "FROZEN_TERMINAL_IMMUTABLE_BOUNDARY_MEASUREMENT", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/prepare_abacus_www_v5_boundary_v0.py", "mode": "FROZEN_TERMINAL_BOUNDARY_DFT_INPUT_GENERATOR", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/evaluate_www_v5_grace_boundary_dft_v0.py", "mode": "FROZEN_TERMINAL_SINGLE_CONFIGURATION_TRUST_BOUNDARY_EVALUATOR", "domains": ["www_v5_grace_boundary_dft"]},
+    {"path": "benchmarks/mlip/audit_www_v5_grace_boundary_dft_independent_v0.py", "mode": "PRE_TERMINAL_FROZEN_INDEPENDENT_NONPROMOTING_BOUNDARY_CROSS_CHECK", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_boundary_dft_v0/response/control/evaluate_www_v5_grace_boundary_dft_v0.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["www_v5_grace_boundary_dft"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_boundary_dft_v0/response/control/measure_www_v5_grace_boundary_v0.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_boundary_dft_v0/response/control/prepare_abacus_www_v5_boundary_v0.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_boundary_dft_v0/response/control/www_v5_mlip_static_candidate_v0.py", "mode": "IMMUTABLE_RUNTIME_ARCHIVE_COPY", "domains": ["prose"]},
+    {"path": "benchmarks/mlip/evaluate_sio2_paired_correction_v0.py", "mode": "FROZEN_PAIRED_INTERVENTION_EVALUATOR", "domains": ["sio2_paired_correction"]},
+    {"path": "benchmarks/p1/star5_dft_spacing.py", "mode": "FROZEN_FUTURE_AWAITING_USER_AUTHORIZATION", "domains": ["star5_dft", "star5_verdict_type"]},
+    {"path": "benchmarks/mlip/g60_eos_estimator_audit.py", "mode": "POST_DATA_DIAGNOSTIC", "domains": ["endpoint"]},
+    {"path": "benchmarks/p1/g06_cluster_contrast.py", "mode": "AUDIT_REPLAY", "domains": ["g06_cluster"]},
+    {"path": "benchmarks/p1/g06_dyadic_area.py", "mode": "AUDIT_REPLAY", "domains": ["g06_audit"]},
+    {"path": "benchmarks/s5/g34_strict_v3_prereg_amendment.py", "mode": "AUDIT_REPLAY_NONCONSUMABLE", "domains": ["endpoint", "statistical_raw_with_typed_sibling"]},
+    {"path": "benchmarks/s5/g23_oo_estimator_upgrade.py", "mode": "RETROSPECTIVE_METHOD_AUDIT_NONCONSUMABLE", "domains": ["endpoint", "statistical_raw_with_typed_sibling"]},
+    {"path": "benchmarks/s5/g53_rate_trend_audit.py", "mode": "RETROSPECTIVE_METHOD_AUDIT_NONCONSUMABLE", "domains": ["prose"]},
+    {"path": "benchmarks/s5/g27_joint_power.py", "mode": "ACTIVE_FAILSAFE_POWER_ADMISSION", "domains": ["endpoint", "route_gate"]},
+    {"path": "benchmarks/e2e/e2e_pilot.py", "mode": "LEGACY_NONCONSUMABLE_GENERATOR", "domains": ["legacy_v1_manifest"]},
+    {"path": "deliverables/gen_manifest.py", "mode": "LEGACY_NONCONSUMABLE_GENERATOR", "domains": ["legacy_manifest_label"]},
+    {"path": "methodology/audits/recompute_critical.py", "mode": "QUALITY_CONTROL", "domains": ["audit_recompute", "endpoint", "manifest_acceptance", "g52_intercalibration_state"]},
+    {"path": "tools/audit_batch_lint.py", "mode": "CONTROL_PLANE_AUDIT_BATCH_REPLAY_NONCONSUMABLE", "domains": ["prose"]},
+    {"path": "methodology/audits/g09_20260720_nonexempt.py", "mode": "NONEXEMPT_FAIL_CLOSED_AUDIT", "domains": ["route_gate"]},
+    {"path": "methodology/audits/g09_20260722_nonexempt.py", "mode": "NONEXEMPT_FAIL_CLOSED_AUDIT", "domains": ["route_gate"]},
+    {"path": "methodology/audits/g09_20260723_nonexempt.py", "mode": "NONEXEMPT_FAIL_CLOSED_AUDIT", "domains": ["route_gate", "numerical_gate"]},
+    {"path": "methodology/audits/g09_undated_nonexempt.py", "mode": "NONEXEMPT_FAIL_CLOSED_AUDIT", "domains": ["endpoint", "route_gate"]},
+    {"path": "methodology/audits/g37_engineering_promotion_audit.py", "mode": "AUDIT_REPLAY_NONCONSUMABLE", "domains": ["prose"]},
+    {"path": "methodology/audits/g38_label_physics_audit.py", "mode": "AUDIT_REPLAY_NONCONSUMABLE", "domains": ["prose"]},
+    {"path": "tools/staleness_lint.py", "mode": "CONTROL_PLANE_DEPENDENCY_AUDITOR", "domains": ["endpoint"]},
+    {"path": "tools/monitoring_lint.py", "mode": "CONTROL_PLANE_VALIDATOR_SELFTEST_IO", "domains": ["prose"]},
+    {"path": "tools/reaxff_control_lint.py", "mode": "CONTROL_PLANE_FAIL_CLOSED_PREREQUISITE", "domains": ["route_gate", "numerical_gate"]},
+    {"path": "benchmarks/s2/m3/g62_reaxff_continuity_v1.py", "mode": "FROZEN_LOCAL_CONFIRMATION", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/s2/m3/g62_jaxmd_reaxff_independent_v1.py", "mode": "FROZEN_INDEPENDENT_ENGINE_CONFIRMATION", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/s2/m3/g62_production_linux_equivalence_v1.py", "mode": "FROZEN_FUTURE_PRODUCTION_PLATFORM_CONFIRMATION_UNAUTHORIZED", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/s2/m3/g62_dft_quartz_anchor_v1.py", "mode": "FROZEN_LOCAL_DFT_CONFIRMATION", "domains": ["g62_dft_anchor_verdict_type", "prose"]},
+    {"path": "benchmarks/s2/m3/g62_dft_quartz_anchor_v2.py", "mode": "FROZEN_LOCAL_DFT_CONFIRMATION_V2", "domains": ["g62_dft_anchor_verdict_type", "prose"]},
+    {"path": "benchmarks/s2/m3/g62_dft_quartz_anchor_v3.py", "mode": "FROZEN_DURABLE_LOCAL_DFT_CONFIRMATION_V3", "domains": ["g62_dft_anchor_verdict_type", "prose"]},
+    {"path": "benchmarks/s2/m3/g62_dft_quartz_anchor_v3_launch.py", "mode": "CONTROL_PLANE_LAUNCHD_OWNER", "domains": ["prose"]},
+    {"path": "benchmarks/s2/m3/g62_dft_quartz_anchor_v3_resume_adapter.py", "mode": "POST_DATA_CONTROL_PLANE_ADAPTER", "domains": ["prose"]},
+    {"path": "tools/prereg_lint.py", "mode": "CONTROL_PLANE_PREREG_TIMING", "domains": ["prose"]},
+    {"path": "tools/verdict_lint.py", "mode": "CONTROL_PLANE", "domains": ["endpoint", "manifest_acceptance", "manifest_slot"]},
+    {"path": "benchmarks/e2e/relative_core_ranking_v1.py", "mode": "FROZEN_PROFILE_B_RELATIVE_RANKING", "domains": ["endpoint", "manifest_slot", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_v1_smoke/evaluate_grace_e2e_v1_smoke.py", "mode": "CONTROL", "effect": "PRE_DATA_DEPLOYMENT_SMOKE", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_v1_smoke/audit_grace_e2e_v1_smoke_independent.py", "mode": "CONTROL", "effect": "PRE_DATA_DEPLOYMENT_SMOKE", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_v1_smoke/compare_grace_e2e_v1_smoke.py", "mode": "CONTROL", "effect": "PRE_DATA_DEPLOYMENT_SMOKE", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_v1_smoke/run_remote_smoke.sh", "mode": "CONTROL", "effect": "PRE_DATA_DEPLOYMENT_SMOKE", "scientific_credit": "NONE", "domains": []},
+    {"path": "tools/future_protocol_freeze_lint.py", "mode": "CONTROL_PLANE_ZERO_ACTION_FREEZE_VALIDATOR", "domains": ["prose"]},
+    {"path": "tools/change_control_lint.py", "mode": "CONTROL_PLANE_CHANGE_AUTHORITY_VALIDATOR", "domains": ["prose"]},
+    {"path": "tools/grace_e2e_smoke_launcher.py", "mode": "CONTROL_PLANE_DIRECT_SNAPSHOT_SAFE_TOKEN_GATED_SMOKE_LAUNCHER_V2_1_ZERO_ACTION", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/relative_core_ranking_v2.py", "mode": "FROZEN_FUTURE_EXACT_STATE_RANKING_PRIMARY_ZERO_ACTION", "domains": ["endpoint", "manifest_slot", "prose"]},
+    {"path": "benchmarks/e2e/audit_relative_core_ranking_v2_independent.py", "mode": "FROZEN_FUTURE_EXACT_STATE_RANKING_INDEPENDENT_ZERO_ACTION", "domains": ["endpoint", "manifest_slot", "prose"]},
+    {"path": "benchmarks/e2e/compare_relative_core_ranking_v2.py", "mode": "FROZEN_FUTURE_EXACT_STATE_RANKING_AGREEMENT_ZERO_ACTION", "domains": ["endpoint", "manifest_slot", "prose"]},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-runtime/collect_response.py", "mode": "CONTROL", "effect": "PRE_RESPONSE_RUNTIME_ZERO_ACTION", "scientific_credit": "NONE", "domains": ["endpoint", "manifest_slot", "prose"]},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-runtime/run_remote_campaign.py", "mode": "CONTROL", "effect": "PRE_RESPONSE_RUNTIME_ZERO_ACTION", "scientific_credit": "NONE", "domains": ["endpoint", "manifest_slot", "prose"]},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-runtime/run_tensorpotential_case.py", "mode": "CONTROL", "effect": "PRE_RESPONSE_RUNTIME_ZERO_ACTION", "scientific_credit": "NONE", "domains": []},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-runtime/self_test.py", "mode": "CONTROL", "effect": "PRE_RESPONSE_RUNTIME_ZERO_ACTION", "scientific_credit": "NONE", "domains": ["endpoint", "manifest_slot", "prose"]},
+    {"path": "tools/ranking_acceptance_forward_lint.py", "mode": "CONTROL_PLANE_FORWARD_ACCEPTANCE_ZERO_ACTION", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-environment-preflight/run_remote_preflight.sh", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V1_SUPERSEDED_NONEXECUTABLE", "scientific_credit": "NONE", "domains": []},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-environment-preflight/evaluate_preflight.py", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V1_SUPERSEDED_NONEXECUTABLE", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-environment-preflight/self_test.py", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V1_SUPERSEDED_NONEXECUTABLE", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/rcrv2_environment_preflight_launcher.py", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V1_SUPERSEDED_NONEXECUTABLE", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-environment-preflight-v2/run_remote_preflight_v2.sh", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V2_1_SNAPSHOT_ZERO_ACTION", "scientific_credit": "NONE", "domains": []},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-environment-preflight-v2/evaluate_preflight_v2.py", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V2_1_SNAPSHOT_ZERO_ACTION", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/relative-core-ranking-v2-environment-preflight-v2/self_test_v2.py", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V2_1_SNAPSHOT_ZERO_ACTION", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/rcrv2_environment_preflight_v2_launcher.py", "mode": "CONTROL", "effect": "RCRV2_ENVIRONMENT_PREFLIGHT_V2_1_SNAPSHOT_ZERO_ACTION", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/rcrv2_environment_preflight_v2_1_lifecycle_lint.py", "mode": "CONTROL_PLANE_V2_1_PHASE_SAFE_ZERO_ACTION_LIFECYCLE_VALIDATOR", "domains": ["prose"]},
+    {"path": "tools/rcrv2_environment_preflight_v2_1_phase_replay.py", "mode": "CONTROL_PLANE_V2_1_HISTORICAL_AND_SYNTHETIC_PHASE_REPLAY", "domains": ["prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v1/audit_grace_e2e_production_endpoint_v1_independent.py", "mode": "CONTROL", "effect": "GRACE_E2E_ENDPOINT_V1_SUPERSEDED_NONPROMOTABLE", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v1/compare_grace_e2e_production_endpoint_v1.py", "mode": "CONTROL", "effect": "GRACE_E2E_ENDPOINT_V1_SUPERSEDED_NONPROMOTABLE", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v1/evaluate_grace_e2e_production_endpoint_v1.py", "mode": "CONTROL", "effect": "GRACE_E2E_ENDPOINT_V1_SUPERSEDED_NONPROMOTABLE", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v1/self_test.py", "mode": "CONTROL", "effect": "GRACE_E2E_ENDPOINT_V1_SUPERSEDED_NONPROMOTABLE", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v2/audit_grace_e2e_production_endpoint_v2_independent.py", "mode": "FIXED_CRITERIA_ONLY_NONPROMOTING", "effect": "GRACE_E2E_ENDPOINT_V2_FIXED_CRITERIA_ONLY_NONPROMOTING", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v2/compare_grace_e2e_production_endpoint_v2_raw.py", "mode": "FIXED_CRITERIA_ONLY_NONPROMOTING", "effect": "GRACE_E2E_ENDPOINT_V2_FIXED_CRITERIA_ONLY_NONPROMOTING", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v2/evaluate_grace_e2e_production_endpoint_v2.py", "mode": "FIXED_CRITERIA_ONLY_NONPROMOTING", "effect": "GRACE_E2E_ENDPOINT_V2_FIXED_CRITERIA_ONLY_NONPROMOTING", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v2/self_test.py", "mode": "CONTROL", "effect": "GRACE_E2E_ENDPOINT_V2_FIXED_CRITERIA_ONLY_NONPROMOTING", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v2_provenance/evaluate_execution_provenance.py", "mode": "CONTROL", "effect": "GRACE_E2E_ENDPOINT_V2_PROVENANCE_PREAUTHORITY_ZERO_CREDIT", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "benchmarks/e2e/grace_e2e_production_endpoint_v2_provenance/self_test.py", "mode": "CONTROL", "effect": "GRACE_E2E_ENDPOINT_V2_PROVENANCE_PREAUTHORITY_ZERO_CREDIT", "scientific_credit": "NONE", "domains": ["endpoint", "prose"]},
+    {"path": "tools/select_final_profile_b_audit_scope.py", "mode": "CONTROL", "effect": "FINAL_PROFILE_B_AUDIT_FRAMEWORK_PENDING_EXTERNAL_ZERO_ROUNDS", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/final_profile_b_auditor_a.py", "mode": "CONTROL", "effect": "FINAL_PROFILE_B_AUDIT_FRAMEWORK_PENDING_EXTERNAL_ZERO_ROUNDS", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/final_profile_b_auditor_b.py", "mode": "CONTROL", "effect": "FINAL_PROFILE_B_AUDIT_FRAMEWORK_PENDING_EXTERNAL_ZERO_ROUNDS", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/final_profile_b_audit_agreement_lint.py", "mode": "CONTROL", "effect": "FINAL_PROFILE_B_AUDIT_FRAMEWORK_PENDING_EXTERNAL_ZERO_ROUNDS", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/final_profile_b_audit_lifecycle_lint.py", "mode": "CONTROL", "effect": "FINAL_PROFILE_B_AUDIT_FRAMEWORK_PENDING_EXTERNAL_ZERO_ROUNDS", "scientific_credit": "NONE", "domains": ["prose"]},
+    {"path": "tools/csg_atom_mapping.py", "mode": "CONSTRUCTION_ONLY_DETERMINISTIC_MAPPING_PRODUCER", "domains": ["prose"]}
+  ]
+}

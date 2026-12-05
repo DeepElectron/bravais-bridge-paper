@@ -1,0 +1,110 @@
+{
+ "schema": "bravais-bridge/device-spec@3",
+ "id": "ibm-nanosheet-single-sheet",
+ "provenance": {
+  "source": "semiconductor-threejs-share.zip → semiconductor-threejs-model-offline.html",
+  "parts": "IBM_NanoStack_* (标注 SINGLE-SHEET GAA / TEM LAYER DETAIL)",
+  "model_kind": "Three.js 程序化**教学**模型;文件自述『尺寸为当前包围盒近似值』『数值单位为模型坐标』",
+  "extraction": "从打包 HTML 的 Jx() 函数逐字读出 outerSize/innerSize/depth",
+  "reference_image": "IBM sub-1nm 公开 TEM 图(20/10/4.5 nm 三联)",
+  "caveat": "教学模型非工艺版图 ⇒ 尺寸为示意性,比例自洽但绝对值须由工艺参数覆盖"
+ },
+ "cross_section": "capsule",
+ "_capsule_note": "矩形两端接**完整半圆**(半径 = 高/2),非小倒角。端部曲率半径直接决定应力集中,见 assumptions",
+ "geometry_model_units": {
+  "layers": [
+   {
+    "id": "si_core",
+    "material": "Si",
+    "outer": [
+     3.26,
+     0.34
+    ],
+    "inner": null
+   },
+   {
+    "id": "il_oxide",
+    "material": "SiO2",
+    "outer": [
+     3.32,
+     0.4
+    ],
+    "inner": [
+     3.26,
+     0.34
+    ]
+   },
+   {
+    "id": "high_k",
+    "material": "HfO2",
+    "outer": [
+     3.58,
+     0.64
+    ],
+    "inner": [
+     3.32,
+     0.4
+    ]
+   },
+   {
+    "id": "metal_gate",
+    "material": "TiN/W",
+    "outer": [
+     4.5,
+     1.34
+    ],
+    "inner": [
+     3.58,
+     0.64
+    ]
+   }
+  ],
+  "depth": 3.06
+ },
+ "scale_calibration": {
+  "method": "以 TEM 标注『15 rows of Si atoms』锚定 Si 芯厚度",
+  "anchor_rows": 15,
+  "candidates": {
+   "A_002_planes": {
+    "d_A": 2.7155,
+    "thickness_nm": 4.0732,
+    "nm_per_model_unit": 11.98,
+    "note": "(002) 面间距 a0/2。对应 (001) 上下表面 + [110] 电流,**器件标准取向** ⇒ 默认"
+   },
+   "B_111_planes": {
+    "d_A": 3.1356,
+    "thickness_nm": 4.7033,
+    "nm_per_model_unit": 13.8334,
+    "note": "{111} 面间距 a0/√3。与 4.5 nm 标尺更接近,但取向非器件标准"
+   }
+  },
+  "selected": "A_002_planes",
+  "override_nm_per_unit": null
+ },
+ "orientation": {
+  "status": "ASSUMED_NOT_CONFIRMED",
+  "thickness_dir": "[0,0,1]",
+  "view_dir": "[1,1,0]",
+  "width_dir": "[1,-1,0]",
+  "rationale": "纳米片器件常规:(001) 上下表面、[110] 沿电流、[1-10] 沿片宽",
+  "_must_confirm": "用户尚未确认 TEM zone axis 与图上竖直晶向 ⇒ 本项为假设,证书须标 ASSUMED"
+ },
+ "assumptions": [
+  "A1 比例标定依赖『15 排』的面间距解读(默认 (002));若实为 {111},全局尺度差 +15.5%",
+  "A2 晶向未经用户确认,按器件常规取 (001)/[110]/[1-10]",
+  "A3 截面端部为完整半圆(capsule),真实器件圆角通常更小 ⇒ 应力集中会被低估",
+  "A4 IL 厚度取自教学模型 0.030 单位;换算约 0.36-0.40 nm,**薄于典型工艺值 0.5-0.9 nm**",
+  "A5 high-k / metal 无力场,第一期不建原子,标 NOT_MODELED"
+ ],
+ "phase1_scope": {
+  "build": [
+   "si_core",
+   "il_oxide"
+  ],
+  "not_modeled": [
+   "high_k",
+   "metal_gate"
+  ],
+  "reason": "仓内只有 SW(Si) 与 ReaxFF-SiOH(Si/O/H);Hf/Ti/N 无力场"
+ }
+}

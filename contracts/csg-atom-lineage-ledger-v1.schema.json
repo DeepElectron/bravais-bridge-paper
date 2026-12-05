@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bravais-bridge/csg-atom-lineage-ledger-v1.schema.json",
+  "title": "CSG atom lineage ledger v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "mapping_id", "status", "scene_ref", "recipe_ref",
+    "site_sources_ref", "generator_ref", "environment_ref", "artifacts",
+    "coordinate_model", "site_sources", "atoms", "regions", "interfaces",
+    "csg_trace_classes", "ownership_audit", "coverage", "replay", "credit",
+    "nonclaims"
+  ],
+  "properties": {
+    "schema": {"const": "bravais-bridge/csg-atom-lineage-ledger@1"},
+    "mapping_id": {"type": "string", "minLength": 1},
+    "status": {"const": "VALID_CONSTRUCTION_ATOM_MAPPING"},
+    "scene_ref": {"type": "object"},
+    "recipe_ref": {"type": "object"},
+    "site_sources_ref": {"type": "object"},
+    "generator_ref": {"type": "object"},
+    "environment_ref": {"type": "object"},
+    "artifacts": {"type": "object"},
+    "coordinate_model": {"type": "object"},
+    "site_sources": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "atoms": {
+      "type": "object",
+      "required": ["total", "atom_id_range", "atom_ids_sha256", "atom_uids_sha256", "atom_map_rows_sha256", "unique_atom_ids", "unique_atom_uids"],
+      "properties": {
+        "total": {"type": "integer", "minimum": 1},
+        "atom_id_range": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer"}},
+        "atom_ids_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "atom_uids_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "atom_map_rows_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "unique_atom_ids": {"const": true},
+        "unique_atom_uids": {"const": true}
+      }
+    },
+    "regions": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "interfaces": {"type": "array", "items": {"type": "object"}},
+    "csg_trace_classes": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "ownership_audit": {"type": "object"},
+    "coverage": {
+      "type": "object",
+      "required": ["all_atom_ids_contiguous", "region_coverage_complete", "region_overlap_atom_ids", "missing_atom_ids", "atom_rows_reverse_maps_match", "interface_reverse_maps_match"],
+      "properties": {
+        "all_atom_ids_contiguous": {"const": true},
+        "region_coverage_complete": {"const": true},
+        "region_overlap_atom_ids": {"type": "array", "maxItems": 0},
+        "missing_atom_ids": {"type": "array", "maxItems": 0},
+        "atom_rows_reverse_maps_match": {"const": true},
+        "interface_reverse_maps_match": {"const": true}
+      }
+    },
+    "replay": {"type": "object"},
+    "credit": {
+      "type": "object",
+      "required": ["mapping", "numerical", "physical", "decision"],
+      "properties": {
+        "mapping": {"const": "CONSTRUCTION_MEMBERSHIP_ONLY"},
+        "numerical": {"const": "NONE"},
+        "physical": {"const": "NONE"},
+        "decision": {"const": "NONE"}
+      }
+    },
+    "nonclaims": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+  }
+}

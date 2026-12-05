@@ -1,0 +1,728 @@
+{
+  "cases": {
+    "case_a_w_stepped_ridge_v1": {
+      "atom_count": 20,
+      "description": "BCC W(001) 2x2 stepped/apex slab spanning CN=3 apex, CN=4-6 step/terrace, and CN=8 bulk interior.",
+      "fixed_atom_count": 8,
+      "free_atom_count": 12,
+      "grace_3l": {
+        "all_max_force_eV_A": 1.3798347179105406,
+        "energy_drop_eV": -0.9800224304199219,
+        "energy_final_eV": -237.48571681976318,
+        "energy_initial_eV": -236.50569438934326,
+        "free_max_force_eV_A": 0.002025589541565363,
+        "iterations": 17
+      },
+      "initial_coordinations": [
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        3
+      ],
+      "mobile_atom_vasp_vs_grace_rmsd_A": 0.04502260786092514,
+      "pair_minima": {
+        "W-W": {
+          "cordero_0p8_floor_A": 2.5920000000000005,
+          "grace_closest_min_CN": 4,
+          "grace_closest_pair": [
+            17,
+            20
+          ],
+          "grace_min_A": 2.4970365042996945,
+          "grace_min_by_CN": {
+            "4": 2.497,
+            "5": 2.6416,
+            "7": 2.7089,
+            "8": 2.7042
+          },
+          "grace_minus_vasp_min_A": 0.09199163495232376,
+          "initial_min_A": 2.741118429573665,
+          "vasp_closest_min_CN": 4,
+          "vasp_closest_pair": [
+            17,
+            20
+          ],
+          "vasp_min_by_CN": {
+            "4": 2.405,
+            "5": 2.6084,
+            "7": 2.701,
+            "8": 2.6752
+          },
+          "vasp_pbe_min_A": 2.4050448693473707
+        }
+      },
+      "receipts": {
+        "contcar": {
+          "bytes": 2892,
+          "sha256": "c2a7caf5fc225bad296fc745616c68732f66c1166cc2bee130ddab344790d245"
+        },
+        "grace_final_raw": {
+          "bytes": 2643,
+          "sha256": "48ce44678588db624ac2c88e8557178edeea2a76c562741664a71ba971eb038d"
+        },
+        "outcar": {
+          "bytes": 1427288,
+          "sha256": "08af602afad035da79c475b0298732ed0df01eefb89ea9c4fd902d0edc53f1b9"
+        }
+      },
+      "vasp_pbe": {
+        "all_max_force_eV_A": 2.0051449647591566,
+        "energy_drop_eV": -1.542948750000022,
+        "energy_final_eV": -238.58096889,
+        "energy_initial_eV": -237.03802014,
+        "free_max_force_eV_A": 0.01790573095408283,
+        "ionic_converged": true,
+        "ionic_steps": 24,
+        "timing_present": true
+      }
+    },
+    "case_b1_tin_stepped_edge_v1": {
+      "atom_count": 14,
+      "description": "Rocksalt TiN(001) slab with stoichiometric [100] 3-coordinated Ti-N step edge.",
+      "fixed_atom_count": 4,
+      "free_atom_count": 10,
+      "grace_3l": {
+        "all_max_force_eV_A": 1.584411770963613,
+        "energy_drop_eV": -0.5759072303771973,
+        "energy_final_eV": -131.7789249420166,
+        "energy_initial_eV": -131.2030177116394,
+        "free_max_force_eV_A": 6.330967494561985e-05,
+        "iterations": 14
+      },
+      "initial_coordinations": [
+        5,
+        5,
+        6,
+        6,
+        6,
+        5,
+        3,
+        5,
+        5,
+        6,
+        6,
+        5,
+        6,
+        3
+      ],
+      "mobile_atom_vasp_vs_grace_rmsd_A": 0.01399447314272929,
+      "pair_minima": {
+        "N-N": {
+          "cordero_0p8_floor_A": 1.136,
+          "grace_closest_min_CN": 5,
+          "grace_closest_pair": [
+            8,
+            10
+          ],
+          "grace_min_A": 2.931763189927268,
+          "grace_min_by_CN": {
+            "3": 2.9413,
+            "5": 2.9318,
+            "6": 2.9982
+          },
+          "grace_minus_vasp_min_A": -0.0027385474950132327,
+          "initial_min_A": 2.998132752230961,
+          "vasp_closest_min_CN": 5,
+          "vasp_closest_pair": [
+            9,
+            10
+          ],
+          "vasp_min_by_CN": {
+            "3": 2.9682,
+            "5": 2.9345,
+            "6": 2.9982
+          },
+          "vasp_pbe_min_A": 2.934501737422281
+        },
+        "N-Ti": {
+          "cordero_0p8_floor_A": 1.848,
+          "grace_closest_min_CN": 3,
+          "grace_closest_pair": [
+            5,
+            14
+          ],
+          "grace_min_A": 1.9076625408988017,
+          "grace_min_by_CN": {
+            "3": 1.9077,
+            "5": 2.0251,
+            "6": 2.121
+          },
+          "grace_minus_vasp_min_A": -0.015313417480867342,
+          "initial_min_A": 2.119999999999999,
+          "vasp_closest_min_CN": 3,
+          "vasp_closest_pair": [
+            5,
+            14
+          ],
+          "vasp_min_by_CN": {
+            "3": 1.923,
+            "5": 2.029,
+            "6": 2.1204
+          },
+          "vasp_pbe_min_A": 1.922975958379669
+        },
+        "Ti-Ti": {
+          "cordero_0p8_floor_A": 2.5600000000000005,
+          "grace_closest_min_CN": 3,
+          "grace_closest_pair": [
+            5,
+            7
+          ],
+          "grace_min_A": 2.793074009086058,
+          "grace_min_by_CN": {
+            "3": 2.7931,
+            "5": 2.8981,
+            "6": 2.9983
+          },
+          "grace_minus_vasp_min_A": -0.006126621279221478,
+          "initial_min_A": 2.998132752230961,
+          "vasp_closest_min_CN": 3,
+          "vasp_closest_pair": [
+            5,
+            7
+          ],
+          "vasp_min_by_CN": {
+            "3": 2.7992,
+            "5": 2.9005,
+            "6": 2.9983
+          },
+          "vasp_pbe_min_A": 2.7992006303652794
+        }
+      },
+      "receipts": {
+        "contcar": {
+          "bytes": 2129,
+          "sha256": "7a4926d1955e8eb74c56983cf5491a8f48a3a2932ad42c7b2ad948de81a3681e"
+        },
+        "grace_final_raw": {
+          "bytes": 1949,
+          "sha256": "1120e79d5a4c850db19ce9368257259ea96acb81bb220969c5a381eb4672f68b"
+        },
+        "outcar": {
+          "bytes": 959149,
+          "sha256": "f0175d1f321b8189174ae96375018b099e593954e8363a8afbadfd9c6549db61"
+        }
+      },
+      "vasp_pbe": {
+        "all_max_force_eV_A": 1.627642,
+        "energy_drop_eV": -0.5641650199999901,
+        "energy_final_eV": -130.34883438,
+        "energy_initial_eV": -129.78466936,
+        "free_max_force_eV_A": 0.019954,
+        "ionic_converged": true,
+        "ionic_steps": 17,
+        "timing_present": true
+      }
+    },
+    "case_b2_tin001_w001_interface_v1": {
+      "atom_count": 15,
+      "description": "Coherent TiN(001)/W(001) heterointerface relaxed from 1.85 A initial gap to PBE/GRACE equilibrium.",
+      "fixed_atom_count": 0,
+      "free_atom_count": 15,
+      "grace_3l": {
+        "all_max_force_eV_A": 0.000676428377027019,
+        "energy_drop_eV": -0.6968002319335938,
+        "energy_final_eV": -159.08524894714355,
+        "energy_initial_eV": -158.38844871520996,
+        "free_max_force_eV_A": 0.000676428377027019,
+        "iterations": 23
+      },
+      "initial_coordinations": [
+        5,
+        6,
+        6,
+        6,
+        9,
+        5,
+        6,
+        6,
+        6,
+        6,
+        9,
+        8,
+        8,
+        8,
+        4
+      ],
+      "mobile_atom_vasp_vs_grace_rmsd_A": 0.023512253984848422,
+      "pair_minima": {
+        "N-N": {
+          "cordero_0p8_floor_A": 1.136,
+          "grace_closest_min_CN": 6,
+          "grace_closest_pair": [
+            9,
+            10
+          ],
+          "grace_min_A": 2.9810962332460167,
+          "grace_min_by_CN": {
+            "5": 3.0455,
+            "6": 2.9811
+          },
+          "grace_minus_vasp_min_A": -0.011499097675768954,
+          "initial_min_A": 3.036941269739659,
+          "vasp_closest_min_CN": 6,
+          "vasp_closest_pair": [
+            9,
+            10
+          ],
+          "vasp_min_by_CN": {
+            "5": 3.044,
+            "6": 2.9926
+          },
+          "vasp_pbe_min_A": 2.9925953309217856
+        },
+        "N-Ti": {
+          "cordero_0p8_floor_A": 1.848,
+          "grace_closest_min_CN": 5,
+          "grace_closest_pair": [
+            1,
+            7
+          ],
+          "grace_min_A": 1.9631067936283229,
+          "grace_min_by_CN": {
+            "5": 1.9631,
+            "6": 2.0189
+          },
+          "grace_minus_vasp_min_A": -0.01076931594168018,
+          "initial_min_A": 2.117499999999999,
+          "vasp_closest_min_CN": 5,
+          "vasp_closest_pair": [
+            1,
+            7
+          ],
+          "vasp_min_by_CN": {
+            "5": 1.9739,
+            "6": 2.03
+          },
+          "vasp_pbe_min_A": 1.973876109570003
+        },
+        "N-W": {
+          "cordero_0p8_floor_A": 1.864,
+          "grace_closest_min_CN": 6,
+          "grace_closest_pair": [
+            10,
+            11
+          ],
+          "grace_min_A": 2.066057961326166,
+          "grace_min_by_CN": {
+            "6": 2.0661
+          },
+          "grace_minus_vasp_min_A": 0.015310887825965125,
+          "initial_min_A": 1.8500427315980001,
+          "vasp_closest_min_CN": 6,
+          "vasp_closest_pair": [
+            10,
+            11
+          ],
+          "vasp_min_by_CN": {
+            "6": 2.0507
+          },
+          "vasp_pbe_min_A": 2.050747073500201
+        },
+        "Ti-Ti": {
+          "cordero_0p8_floor_A": 2.5600000000000005,
+          "grace_closest_min_CN": 5,
+          "grace_closest_pair": [
+            1,
+            2
+          ],
+          "grace_min_A": 2.9628581564070204,
+          "grace_min_by_CN": {
+            "5": 2.9629,
+            "6": 2.9901,
+            "9": 3.0787
+          },
+          "grace_minus_vasp_min_A": 0.005786585370261221,
+          "initial_min_A": 3.036941269739659,
+          "vasp_closest_min_CN": 5,
+          "vasp_closest_pair": [
+            1,
+            2
+          ],
+          "vasp_min_by_CN": {
+            "5": 2.9571,
+            "6": 2.9972,
+            "9": 3.0787
+          },
+          "vasp_pbe_min_A": 2.957071571036759
+        },
+        "Ti-W": {
+          "cordero_0p8_floor_A": 2.5760000000000005,
+          "grace_closest_min_CN": 9,
+          "grace_closest_pair": [
+            5,
+            11
+          ],
+          "grace_min_A": 2.932020575210922,
+          "grace_min_by_CN": {
+            "9": 2.932
+          },
+          "grace_minus_vasp_min_A": -0.0015228818836470204,
+          "initial_min_A": 2.856897641601205,
+          "vasp_closest_min_CN": 9,
+          "vasp_closest_pair": [
+            5,
+            11
+          ],
+          "vasp_min_by_CN": {
+            "9": 2.9335
+          },
+          "vasp_pbe_min_A": 2.933543457094569
+        },
+        "W-W": {
+          "cordero_0p8_floor_A": 2.5920000000000005,
+          "grace_closest_min_CN": 4,
+          "grace_closest_pair": [
+            14,
+            15
+          ],
+          "grace_min_A": 2.661961864857309,
+          "grace_min_by_CN": {
+            "4": 2.662,
+            "8": 2.6996,
+            "9": 3.0787
+          },
+          "grace_minus_vasp_min_A": 0.012251167558910314,
+          "initial_min_A": 2.6914276460949247,
+          "vasp_closest_min_CN": 4,
+          "vasp_closest_pair": [
+            14,
+            15
+          ],
+          "vasp_min_by_CN": {
+            "4": 2.6497,
+            "8": 2.6864,
+            "9": 3.0787
+          },
+          "vasp_pbe_min_A": 2.649710697298399
+        }
+      },
+      "receipts": {
+        "contcar": {
+          "bytes": 2269,
+          "sha256": "54662818534637cb72498a823d0ca8cb45b9d0b6d43e18e254328fac03d303f0"
+        },
+        "grace_final_raw": {
+          "bytes": 2235,
+          "sha256": "d0de23e51c8e58ce2de1f2fd4441682132fb241fa5e00b713929826c840c0f7c"
+        },
+        "outcar": {
+          "bytes": 1595868,
+          "sha256": "1f4d4b0430ce6158568c1109a6e27b1c1013ecb644ed1b03449fed210452ec23"
+        }
+      },
+      "vasp_pbe": {
+        "all_max_force_eV_A": 0.01365,
+        "energy_drop_eV": -0.6650354700000207,
+        "energy_final_eV": -158.5126298,
+        "energy_initial_eV": -157.84759433,
+        "free_max_force_eV_A": 0.01365,
+        "ionic_converged": true,
+        "ionic_steps": 23,
+        "timing_present": true
+      }
+    },
+    "case_c1_r1_spacer_unpruned_v1": {
+      "atom_count": 18,
+      "description": "Literal R1 right_spacer pocket around 1-coordinated N4393/N4398 (unpruned, 18 atoms).",
+      "fixed_atom_count": 13,
+      "free_atom_count": 5,
+      "grace_3l": {
+        "all_max_force_eV_A": 4.110258775608652,
+        "energy_drop_eV": -5.07881498336792,
+        "energy_final_eV": -103.70113277435303,
+        "energy_initial_eV": -98.62231779098511,
+        "free_max_force_eV_A": 0.013670720536708173,
+        "iterations": 94
+      },
+      "initial_coordinations": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        4,
+        3,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "mobile_atom_vasp_vs_grace_rmsd_A": 0.09734202507601021,
+      "pair_minima": {
+        "N-N": {
+          "cordero_0p8_floor_A": 1.136,
+          "grace_closest_min_CN": 1,
+          "grace_closest_pair": [
+            16,
+            18
+          ],
+          "grace_min_A": 1.2585377622419254,
+          "grace_min_by_CN": {
+            "0": 2.8401,
+            "1": 1.2585,
+            "2": 2.765,
+            "3": 2.6958
+          },
+          "grace_minus_vasp_min_A": 0.0052855994060518885,
+          "initial_min_A": 2.465762547699224,
+          "vasp_closest_min_CN": 1,
+          "vasp_closest_pair": [
+            16,
+            18
+          ],
+          "vasp_min_by_CN": {
+            "0": 2.8401,
+            "1": 1.2533,
+            "2": 2.7569,
+            "3": 2.6788
+          },
+          "vasp_pbe_min_A": 1.2532521628358735
+        },
+        "N-Si": {
+          "cordero_0p8_floor_A": 1.4560000000000002,
+          "grace_closest_min_CN": 2,
+          "grace_closest_pair": [
+            6,
+            11
+          ],
+          "grace_min_A": 1.6498303060404969,
+          "grace_min_by_CN": {
+            "1": 1.7148,
+            "2": 1.6498,
+            "3": 1.708
+          },
+          "grace_minus_vasp_min_A": 0.005305304704492864,
+          "initial_min_A": 1.7147871571640858,
+          "vasp_closest_min_CN": 2,
+          "vasp_closest_pair": [
+            6,
+            11
+          ],
+          "vasp_min_by_CN": {
+            "1": 1.7148,
+            "2": 1.6445,
+            "3": 1.7008
+          },
+          "vasp_pbe_min_A": 1.644525001336004
+        },
+        "Si-Si": {
+          "cordero_0p8_floor_A": 1.7760000000000002,
+          "grace_closest_min_CN": 3,
+          "grace_closest_pair": [
+            6,
+            7
+          ],
+          "grace_min_A": 2.6233880220058046,
+          "grace_min_by_CN": {
+            "1": 2.8017,
+            "2": 2.8206,
+            "3": 2.6234
+          },
+          "grace_minus_vasp_min_A": -0.014027348841592069,
+          "initial_min_A": 2.8017478609061968,
+          "vasp_closest_min_CN": 3,
+          "vasp_closest_pair": [
+            6,
+            7
+          ],
+          "vasp_min_by_CN": {
+            "1": 2.8017,
+            "2": 2.8218,
+            "3": 2.6374
+          },
+          "vasp_pbe_min_A": 2.6374153708473966
+        }
+      },
+      "receipts": {
+        "contcar": {
+          "bytes": 2645,
+          "sha256": "a07969373aa0139482bc28579df8263fda0eab0c044a1666c93cb1e1ac0ad2af"
+        },
+        "grace_final_raw": {
+          "bytes": 2395,
+          "sha256": "9c33271b6ddd284c54c86bf1737b7d1b4e1b2d89cac9004fe4398b2b756c0252"
+        },
+        "outcar": {
+          "bytes": 3781802,
+          "sha256": "d8d6539064bfb8f4be9b3a96aa42e53176c57fbfbf078061d5983822b00c86db"
+        }
+      },
+      "vasp_pbe": {
+        "all_max_force_eV_A": 4.414577508075263,
+        "energy_drop_eV": -0.39330870999999945,
+        "energy_final_eV": -98.43182831,
+        "energy_initial_eV": -98.0385196,
+        "free_max_force_eV_A": 0.12079664962655214,
+        "ionic_converged": false,
+        "ionic_steps": 80,
+        "timing_present": true
+      }
+    },
+    "case_c2_r1_spacer_pruned_v1": {
+      "atom_count": 16,
+      "description": "Same R1 right_spacer pocket after min_coord>=2 pruning removes dangling N4393/N4398 (16 atoms).",
+      "fixed_atom_count": 13,
+      "free_atom_count": 3,
+      "grace_3l": {
+        "all_max_force_eV_A": 5.348038884514357,
+        "energy_drop_eV": -3.6334683895111084,
+        "energy_final_eV": -90.90636539459229,
+        "energy_initial_eV": -87.27289700508118,
+        "free_max_force_eV_A": 0.014025412059738363,
+        "iterations": 82
+      },
+      "initial_coordinations": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        2,
+        3,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        3,
+        3
+      ],
+      "mobile_atom_vasp_vs_grace_rmsd_A": 0.6069945879002238,
+      "pair_minima": {
+        "N-N": {
+          "cordero_0p8_floor_A": 1.136,
+          "grace_closest_min_CN": 2,
+          "grace_closest_pair": [
+            9,
+            14
+          ],
+          "grace_min_A": 2.607887119977251,
+          "grace_min_by_CN": {
+            "0": 2.8401,
+            "1": 2.7008,
+            "2": 2.6079
+          },
+          "grace_minus_vasp_min_A": -1.7763568394002505e-14,
+          "initial_min_A": 2.607887119977251,
+          "vasp_closest_min_CN": 2,
+          "vasp_closest_pair": [
+            9,
+            14
+          ],
+          "vasp_min_by_CN": {
+            "0": 2.8401,
+            "1": 2.7008,
+            "2": 2.6079
+          },
+          "vasp_pbe_min_A": 2.607887119977269
+        },
+        "N-Si": {
+          "cordero_0p8_floor_A": 1.4560000000000002,
+          "grace_closest_min_CN": 2,
+          "grace_closest_pair": [
+            6,
+            11
+          ],
+          "grace_min_A": 1.6322171235918277,
+          "grace_min_by_CN": {
+            "1": 1.7148,
+            "2": 1.6322,
+            "3": 1.7231
+          },
+          "grace_minus_vasp_min_A": -0.005233606496314991,
+          "initial_min_A": 1.7147871571640858,
+          "vasp_closest_min_CN": 2,
+          "vasp_closest_pair": [
+            3,
+            15
+          ],
+          "vasp_min_by_CN": {
+            "1": 1.7148,
+            "2": 1.6375,
+            "3": 1.7231
+          },
+          "vasp_pbe_min_A": 1.6374507300881427
+        },
+        "Si-Si": {
+          "cordero_0p8_floor_A": 1.7760000000000002,
+          "grace_closest_min_CN": 2,
+          "grace_closest_pair": [
+            6,
+            7
+          ],
+          "grace_min_A": 2.6787337891208622,
+          "grace_min_by_CN": {
+            "1": 2.8017,
+            "2": 2.6787,
+            "3": 3.0346
+          },
+          "grace_minus_vasp_min_A": -0.0739099884369061,
+          "initial_min_A": 2.8017478609061968,
+          "vasp_closest_min_CN": 2,
+          "vasp_closest_pair": [
+            6,
+            7
+          ],
+          "vasp_min_by_CN": {
+            "1": 2.8017,
+            "2": 2.7526,
+            "3": 3.0346
+          },
+          "vasp_pbe_min_A": 2.7526437775577683
+        }
+      },
+      "receipts": {
+        "contcar": {
+          "bytes": 2387,
+          "sha256": "8cac41390389cb9676dbca4c0fb6db22af710c07d6a5130f51c7301c179d559b"
+        },
+        "grace_final_raw": {
+          "bytes": 2138,
+          "sha256": "dab4ee8490f84d37735578bed2ff985118ce9def0a760f3ad7eff313d8907afc"
+        },
+        "outcar": {
+          "bytes": 4760708,
+          "sha256": "6178aa25ebe58d28d1595066b63102132cd571f88866b0491b2934ad89a24e8e"
+        }
+      },
+      "vasp_pbe": {
+        "all_max_force_eV_A": 5.046015687151002,
+        "energy_drop_eV": -3.8865636999999964,
+        "energy_final_eV": -85.6341353,
+        "energy_initial_eV": -81.7475716,
+        "free_max_force_eV_A": 0.0811733418124448,
+        "ionic_converged": false,
+        "ionic_steps": 80,
+        "timing_present": true
+      }
+    }
+  },
+  "overall_min_bond_mae_grace_vs_vasp_A": 0.017317000334314644,
+  "schema": "bravais-bridge/matched-surface-termination-dft-summary@1"
+}

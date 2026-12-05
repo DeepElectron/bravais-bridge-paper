@@ -1,0 +1,195 @@
+{
+  "schema": "bravais-bridge/tin111-hfo2-001-bounded-coincidence-plan@1",
+  "status": "FROZEN_AFTER_DISCLOSED_COINCIDENCE_PROTOTYPE_BEFORE_ONE_FORMAL_RESPONSE",
+  "drafted_at_utc": "2026-08-22T20:30:00Z",
+  "frozen_at_utc": "2026-08-22T21:38:51Z",
+  "scientific_question": "Within a complete determinant-12 two-dimensional lattice search and fixed small-strain/size budgets, does the experimental TiN(111)/monoclinic-HfO2(001) orientation family contain any HfO2-fixed coherent coincidence candidate, while reproducing the published rectangular repeat relation without constructing or admitting an atomic interface?",
+  "sources": {
+    "monoclinic_HfO2": {
+      "path": "benchmarks/nanosheet/gate_stack_source_v2/sources/hfo2-monoclinic-pathak-2020.cif",
+      "sha256": "d3583544658c4b4d8053a37f8d33100b17a9c29126174ede9796582d01ba63d4",
+      "selected_block": "combined",
+      "setting": "P 21/c unique-b",
+      "cell_A": {
+        "a": 5.1145,
+        "b": 5.1682,
+        "c": 5.29,
+        "beta_deg": 99.211
+      },
+      "surface": "(001)",
+      "surface_basis_columns_A": [[5.1145, 0.0], [0.0, 5.1682]],
+      "source_limit": "Experimental bulk coordinate source only; no surface termination or interface is admitted."
+    },
+    "rocksalt_TiN": {
+      "path": "benchmarks/nanosheet/gate_stack_source_v2/sources/tin-rocksalt-cod-1011099.cif",
+      "sha256": "9396dc26572edf5154f2bc02bc957b3889e368bbc8f8d3b69aaf0f9115ed4b9d",
+      "setting": "Fm-3m conventional cubic",
+      "lattice_A": 4.244,
+      "surface": "(111)",
+      "surface_basis": "primitive triangular columns t1=(a/sqrt(2),0), t2=(a/(2sqrt(2)),sqrt(3)a/(2sqrt(2)))",
+      "source_limit": "Experimental bulk coordinate source only; no Ti/N termination or interface is admitted."
+    },
+    "source_admission_audit": {
+      "path": "benchmarks/nanosheet/gate_stack_source_v2/source-admission-audit.json",
+      "sha256": "277d93b3350146fb6391f19ff2cc69fc0f5f4865f873d42680ef3b555498c512",
+      "required_status": "BULK_PHASE_SOURCES_ADMITTED_INTERFACES_NOT_ADMITTED"
+    }
+  },
+  "orientation_contract": {
+    "relation": "TiN(111) || monoclinic-HfO2(001)",
+    "initial_in_plane_alignment": "TiN t1 is parallel to HfO2 +a; positive surface normals and right-handed bases are retained.",
+    "HfO2_fixed_deformation": "For paired effective integer bases M_T and M_H, F = B_HfO2*M_H*(B_TiN*M_T)^-1 maps TiN into fixed HfO2.",
+    "polar_metrics": "Use F=R*U from a proper polar decomposition. Principal engineering strains are singular_stretches-1; stretch shear is abs(U01); twist is abs(atan2(R10,R00))."
+  },
+  "literature_rectangle_reproduction": {
+    "role": "Regression target and orientation-family receipt only; never a privileged winner or atomic interface.",
+    "TiN_matrix_columns": [[5, -1], [0, 2]],
+    "TiN_determinant": 10,
+    "HfO2_matrix_columns": [[3, 0], [0, 1]],
+    "HfO2_determinant": 3,
+    "expected_CIF_derived_TiN_rectangle_A": [15.004805896778537, 5.197817234185903],
+    "expected_CIF_derived_HfO2_rectangle_A": [15.3435, 5.1682],
+    "expected_TiN_engineering_strain_to_HfO2": [0.02257237484785968, -0.005698013772225785]
+  },
+  "bounded_search": {
+    "HNF_convention": "Enumerate every unique upper column-HNF [[a,b],[0,d]] with a,d>0, 0<=b<a and a*d=det.",
+    "det_TiN_max": 12,
+    "det_HfO2_max": 12,
+    "expected_HNF_count_each": 127,
+    "area_prefilter": "Because both singular stretches must lie in [0.97,1.03], retain a determinant pair only when its fixed area ratio lies in [0.97^2,1.03^2].",
+    "SL2_completeness": "Gauss-reduce each HNF basis. For F=B_H*U*(B_T)^-1 and sigma_max(F)<=1.03, each column u_j of U obeys ||B_H*u_j||<=1.03||B_T[:,j]||. Enumerate every integer vector satisfying those analytic length bounds and every ordered pair with det(U)=+1; no arbitrary coefficient cutoff is used.",
+    "metric_point_groups": {
+      "TiN_triangular": "All 12 D6 integer metric symmetries in the primitive triangular basis.",
+      "HfO2_rectangular": "The four D2 sign-reflection metric symmetries of the a-by-b rectangular lattice.",
+      "proper_correspondence_rule": "Dedup only point-group pairs with equal determinant sign, preserving a proper TiN-to-HfO2 correspondence.",
+      "scope_limit": "This is lattice-metric deduplication only; it does not assert atomic surface, termination or registry symmetry."
+    },
+    "deduplication": "Search all bounded HNF/SL2 correspondences first. Then canonicalize each passing integer-pair relation over the finite metric point groups using exact integer HNF orbit keys and exact rational B*A^-1 receipts; retain the deterministic best representative per orbit.",
+    "deterministic_ranking": "maximum absolute principal engineering strain, stretch shear, absolute twist, atom proxy, determinant sum, then integer matrices lexicographically"
+  },
+  "hard_gates": {
+    "maximum_absolute_principal_engineering_strain": 0.03,
+    "maximum_absolute_stretch_shear": 0.03,
+    "maximum_absolute_twist_deg": 0.5,
+    "atom_proxy_formula": "6*det_TiN + 12*det_HfO2",
+    "maximum_atom_proxy": 192,
+    "closed_numeric_policy": "Equality passes. Floating comparisons use only a 1e-12 arithmetic allowance; no physical epsilon is introduced."
+  },
+  "prototype_policy": {
+    "strict_response_blind": false,
+    "allowed_actions": ["synthetic_self_test", "nonwriting_full_prototype"],
+    "formal_outputs_absent_required": true,
+    "adaptation_limit": "Draft implementation defects may be repaired and nonwriting prototypes repeated, but determinants, bases, metrics and hard gates may not be tuned against candidate outcomes.",
+    "allowed_credit": "NONE"
+  },
+  "prototype_observed_before_freeze": {
+    "observed": true,
+    "strict_response_blind": false,
+    "credit_effect": "The synthetic PASS and nonwriting full-search counts were observed after the DRAFT algorithm and hard gates were written. They are disclosed deterministic drift targets only; no determinant, basis, metric or threshold was changed in response.",
+    "HNF_count_each": 127,
+    "determinant_pairs_total": 144,
+    "determinant_pairs_after_proxy": 138,
+    "determinant_pairs_after_area_and_proxy": 2,
+    "HNF_cell_pairs": 96,
+    "SL2Z_correspondences_tested": 26,
+    "principal_strain_pass": 6,
+    "stretch_shear_pass": 6,
+    "twist_pass": 1,
+    "raw_hard_pass": 1,
+    "metric_point_group_deduplicated_hard_pass": 1,
+    "bounded_result_scope": "The sole passing metric orbit is the recovered PRB rectangle within this declared finite search. This is not uniqueness of an atomic or physical interface.",
+    "complete_raw_hard_candidate_receipt_sha256": "37c4a722986e714f9856a9c3476fb9e7ce0fbc75084ab5473c25d709feeb7dcb",
+    "point_group_deduplicated_receipt_sha256": "a9793a7dc36f9f6cacc69f6fb8dda4868cedd0849ece00b2cb6869abea834827"
+  },
+  "outputs_if_later_frozen": {
+    "evaluation": "evaluation.json"
+  },
+  "future_execution_manifest_contract": {
+    "path": "execution-manifest.json",
+    "schema": "bravais-bridge/tin111-hfo2-001-coincidence-execution-manifest@1",
+    "status": "FROZEN_BEFORE_FORMAL_BOUNDED_COINCIDENCE_RESPONSE",
+    "required_top_level_fields": [
+      "schema",
+      "status",
+      "frozen_at_utc",
+      "files",
+      "runtime",
+      "inputs",
+      "prototype_disclosure",
+      "commands",
+      "retry_policy"
+    ],
+    "files": ["plan.json", "search_coincidence.py", "audit_coincidence_independent.py"],
+    "input_count": 3,
+    "runtime": "Exact Python executable/version/binary SHA, NumPy version and zlib runtime version.",
+    "prototype_disclosure": {
+      "design_prototype_observed": true,
+      "strict_response_blind": false,
+      "formal_outputs_absent": true,
+      "atomic_coordinates_constructed": false,
+      "atomistic_engine_invoked": false,
+      "post_freeze_response_observed": false
+    },
+    "commands": ["formal", "producer_check", "independent_audit", "independent_check"],
+    "retry_policy": "ONE_FORMAL_RESPONSE_NO_OVERWRITE_NO_RETRY"
+  },
+  "future_frozen_plan_status": "FROZEN_AFTER_DISCLOSED_COINCIDENCE_PROTOTYPE_BEFORE_ONE_FORMAL_RESPONSE",
+  "future_formal_status_policy": {
+    "producer_pass": "PROVISIONAL_PASS_BOUNDED_COINCIDENCE_PENDING_INDEPENDENT_AUDIT with credit NONE",
+    "producer_fail": "FAIL_BOUNDED_COINCIDENCE_SEARCH with credit NONE",
+    "audit_pass": "PASS_INDEPENDENT_BOUNDED_COINCIDENCE_AUDIT",
+    "audit_of_fail": "PASS_AUDIT_OF_FAILED_BOUNDED_COINCIDENCE_SEARCH with credit NONE",
+    "allowed_credit_after_independent_audit": "ONE_COMPLETE_DETERMINANT12_2D_TIN111_HFO2_001_COINCIDENCE_GEOMETRY_SEARCH_ONLY",
+    "formal_evaluation_schema": "bravais-bridge/tin111-hfo2-001-bounded-coincidence-evaluation@1",
+    "formal_success_outputs": {},
+    "formal_success_decision": {
+      "formal_search_available_for_use": false,
+      "atomic_coordinate_construction_authorized": false,
+      "atomistic_engine_authorized": false,
+      "interface_admitted": false,
+      "retry_authorized": false
+    },
+    "failure_required_fields": [
+      "schema",
+      "status",
+      "credit",
+      "plan_sha256",
+      "search_script_sha256",
+      "execution_manifest_sha256",
+      "error",
+      "partial_outputs",
+      "gate_results",
+      "failed_gates",
+      "outputs",
+      "decision",
+      "four_layer_progress"
+    ],
+    "failure_gate_results": {
+      "formal_search": false,
+      "independent_audit": false
+    }
+  },
+  "decision": {
+    "draft_only": true,
+    "freeze_authorized": false,
+    "formal_search_authorized": false,
+    "atomistic_engine_authorized": false,
+    "atomic_coordinate_construction_authorized": false,
+    "termination_or_registry_enumeration_authorized": false,
+    "next_action": "Run only the synthetic self-test and nonwriting prototype, disclose counts, and obtain independent review before any freeze."
+  },
+  "nonclaims": [
+    "no atomic coordinates, termination, lateral registry, interface distance, stoichiometry choice or relaxation",
+    "no TiN/HfO2 interface admission, adhesion, energy, force, stress, band alignment, contact or transport credit",
+    "no surface reconstruction, polarity compensation, oxygen exchange, intermixing or defect model",
+    "no amorphous-HfO2, process, grain-population, device, reliability or production validity",
+    "a low-strain coincidence lattice is not evidence that a coherent physical interface forms"
+  ],
+  "four_layer_plan": {
+    "L1_construction_accuracy": "Exhaustively enumerate and independently receipt only the bounded two-dimensional lattice correspondences and reproduce the literature rectangle.",
+    "L2_numerical_executability": "Local integer/linear-algebra search only; no atomistic engine or coordinates.",
+    "L3_physical_credibility": "Bulk experimental cells and a literature orientation hypothesis constrain geometry only; interface physics remains absent.",
+    "L4_decision_usability": "A passing candidate can at most justify a later, separately authorized termination/registry construction study."
+  },
+  "stop_rule": "While DRAFT, self-tests and disclosed nonwriting prototypes may repeat during implementation repair and grant no credit. A later mechanical freeze may authorize exactly one formal evaluation response, nonwriting producer replay and one independent audit; no overwrite, retry, threshold adaptation, coordinate construction, engine execution or interface promotion is allowed."
+}

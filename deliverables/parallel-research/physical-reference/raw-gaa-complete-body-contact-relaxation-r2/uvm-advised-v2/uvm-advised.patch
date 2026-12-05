@@ -1,0 +1,114 @@
+--- original/pair_grace_3l_kokkos.cpp
++++ uvm-advised/pair_grace_3l_kokkos.cpp
+@@ -47,6 +47,11 @@
+ #include <string>
+ #include <unordered_set>
+ #include <vector>
++
++#ifdef BRAVAIS_3L_UVM_ADVISED_GLOBALS
++#include <cstring>
++#include <cuda_runtime_api.h>
++#endif
+ 
+ using namespace LAMMPS_NS;
+ 
+@@ -2168,6 +2173,61 @@
+ template<class DeviceType, typename NNScalarT, typename GeomScalarT>
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::grow_global(int nall)
+ {
++#ifdef BRAVAIS_3L_UVM_ADVISED_GLOBALS
++  using t_nn_3d_uvm = Kokkos::View<NNScalar***, typename t_nn_3d::array_layout,
++                                   Kokkos::CudaUVMSpace>;
++  int managed_device = 0;
++  cudaGetDevice(&managed_device);
++  auto alloc_advised_uvm_3d = [&](t_nn_3d &dst, const char *label, int d0, int d1, int d2) {
++    if ((int) dst.extent(0) < d0 || (int) dst.extent(1) != d1 || (int) dst.extent(2) != d2) {
++      dst = t_nn_3d();
++      t_nn_3d_uvm uvm(Kokkos::view_alloc(Kokkos::WithoutInitializing, std::string(label)), d0, d1, d2);
++      const size_t nbytes = uvm.span() * sizeof(NNScalar);
++      if (cudaMemAdvise(uvm.data(), nbytes, cudaMemAdviseSetPreferredLocation, cudaCpuDeviceId) != cudaSuccess ||
++          cudaMemAdvise(uvm.data(), nbytes, cudaMemAdviseSetAccessedBy, managed_device) != cudaSuccess ||
++          cudaMemPrefetchAsync(uvm.data(), nbytes, cudaCpuDeviceId) != cudaSuccess ||
++          cudaDeviceSynchronize() != cudaSuccess) {
++        error->all(FLERR, "GRACE-3L UVM advised allocation failed");
++      }
++      std::memset(uvm.data(), 0, nbytes);
++      dst = uvm;
++    }
++  };
++  alloc_advised_uvm_3d(d_I_global, "g3l:I_global_uvm_cpu", nall, I_n_funcs, I_n_out);
++  alloc_advised_uvm_3d(d_grad_I_global, "g3l:grad_I_global_uvm_cpu", nall, I_n_funcs, I_n_out);
++  alloc_advised_uvm_3d(d_eq2_norm_global, "g3l:eq2_norm_global_uvm_cpu", nall, I2_n_funcs, I2_n_out);
++  alloc_advised_uvm_3d(d_eq2_norm_adj, "g3l:eq2_norm_adj_uvm_cpu", nall, I2_n_funcs, I2_n_out);
++  if (lmp->kokkos->forward_pair_comm_legacy) {
++    if ((int) h_I_global.extent(0) < nall)
++      h_I_global = Kokkos::create_mirror_view(d_I_global);
++    if ((int) h_eq2_norm_global.extent(0) < nall)
++      h_eq2_norm_global = Kokkos::create_mirror_view(d_eq2_norm_global);
++  }
++  if (lmp->kokkos->reverse_pair_comm_legacy) {
++    if ((int) h_grad_I_global.extent(0) < nall)
++      h_grad_I_global = Kokkos::create_mirror_view(d_grad_I_global);
++    if ((int) h_eq2_norm_adj.extent(0) < nall)
++      h_eq2_norm_adj = Kokkos::create_mirror_view(d_eq2_norm_adj);
++  }
++  // Compact [nall, 32, 1] rho1/rho2 norm/adjoint buffers (~356 MiB total at 730k atoms)
++  // remain in fast device CudaSpace VRAM!
++  if ((int) d_rho1_norm_full.extent(0) < nall) {
++    MemKK::realloc_kokkos(d_rho1_norm_full, "g3l:rho1_norm_full", nall,
++                          (int) d_rho1_norm.extent(1), (int) d_rho1_norm.extent(2));
++  }
++  if ((int) d_rho2_norm_full.extent(0) < nall) {
++    MemKK::realloc_kokkos(d_rho2_norm_full, "g3l:rho2_norm_full", nall,
++                          (int) d_rho2_norm.extent(1), (int) d_rho2_norm.extent(2));
++  }
++  if ((int) d_rho1_norm_adj.extent(0) < nall) {
++    MemKK::realloc_kokkos(d_rho1_norm_adj, "g3l:rho1_norm_adj", nall,
++                          (int) d_rho1_norm.extent(1), (int) d_rho1_norm.extent(2));
++  }
++  if ((int) d_rho2_norm_adj.extent(0) < nall) {
++    MemKK::realloc_kokkos(d_rho2_norm_adj, "g3l:rho2_norm_adj", nall,
++                          (int) d_rho2_norm.extent(1), (int) d_rho2_norm.extent(2));
++  }
++#else
+   if ((int) d_I_global.extent(0) < nall) {
+     MemKK::realloc_kokkos(d_I_global, "g3l:I_global", nall, I_n_funcs, I_n_out);
+     MemKK::realloc_kokkos(d_grad_I_global, "g3l:grad_I_global", nall, I_n_funcs, I_n_out);
+@@ -2214,6 +2274,8 @@
+     MemKK::realloc_kokkos(d_rho2_norm_adj, "g3l:rho2_norm_adj", nall,
+                           (int) d_rho2_norm.extent(1), (int) d_rho2_norm.extent(2));
+   }
++
++#endif
+ }
+ 
+ // ======================================================================
+@@ -6086,7 +6148,14 @@
+   // loop. It is an [nall] buffer that compute_A3_spbf_bwd atomic_add-scatters
+   // across ALL chunks; zeroing it per-chunk (its old spot, inside the loop)
+   // would wipe earlier chunks' contributions under multi-chunk.
+-  if (!do_energy_only) Kokkos::deep_copy(d_eq2_norm_adj, NNScalar(0.0));
++  if (!do_energy_only) {
++#ifdef BRAVAIS_3L_UVM_ADVISED_GLOBALS
++    Kokkos::fence();
++    std::memset(d_eq2_norm_adj.data(), 0, d_eq2_norm_adj.span() * sizeof(NNScalar));
++#else
++    Kokkos::deep_copy(d_eq2_norm_adj, NNScalar(0.0));
++#endif
++  }
+   chunk_size = MIN(chunksize, inum);
+   chunk_offset = 0;
+   while (chunk_offset < inum) {
+@@ -6368,7 +6437,12 @@
+   const bool single_chunk = (chunk_size >= inum);
+   // Task 3.5b: zero the round-1 message adjoint ONCE before the loop ([nall]
+   // buffer, atomic_add-scattered by compute_A2_spbf_bwd across ALL chunks).
++#ifdef BRAVAIS_3L_UVM_ADVISED_GLOBALS
++  Kokkos::fence();
++  std::memset(d_grad_I_global.data(), 0, d_grad_I_global.span() * sizeof(NNScalar));
++#else
+   Kokkos::deep_copy(d_grad_I_global, NNScalar(0.0));
++#endif
+   while (chunk_offset < inum) {
+     if (chunk_size > inum - chunk_offset)
+       chunk_size = inum - chunk_offset;

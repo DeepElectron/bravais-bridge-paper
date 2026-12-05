@@ -1,0 +1,162 @@
+{
+  "device_id": "provisional-core-gaa-device-v1",
+  "engine_eligible": false,
+  "inputs": {
+    "coverage_audit": {
+      "bytes": 44907,
+      "sha256": "8ebe02136f94d509af07d18b364340dc3c11862f3f2f471f762da0b2df0c294c",
+      "source_path": "benchmarks/nanosheet/device-shape-material-coverage-audit-v2.json",
+      "staged_path": "coverage-audit.json"
+    },
+    "csg_atom_map": {
+      "bytes": 1963042,
+      "sha256": "b8ee469dbaf9053347e671922272f41eeba605bca0e91635133db836041d36ae",
+      "source_path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-map-v2.jsonl",
+      "staged_path": "csg-atom-map.jsonl"
+    },
+    "csg_atoms": {
+      "bytes": 662566,
+      "sha256": "084ef8f422f4c3b8c0893109622a24e05c7b284f57bbea64751eb97670633a93",
+      "source_path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atoms-v2.extxyz",
+      "staged_path": "csg-atoms.extxyz"
+    },
+    "csg_lineage": {
+      "bytes": 451615,
+      "sha256": "ca7c95cb266035067daa93506057afdce1f1ed4cd1cd443d015370823d8fd144",
+      "source_path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-lineage-v2.json",
+      "staged_path": "csg-lineage.json"
+    },
+    "csg_recipe": {
+      "bytes": 8881,
+      "sha256": "f170bda27a0de586f647a79a7de687343793eddbd4b5f7cbb03228549cd2a438",
+      "source_path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atomization-recipe-v2.json",
+      "staged_path": "csg-recipe.json"
+    },
+    "csg_scene": {
+      "bytes": 13355,
+      "sha256": "14acb5836fc4d23f5cd6ecbc378f28a6c86f364fb55ba149868fb411d9a771f4",
+      "source_path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-canonical-v2.json",
+      "staged_path": "csg-scene.json"
+    },
+    "gate_stack_audit": {
+      "bytes": 10890,
+      "sha256": "21b6f4c5db9d7d784e769f10a5fc3ff95c958e9d1de6c3ff6a3d72cacae06d1b",
+      "source_path": "benchmarks/nanosheet/four-layer-candidate-v2-audit-result.json",
+      "staged_path": "gate-stack-audit.json"
+    },
+    "gate_stack_component": {
+      "bytes": 2210752,
+      "sha256": "c4d0154bdf8cedaf6b0dc2fca9d8d99447483e6ba21328c3e8afebbcbe26bf30",
+      "source_path": "benchmarks/nanosheet/candidates/four-layer-capsule-v2-d4p224/nanosheet_4layer_v2.extxyz",
+      "staged_path": "gate-stack-component.extxyz"
+    },
+    "gate_stack_source_audit": {
+      "bytes": 11925,
+      "sha256": "277d93b3350146fb6391f19ff2cc69fc0f5f4865f873d42680ef3b555498c512",
+      "source_path": "benchmarks/nanosheet/gate_stack_source_v2/source-admission-audit.json",
+      "staged_path": "gate-stack-source-audit.json"
+    },
+    "nisi_component_audit": {
+      "bytes": 10696,
+      "sha256": "5b62a745baf3d3e5ea33003f9d073ec50fa08ffcf625d66e37db733d02005206",
+      "source_path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-bulk-source-admission.json",
+      "staged_path": "nisi-component-audit.json"
+    },
+    "sinx_component_audit": {
+      "bytes": 6942,
+      "sha256": "8d288c260639798bebbb11cc8fe8c4ebe5a5db71b1be15d85f96dfc6c6a6813d",
+      "source_path": "benchmarks/nanosheet/spacer_contact_source_v2/asi3n4_component_admission_v1/evaluation.json",
+      "staged_path": "sinx-component-audit.json"
+    },
+    "sinx_target_fact_pack": {
+      "bytes": 22645,
+      "sha256": "129550f29406302ddf6af5e599158213e6c5f678cd42da3954022806f091aef3",
+      "source_path": "benchmarks/nanosheet/spacer_contact_source_v2/si_sinx_fact_pack_v1/real-device-adjacency-fact-pack.json",
+      "staged_path": "sinx-target-fact-pack.json"
+    },
+    "w_component_parameter": {
+      "bytes": 2138,
+      "sha256": "e61f88e46230a6b3e2b4599581c7a389a9f4bc90c7a212e7d44e3872c8edd570",
+      "source_path": "benchmarks/nanosheet/material-templates/bcc-w-construction-parameter-v1.json",
+      "staged_path": "w-component-parameter.json"
+    }
+  },
+  "observed": {
+    "atom_map": {
+      "atom_ids_contiguous": true,
+      "atom_uids_unique": true,
+      "region_counts": {
+        "channel": 393,
+        "contacts": 1310,
+        "gate": 1941,
+        "spacers": 178
+      },
+      "rows": 3822
+    },
+    "atom_map_copy_sha_matches_input": true,
+    "atoms": {
+      "atom_count": 3822,
+      "atom_ids_contiguous": true,
+      "atom_uids_unique": true,
+      "coordinate_rows_sha256": "0748edfdd6c33e2525eaa60f94c864afb4de3a7eecc26217fc9c69865b91a3e2",
+      "element_counts": {
+        "N": 1069,
+        "Si": 468,
+        "Ti": 975,
+        "W": 1310
+      },
+      "header": "Lattice=\"240.0000000000 0.0000000000 0.0000000000 0.0000000000 160.0000000000 0.0000000000 0.0000000000 0.0000000000 120.0000000000\" Properties=species:S:1:pos:R:3:atom_id:I:1:atom_uid:S:1:region:S:1:interfaces:S:1:source_site:S:1 pbc=\"F F F\" credit=\"CONSTRUCTION_MEMBERSHIP_ONLY\"",
+      "region_counts": {
+        "channel": 393,
+        "contacts": 1310,
+        "gate": 1941,
+        "spacers": 178
+      }
+    },
+    "coordinate_copy_sha_matches_input": true,
+    "cross_scene_coordinate_merge_count": 0,
+    "model_or_engine_call_count": 0,
+    "remote_builder_call_count": 1,
+    "source_semantics": {
+      "coverage_status": "BROAD_CONSTRUCTION_COVERAGE_SPARSE_PHYSICAL_CREDIT",
+      "gate_stack_component_status": "PASS_CONSTRUCTION_SCENE_AUDIT",
+      "lineage_coverage": {
+        "all_atom_ids_contiguous": true,
+        "atom_rows_reverse_maps_match": true,
+        "interface_reverse_maps_match": true,
+        "missing_atom_ids": [],
+        "region_coverage_complete": true,
+        "region_overlap_atom_ids": []
+      },
+      "lineage_status": "VALID_CONSTRUCTION_ATOM_MAPPING",
+      "recipe_id": "threejs-gaa-contact-spacer-atomization-v2-bcc-w",
+      "scene_pbc": [
+        false,
+        false,
+        false
+      ],
+      "scene_source_status": "PROGRAMMATIC_DEMONSTRATION_NOT_MEASURED_DEVICE"
+    }
+  },
+  "outputs": {
+    "atom-map.jsonl": {
+      "bytes": 1963042,
+      "sha256": "b8ee469dbaf9053347e671922272f41eeba605bca0e91635133db836041d36ae"
+    },
+    "device.extxyz": {
+      "bytes": 662566,
+      "sha256": "084ef8f422f4c3b8c0893109622a24e05c7b284f57bbea64751eb97670633a93"
+    },
+    "region-graph.json": {
+      "bytes": 12678,
+      "sha256": "720b149284e416f0fd78328a33c208400f1d364b38415db46c3af4e17550ee5b"
+    }
+  },
+  "physical_credit": "NONE",
+  "plan": {
+    "bytes": 14677,
+    "sha256": "b3e4158a9ab92b53d1cf4d4c75e6957ca2a18d97273a3de7f58a1d19835882c2"
+  },
+  "schema": "bravais-bridge/full-device-remote-construction-manifest@1",
+  "status": "REMOTE_CONSTRUCTION_PRODUCT_PENDING_INDEPENDENT_AUDIT"
+}

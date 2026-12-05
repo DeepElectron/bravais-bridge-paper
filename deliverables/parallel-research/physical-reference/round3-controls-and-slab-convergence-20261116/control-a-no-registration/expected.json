@@ -1,0 +1,22 @@
+{
+  "data": {
+    "bytes": 276670,
+    "sha256": "da94e980279a527dc57ca7039ec773292bce845aef357a6ffeae4481f286e411"
+  },
+  "anchors": {
+    "bytes": 2797,
+    "sha256": "0b6a4a7cb47f355a80a8f393c835747b3932b832bb24741bb3a8d3164b48fb36"
+  },
+  "deck": {
+    "bytes": 1820,
+    "sha256": "596752fdef1ce8e6e874cd37859b580bebd36f83751481e2ce667b6a88a4035a"
+  },
+  "binary": {
+    "bytes": 122054928,
+    "sha256": "7dbb1393d73572411399481e18b0728d21f9f0e6168f0931166e85511ca9bc25"
+  },
+  "model": {
+    "bytes": 441377086,
+    "sha256": "10d390ebb8d4ee36bd9ea3df268327dbb92de598fabcec40d0e6a93085422916"
+  }
+}

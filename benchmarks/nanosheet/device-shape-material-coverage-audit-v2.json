@@ -1,0 +1,327 @@
+{
+  "schema": "bravais-bridge/device-shape-material-coverage-audit@2",
+  "audited_at_utc": "2026-08-26T13:48:48Z",
+  "status": "BROAD_CONSTRUCTION_COVERAGE_SPARSE_PHYSICAL_CREDIT",
+  "question": "What has actually been established across materials, interfaces, full-device shapes, curvature and bending, and what remains closest to the North Star?",
+  "plain_answer": "The repository has many geometry and engine runs, but they are not interchangeable with physical validation. Si/SiGe remains the only family with bounded positive planar model-versus-DFT evidence; H6/H7 is only a numerical sentinel, periodic curvature remains INCONCLUSIVE, and explicit folding fails parent equivalence by5.1288x. HfO2/TiN, SiO2/HfO2 and TiN/W remain construction/metric/sparse-label limited; bonded Si/SiO2 is a robust local negative. NiSi/Si now has one VASP label and one terminally valid MACE response after three zero-response runtime failures. The typed3 v4 policy validates all14617 runtime rows and produces80 finite forces, but the frozen same-coordinate screen formally FAILS:7/8 gates pass, full RMSE0.0957 and vector p950.391 pass, while median force-direction cosine is0.4785<0.9. Force magnitudes correlate strongly but are systematically lower;24/80 directions are negative. This is one synthetic fixed-coordinate negative screen, not general MACE or real-interface accuracy. No curved material stack has an admitted independent physical label or device credit.",
+  "north_star_relation": "Progress is counted by reproducible evidence that can change a real scientific decision, not by artifact or run count. Construction accuracy has highest weight; an engine success on a placeholder or chemically invalid interface is not promoted to material credit.",
+  "scope_counts": {
+    "declared_material_groups": 21,
+    "required_interface_pairs": 7,
+    "required_interface_status_distribution": {
+      "BOUNDED_POSITIVE_EXACT_LABELS": 1,
+      "EXACT_CONSTRUCTION_ROBUST_LOCAL_NEGATIVE": 1,
+      "ONE_EXACT_TOPOLOGY_LEDGER_ONE_SPARSE_LABEL_PROPER_INTERNAL_FRAME_CHEMICAL_AND_SOURCE_ORIENTATION_HOLD": 1,
+      "ONE_SYNTHETIC_FIXED_CONFIGURATION_DFT_LABEL_INTERFACE_NOT_ADMITTED": 1,
+      "FINITE_METHOD_INSPIRED_ATOMIC_HYPOTHESIS_LIBRARY_INTERFACE_NOT_ADMITTED": 1,
+      "MIXED_SOURCE_SYNTHETIC_2D_METRIC_CONTROL_INTERFACE_NOT_ADMITTED": 1,
+      "BULK_COMPONENT_SOURCE_ONLY_INTERFACE_NOT_ADMITTED": 1
+    },
+    "chemically_admitted_curved_interface_with_independent_label": 0,
+    "source_lineaged_curved_interface_construction_controls": 1,
+    "source_lineaged_curved_interface_clearance_controls": 1,
+    "source_lineaged_curved_interface_dependency_buffer_controls": 1,
+    "source_lineaged_curved_interface_numerical_boundary_invariance_controls": 1,
+    "remote_si_sige_curved_GRACE_paired_responses": 1,
+    "remote_si_sige_curved_GRACE_engine_invocations": 2,
+    "source_lineaged_periodic_curvature_method_controls": 1,
+    "remote_si_sige_periodic_control_combined_responses": 1,
+    "remote_si_sige_periodic_control_GRACE_engine_invocations": 2,
+    "remote_si_sige_periodic_control_VASP_engine_invocations": 2,
+    "periodic_curvature_method_controls_with_valid_DFT_signal": 1,
+    "periodic_curvature_method_controls_with_model_accuracy_credit": 0,
+    "source_lineaged_periodic_curvature_vasp_folding_sensitivity_construction_controls": 1,
+    "periodic_curvature_vasp_folding_sensitivity_controls_READY_NOT_AUTHORIZED": 0,
+    "periodic_curvature_vasp_folding_sensitivity_controls_completed": 1,
+    "periodic_curvature_vasp_folding_sensitivity_controls_formal_FAIL": 1,
+    "remote_si_sige_vasp_folding_sensitivity_responses": 1,
+    "remote_si_sige_vasp_folding_sensitivity_engine_invocations": 1,
+    "remote_si_sige_vasp_folding_sensitivity_preengine_staging_failures": 1,
+    "bounded_2d_interface_coincidence_geometry_controls": 3,
+    "exact_checkpoint_direct_Ni_Si_vocabulary_controls": 1,
+    "remote_nisi_si_authorized_attempts": 5,
+    "remote_nisi_si_model_responses": 1,
+    "remote_nisi_si_mace_zero_response_runtime_failures": 3,
+    "nisi_si_torch_hashed_entrypoint_mismatch_domain": 2,
+    "nisi_si_complete_runtime_RECORD_mismatch_domain": 3,
+    "nisi_si_mace_same_coordinate_screens_completed": 1,
+    "nisi_si_mace_same_coordinate_screens_formal_FAIL": 1,
+    "local_model_runtime_packages_installed": 0,
+    "remote_nisi_si_DFT_resource_byte_branches": 2,
+    "remote_nisi_si_DFT_executable_branches": 1,
+    "remote_nisi_si_DFT_responses": 1,
+    "exact_planar_method_controls_with_one_sparse_DFT_label": 1,
+    "independently_audited_exact_planar_topology_ledgers": 1,
+    "byte_preserving_orientation_semantic_amendments": 1,
+    "method_inspired_atomic_interface_hypothesis_libraries": 1,
+    "full_device_shape_with_physical_material_credit": 0
+  },
+  "required_interface_matrix": [
+    {
+      "interface": "Si/SiO2",
+      "construction": "PASS_ONE_EXACT_PERIODIC_BONDED_612_ATOM_CONFIGURATION",
+      "numerical_execution": "ABACUS PBE exact static labels at scf_thr 1e-6 and 1e-7; five-sample SevenNet and MACE executions; seven archived GRACE operational samples",
+      "physical_result": "ROBUST_LOCAL_NEGATIVE: the interface-144 gate passes 0/14 GRACE comparisons across two DFT endpoints and seven operational samples, 0/10 SevenNet comparisons and 0/10 MACE comparisons across two DFT endpoints and five operational samples per alternative model",
+      "largest_limit": "One planar seed, zero accepted annealing moves, no curved bonded construction, no adhesion/process/finite-temperature evidence",
+      "decision": "Do not launch MLIP interface relaxation or claim the project interface force gate passes",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/si_il_bonded_v2_abacus_dft_v1/evaluation-v2.json", "sha256": "c3d7d64438f2c37f6e8db686deb5c664cb3170abd83ea58cfcb800e5ca18dc77"},
+        {"path": "benchmarks/nanosheet/si_il_bonded_v2_abacus_scf_sensitivity_v1/evaluation-v2.json", "sha256": "4d0dacc61d4ffe1eaff9f3fbbe5f5a22728b3469702dd02de95707e0bf20f07b"},
+        {"path": "benchmarks/nanosheet/si_il_bonded_v2_alt_mlip_v1/evaluation.json", "sha256": "e9730860103be819fbab8b008ecdddb57d2735edfd7e2073ed699aae899bd0e6"},
+        {"path": "benchmarks/nanosheet/si_il_bonded_v2_sevennet_v1/evaluation.json", "sha256": "fe8c17223a848c76558672e739c2683cdbde34497eca9fcf10d0e89f781a2af8"}
+      ]
+    },
+    {
+      "interface": "Si/SiGe",
+      "construction": "PASS_ORDERED_COHERENT_AND_FINITE_16_SITE_RANDOM_OCCUPANCY_ENUMERATION",
+      "numerical_execution": "26 ordered GRACE cases, 24 random-occupancy GRACE representatives, six deterministic Ge_d-specific DFT occupancy labels, one mutual fixed-cell relaxation basin, one exact remote curved H6/H7 GRACE target-only pair, one exact 96-atom periodic-corrugation response with two GRACE plus two VASP invocations and no retry, one preserved explicit-folding staging rejection before marker with zero VASP invocation/response, and one corrected explicit-folding response with one VASP invocation/no retry and a formal FAIL",
+      "physical_result": "BOUNDED_POSITIVE: all six force gates pass; same-composition relative energies Pearson 0.9867, Spearman 1.0, 15/15 pair ordering, 0.0171 eV RMSE",
+      "largest_limit": "Only 6/2102 occupancy orbits are DFT-labeled; Ge versus Ge_d sensitivity fails its p95 gate; no defects, finite temperature or population validity. The928-atom curved descendant has zero atoms satisfying its conservative two-hop support certificate. H6/H7 passes one numerical-boundary sentinel. The periodic method control has a valid DFT signal and favorable report-only GRACE errors, but its VASP planar folding replication fails8e-5 versus5e-5. The exact explicit-folding successor executes the intended method and passes three-tile spread, yet all-96 parent equivalence fails2.5644e-4 versus5e-5. Curvature accuracy remains NONE.",
+      "decision": "Use planar evidence only for bounded fixed-cell screening and H6 only as one numerical embedding sentinel. Preserve the periodic-control INCONCLUSIVE, attempt-001 staging failure, original parser-induced INCONCLUSIVE and append-only formal folding FAIL. Close the exact folding successor without rerun/tuning and do not consume favorable corrugation error metrics as model accuracy.",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_attempt_003/population-validation.json", "sha256": "435cffee68705b6b3e6ebff1716a8981a379ce841e3a2fb93e6adcf0b629bd95"},
+        {"path": "benchmarks/nanosheet/si_sige_paired_relaxation_grace_cross_v1/mutual-relaxation-outcome.json", "sha256": "dea0279cdfbe9ace98507a8766731ffe3622c411b83c9aab587e253c68ad0167"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_h6_h7_grace_invariance_v1/attempt-001-outcome.json", "sha256": "9ff3c905e8aba6f0e5ce5717892855920992bd9ebd99818be234a53462719bce"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_method_control_v1/attempt-001-outcome.json", "sha256": "e20566af776981ef2159eb6dbcda65b70f7a51e2bd2f40f4130d3773acb25a60"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_vasp_folding_sensitivity_v1/construction-manifest.json", "sha256": "c072c9aa677a6f2c1c4ed16565ef8b1f354ba969aeaadbe01b5f8f4b941c0292"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_vasp_folding_sensitivity_v1/construction-evaluation.json", "sha256": "1d8b329cab479e53f4e34d7d090806033c95baf4035c7a64d00fa1bc30c29625"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_vasp_folding_sensitivity_v1/prelaunch-staging-failure-attempt-001.json", "sha256": "bc09734eb444fd28cccc546800577b7d8371e2058827fae3a73249a74e68bc81"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_vasp_folding_sensitivity_v1/draft_execution/execution-manifest.json", "sha256": "e67acda63a1b393e31cda8e583acdc5c46e1774d8389eb828bfb2629d7567fac"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_vasp_folding_sensitivity_v1/draft_execution/launch-authorization.json", "sha256": "a30879b4150e77939cec65f48af2e2efbdb102d777ff0f5ef277a203b58beb76"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_vasp_folding_sensitivity_v1/attempt-002-outcome.json", "sha256": "057f2958d82d45bc5581e1d18e214771c51ba52d53a37c8c895b2dbe28b395c3"},
+        {"path": "benchmarks/nanosheet/si_sige_periodic_curvature_vasp_folding_sensitivity_v1/attempt-002-outcome-audit.json", "sha256": "b43d93269319efc1f5650d0a7fcbd99ec120e5741715c16b17779f4260a80f1c"}
+      ]
+    },
+    {
+      "interface": "TiN/W",
+      "construction": "PASS_ONE_PREDECLARED_EXACT_ANALYTIC_N_TOP_PLANAR_METHOD_CONTROL_WITH_INDEPENDENT_293_RECORD_TOPOLOGY_LEDGER_AND_BYTE_PRESERVING_RIGHT_HANDED_INTERNAL_FRAME; HOLD_CHEMICAL_SOURCE_ORIENTATION_AND_200_CASE_FAMILY_ADMISSION",
+      "numerical_execution": "200/200 deterministic fixed-coordinate GRACE behavior cases are finite. The predeclared N-top base has one valid VASP/PBE-D2 fixed-coordinate response and a same-coordinate GRACE response; all transferred exploratory force gates pass. The other 199 cases have no independent label.",
+      "physical_result": "ONE_UNRELAXED_EXPLORATORY_DFT_GRACE_FORCE_SCREEN_NO_INTERFACE_POPULATION_OR_PHYSICS",
+      "largest_limit": "The exact N-top parent now has independently replayed analytic lineage, 100 source slots, 88 retained directed slots, 12 surface cuts, five cross-proximity images and 40 A z-wrap clearance. Those contacts are not chemical bonds and do not replace six interface-facing source cuts. The frozen recipe's literal TiN axis triple has determinant -1, but the exact 15-atom bytes are pointwise invariant under the symmetry-equivalent y reflection, so an append-only sidecar selects a proper right-handed internal frame without changing coordinates, topology or labels. Cho supports TiN facets and amorphous-like W, not the project's bcc-W(001) source orientation, registry, gap or strain split. The other 199 behavior cases still lack topology audit and independent labels.",
+      "decision": "Use the right-handed internal frame and the 293-record ledger only for exact same-coordinate interpretation and topology regression of the N-top method control. Do not treat the semantic correction as source-backed orientation, treat contacts as bonds, admit chemistry, extend credit to the 200-case family, infer registry preference, transfer paper adhesion/sliding results, launch more cases, construct a curved descendant or call TiN/W validated. Request W phase/process coordinates and direct orientation evidence first.",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/tin_w_grace_boundary_v1/behavior-characterization.json", "sha256": "9545096a2d47e43afbcea5410e22f28589572f995fbf04e17014f28b7da4028f"},
+        {"path": "benchmarks/nanosheet/tin_w_coupon_v1/manifest.json", "sha256": "5a3db902b4a9e25a6bf00ab11d312435efc119b282ae00e87f9ddb2f022f22ba"},
+        {"path": "benchmarks/nanosheet/tin_w_coupon_v1/attempt-002-outcome.json", "sha256": "e820a2779ee090ce8e23ed4b1a4f9e62b01e1b2114bd75868d0346269d28a258"},
+        {"path": "benchmarks/nanosheet/tin-w-interface-evidence-reclassification-v1.json", "sha256": "37a9e0d1ac416961a13dd5ef5a6f0fdb8b1e11ccee335e46ce0ad07e7c4dce6a"},
+        {"path": "benchmarks/nanosheet/tin_w_coupon_v1/topology_audit_v1/topology-ledger.jsonl.gz", "sha256": "4e1a75b463c7b2f79d0dddd8a3c3f8acd8563417efcb36a7fd8749aa1868017f"},
+        {"path": "benchmarks/nanosheet/tin_w_coupon_v1/topology_audit_v1/evaluation.json", "sha256": "4565a6007d119d7d035b7a12f3e791b5dcc6213f1677c0743fa7549b7c12b55b"},
+        {"path": "benchmarks/nanosheet/tin_w_coupon_v1/topology_audit_v1/independent-audit.json", "sha256": "b498072b1afa891862e3760795263e9d6b6becd064d5b6b4f56ebc3be26071be"},
+        {"path": "benchmarks/nanosheet/tin_w_coupon_v1/topology_audit_v1/orientation-semantic-amendment.json", "sha256": "d6d39898f947ca4192abb16daa15b366c084b7e5dc97177240c5a3752f0e0c06"}
+      ]
+    },
+    {
+      "interface": "SiO2/HfO2",
+      "construction": "PASS_INDEPENDENT_DETERMINANT12_MIXED_SOURCE_SYNTHETIC_2D_METRIC_CONTROL_FOR_GEOMETRY_REVIEW_ONLY; EXACT_ATOMIC_REPLAY_AND_INTERFACE_ADMISSION_BLOCKED",
+      "numerical_execution": "One complete local HNF/SL2/D4xD2 metric evaluation and independent byte replay pass; one 1500-atom HfO2 LAMMPS component preflight is finite but fails frozen force/pressure gates; no interface coordinates or engine run",
+      "physical_result": "NO_PROJECT_INTERFACE_LABEL",
+      "largest_limit": "The searched beta-cristobalite metric comes from a retired project SYNTHETIC_TARGET, not an admitted external phase coordinate. The 7.16 A project metric, secondary 7.166/7.422 A literature metrics and Prodhomme 5.23 A square are explicitly inconsistent branches. No exact cut, layer identity, registry, gap, cell-z/PBC, three bridging-O identities, relaxed coordinates or engine bundle exists.",
+      "decision": "Use the direct 1x1 low-strain relation only for bounded mixed-source geometry review. Keep atomic construction, candidate selection, engine execution, paper-response transfer and interface admission blocked until an external beta-cristobalite coordinate source and atom-resolved interface facts are hash-bound.",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/source-admission-audit.json", "sha256": "277d93b3350146fb6391f19ff2cc69fc0f5f4865f873d42680ef3b555498c512"},
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/ref40_m_hfo2_lammps_preflight_v1/interpretation-amendment.json", "sha256": "073dcffff4799f262b37fbc69a29385cdc8f76f22de970d4d3110a801e6d74fb"},
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/sio2-hfo2-atomic-construction-source-audit-v1.json", "sha256": "caeb3922f4bb9ff2c6d0a6712be6abb03e2d7422881320ca856e4bb952d353f5"},
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/sio2001_hfo2001_metric_control_v1/evaluation.json", "sha256": "abe981ad99972108e304b3e75f07967c7baf4ffb86560df8cc11f3809ff0d48c"},
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/sio2001_hfo2001_metric_control_v1/independent-audit.json", "sha256": "205480d0175db997d68f8853ae746842442cc63bde239cd1c06843f9f2a2382f"}
+      ]
+    },
+    {
+      "interface": "HfO2/TiN",
+      "construction": "PASS_INDEPENDENT_DETERMINANT12_2D_COINCIDENCE_GEOMETRY_AND_ONE_COMPLETE_72_MEMBER_SOURCE_LINEAGED_METHOD_INSPIRED_ATOMIC_HYPOTHESIS_LIBRARY; INTERFACE_NOT_ADMITTED",
+      "numerical_execution": "Local lattice search plus deterministic serialization/independent byte replay of 72x123 unrelaxed atomic hypotheses; no atomistic interaction-model run",
+      "physical_result": "NO_PROJECT_INTERFACE_LABEL",
+      "largest_limit": "All 72 coordinates use explicit arbitrary conventions because the source lacks exact layer definitions, cut phase, stacking origin, site IDs, registry, gap, normal cell and relaxed coordinates. The mapped motifs carry nonzero formal charge proxies and no polarity compensation, reconstruction or relaxation is modeled.",
+      "decision": "Use the complete unranked library only for construction review and source requests. Do not choose a winner, run an engine, transfer paper band offsets, or call any member an admitted or stable interface.",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/source-admission-audit.json", "sha256": "277d93b3350146fb6391f19ff2cc69fc0f5f4865f873d42680ef3b555498c512"},
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/tin111_hfo2001_coincidence_v1/evaluation.json", "sha256": "a13d8e7ec6be70daca6cd1e09c55d7701eb855b0d6dedb0fa235de5c2190e68f"},
+        {"path": "benchmarks/nanosheet/gate_stack_source_v2/tin111_hfo2001_coincidence_v1/independent-audit.json", "sha256": "112b9427fa2a451a49af593819ecba93256c4f03cd44a9fff37013976c328c1c"}
+        ,{"path": "benchmarks/nanosheet/gate_stack_source_v2/tin-hfo2-atomic-construction-source-audit-v1.json", "sha256": "a939e522992842cee0b5930cf40267fc7365de1584faed13d9dc934bb84e1e11"}
+        ,{"path": "benchmarks/nanosheet/gate_stack_source_v2/tin111_hfo2001_method_control_v1/method-inspired-library.jsonl.gz", "sha256": "1c16475b3611f9b693aea77d9bd87d65f4538f591755cd89f1d518a0f3f08d1f"}
+        ,{"path": "benchmarks/nanosheet/gate_stack_source_v2/tin111_hfo2001_method_control_v1/evaluation.json", "sha256": "a88cb116ae73ceaff035fd3decc1aed2ab33e20a077720b266a8f73e7695cac9"}
+        ,{"path": "benchmarks/nanosheet/gate_stack_source_v2/tin111_hfo2001_method_control_v1/independent-audit.json", "sha256": "0ef946196ec454b3694fb235b0d6136423690b3d5be1da4c363c15bd66ffc7fa"}
+      ]
+    },
+    {
+      "interface": "Si/Si3N4",
+      "construction": "ONE_PUBLISHED_PBE_A_SI3N4_BULK_COMPONENT_ADMITTED; SIX_FIELD_TARGET_FACT_ACCEPTANCE_CONTRACT_COMPLETE; ACTUAL_DEVICE_ADJACENCY_NOT_ESTABLISHED; CURRENT_FRONTEND_HAS_CHANNEL_SPACER_GAP",
+      "numerical_execution": "No project interface run; published generator input bytes acquired but not executed",
+      "physical_result": "ONE_AUTHOR_PUBLISHED_PBE_BULK_COORDINATE_PROVENANCE_ONLY; LITERATURE_METHOD_TARGETS_NO_PROJECT_INTERFACE_LABEL",
+      "largest_limit": "The required pair is provisional scope rather than an as-built adjacency. The only current spacer scene explicitly declares channel__spacers as a gap with an observed 8.110 A minimum. No authoritative CAD patch, Si facet, Si:N:H:O policy, process, transition, thickness/curvature, boundary condition or exact amorphous interface coordinate exists.",
+      "decision": "HOLD_FOR_EXTERNAL_FACT. Keep the 280-atom source for bulk component work only. Pham/Hintzsche/Butler routes are conditional method controls; crystalline beta-Si3N4 is a wrong-phase calibration only. Do not construct, run or bend a device Si/Si3N4 interface from the current fixture.",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/asi3n4_component_admission_v1/evaluation.json", "sha256": "8d288c260639798bebbb11cc8fe8c4ebe5a5db71b1be15d85f96dfc6c6a6813d"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/si-asi3n4-interface-source-admission-v2.json", "sha256": "321b6e847a304c264367cf6bd308133328a8c69666a3b4895dc0093182c646bd"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/si_sinx_fact_pack_v1/real-device-adjacency-fact-pack.json", "sha256": "129550f29406302ddf6af5e599158213e6c5f678cd42da3954022806f091aef3"}
+      ]
+    },
+    {
+      "interface": "NiSi/Si",
+      "construction": "PASS_INDEPENDENT_FINITE_U0_LIBRARY_OF_71680_UNRELAXED_PERIODIC_DOUBLE_INTERFACE_HYPOTHESES; PHYSICAL_INTERFACE_NOT_ADMITTED",
+      "numerical_execution": "The historical checkpoint vocabulary includes Si/Ni and the same anchor has one valid VASP label. v1/v2/v3 are attributable zero-response failures that exhaustively identify two rewritten Torch wrappers and one source-equivalent NumPy pyc among14617 hashed rows. Fresh-root typed3 v4 then validates all rows, imports the unchanged runtime/checkpoint and produces one terminally valid one-call GPU MACE response: finite energy,80x3 forces and6 stress, unchanged geometry, retry0. The frozen same-coordinate comparison completes and formally FAILS7/8; runtime executability is established but accuracy screening fails. Local model stack remains removed.",
+      "physical_result": "ONE_SYNTHETIC_UNRELAXED_FIXED_CONFIGURATION_PBE_DFT_LABEL; ONE_SAME_COORDINATE_MACE_FORCE_SCREEN_FORMAL_FAIL; NO_PHYSICAL_INTERFACE_RANKING",
+      "largest_limit": "The target is one ideal, unrelaxed, strained periodic double-interface hypothesis with arbitrary registry/gap. The screen uses generic fixed-static thresholds and one coordinate; real termination, equilibrium, magnetism, numerical sensitivity and population validity remain unknown. ABACUS remains HOLD and QE lacks pw.x.",
+      "decision": "Retain v1-v3 runtime negatives, v4 response, VASP label and formal negative screen. Do not tune thresholds, retry this target or nominate the checkpoint for NiSi/Si physical prediction: median direction cosine0.4785 fails0.9 despite passing magnitude gates. Move to source-defensible/population evidence or other missing interfaces.",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-bulk-source-admission.json", "sha256": "5b62a745baf3d3e5ea33003f9d073ec50fa08ffcf625d66e37db733d02005206"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_coincidence_v1/evaluation.json", "sha256": "70f24bd743662c9aac12da50daf81f8f5b09a44008d0f677ef9adfd720721621"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_coincidence_v1/interpretation-amendment.json", "sha256": "e549df897591c8b81331d8ec2505113993b51481326c07f5df0f73639b168059"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_u0_registry_v1/evaluation.json", "sha256": "901ce2c9a91dc3b8185498ee36acb9f654916eac78b43202b3765e7f6dc33f40"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_u0_registry_v1/independent-audit.json", "sha256": "1f2687fac3ed359da9960a99ffc4f43ca4095d3efb99c39c2e3a99d93535d58b"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_u0_downselection_v1/selection.json", "sha256": "7c4949c73a083a80f71561652a973941fd81a361101aed6ccb14169aafda4422"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_u0_downselection_v1/independent-audit.json", "sha256": "699a3f672f072322622c975ccdaf3a37125508bfefb27652837094e62f672028"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_u0_downselection_v1/interpretation-amendment.json", "sha256": "0b059fdc1c01baea5645f6ab73b4a94a5593302a698b29c7c529ca772d2aac9a"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-si-runtime-resource-admission-v1.json", "sha256": "3e6c85f9fbc6d155128b752e44b47fcc655d5e1a031a65947c83152008c58111"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v1/attempt-001-outcome.json", "sha256": "46d37babe380f87a592bef707fad1923981996cd42e919a557fe50b226a1c542"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v2/attempt-001-outcome.json", "sha256": "33e3cef3b80812bc8b5d1e3e1862bd556d1f4d0792edf40683087f39b4706e99"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v2/attempt-001-outcome-audit.json", "sha256": "7c7ec0285c6f961c79082ba5f11b2a846d86ff848dd8f26dd21069b2c406ff02"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v2/torch-entrypoint-forensic-attempt-001.json", "sha256": "18aeb53d57221818c8982961b75ab5c073b9b3b77d80e71ba0daccc65b8f54f0"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v2/same-coordinate-comparison-outcome.json", "sha256": "4ae1828e8ee56282df2b9af2e6f6fca633cb1ff0dca6e1f0de4d346c75a89921"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v3/attempt-001-outcome.json", "sha256": "6b2a7413f154bd4b1b69c50babf2e88aaba4ef4d7ae69a85701fde65743c43eb"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v3/attempt-001-outcome-audit.json", "sha256": "9e16d7a370c97f77ff3aac8e3de712481172bb8aa37701ce0811fee9896adcee"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v3/runtime-record-forensic-attempt-001.json", "sha256": "3544305b0deddf08de05ad01b381bbb5bd5c9de5768278cd25a96d24711fafdc"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v3/same-coordinate-comparison-outcome.json", "sha256": "469c619fe0e2441013e00d99a3744b949a6fb8d38ac31662cdabd3f1101ed0e0"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v4/attempt-001-outcome.json", "sha256": "8468baf266ff7bf095bda0945745567a57442db292ab82372b9c7294bedf0a07"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v4/attempt-001-outcome-audit.json", "sha256": "7e896824021566e395f7f18ee87bb69f08af2727b99b1c4487bea2b893f77ebb"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v4/same-coordinate-comparison-outcome.json", "sha256": "71513815dd408955a475f37b7b9c2669517c494af64fac9eec3b5bd27cc9d43c"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_mace_remote_anchor_v4/same-coordinate-comparison-audit.json", "sha256": "db7b8bdce9eb375eceb7c283fc501c167fdff330e3dc01dc415f5d94c904c206"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-si-runtime-resource-amendment-v2.json", "sha256": "641037af840a7cea7b5f92fa72034ae38228bf171dd4203fc67659f9b88f6bd6"},
+        {"path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_vasp_static_attempt_001/attempt-001-outcome.json", "sha256": "78c219909667790eef8500e04374e576b00d765d9f73482e192edea00609f9cc"}
+      ]
+    }
+  ],
+  "shape_and_bending_matrix": [
+    {
+      "shape": "full curved four-layer nanosheet capsule",
+      "atoms": 46372,
+      "construction": "PASS scene geometry/ownership audit",
+      "numerical": "not executed as a full scene",
+      "physical_credit": "NONE",
+      "limit": "HfO2 and TiN remain geometric placeholders, W is absent, and no curved material interface is admitted",
+      "evidence": {"path": "benchmarks/nanosheet/four-layer-candidate-v2-audit-result.json", "sha256": "21b6f4c5db9d7d784e769f10a5fc3ff95c958e9d1de6c3ff6a3d72cacae06d1b"}
+    },
+    {
+      "shape": "finite CSG GAA channel/contact/gate/spacer assembly",
+      "atoms": 3822,
+      "construction": "valid atom ownership/mapping",
+      "numerical": "one synthetic 401-atom Si/N/Ti/W subset executes",
+      "physical_credit": "ENGINE_CAPABILITY_ONLY",
+      "limit": "The intended phases and interfaces are not represented by the subset",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-lineage-v2.json", "sha256": "ca7c95cb266035067daa93506057afdce1f1ed4cd1cd443d015370823d8fd144"},
+        {"path": "benchmarks/nanosheet/csg_grace_capability_v1/outcome.json", "sha256": "1f7ad787fe2f0a7174f4b888d2d68508383fca1110719c9999eb4f0db17c7bda"}
+      ]
+    },
+    {
+      "shape": "legacy straight sidewall and curved-cap Si/SiO2 coupons",
+      "cases": {"straight": 16, "curved": 16},
+      "construction": "exact lineage but chemically rejected: 80 valence-slot deficits and zero cross-region Si-O contacts per case at the frozen diagnostic",
+      "numerical": "32/32 GRACE fixed-static successes; curved DFT not run",
+      "physical_credit": "NUMERICAL_SHAPE_BEHAVIOR_ONLY",
+      "limit": "Curvature was exercised on an invalid bonded-interface model",
+      "evidence": {"path": "benchmarks/nanosheet/si_il_chemical_topology_audit_v1/chemical-topology-audit.json", "sha256": "37054bdc58373bd9f6f4af193870cd2d1ae1ae4aaf04fdeb519f6bd886ec92ad"}
+    },
+    {
+      "shape": "6000-atom pure-Si T-shaped bent beam",
+      "construction": "synthetic pure-Si beam with frozen boundary atoms",
+      "numerical": "three predeclared 0 K Stillinger-Weber starts converge to the same landing",
+      "physical_credit": "BOUNDED_METHOD_AND_SEED_SENSITIVITY_ONLY",
+      "limit": "No real CAD, shell, interface, process orientation, finite temperature or experimental label; not a material-stack bend validation",
+      "evidence": {"path": "benchmarks/e2e/flagship_bend_seed_sw_response_attempt-002/summary.json", "sha256": "35134608d0fec7327345256b28d70b539f3a27acfdfbab8b04ac5553ae539f01"}
+    },
+    {
+      "shape": "source-lineaged single-curvature ordered Si/SiGe cylindrical-sector control",
+      "atoms": 928,
+      "construction": "PASS_INDEPENDENT_KINEMATIC_CURVATURE_CONSTRUCTION and PASS_INDEPENDENT_FIRST_SHEET_CLEARANCE_AUDIT from the exact DFT-relaxed cr_sf_l5431_r000_000 parent; 29 [100] repeats, PBC F/T/F, four numerical-cut patches, exact retained/cut neighbor disposition",
+      "numerical": "Independent first-sheet clearance PASS: at the exact parent-chain GRACE 6 A cutoff, 432/928 atoms have complete direct neighborhoods, but 0/928 satisfy the conservative two-hop geometric-support certificate, so raw-coupon execution remains prohibited. The balanced-eight H6/H7 source-lineaged buffers at 1153/1507 atoms completed one exact remote target-only GRACE pair. All 8+8 rows are finite and D_inf=2.412159506859357e-7 eV/A passes the frozen 1e-5 gate by 41.4566x, with no retry. The original one-ULP local validator false negative and append-only provenance closure are preserved.",
+      "physical_credit": "ONE_EIGHT_TARGET_ONE_SHELL_NUMERICAL_INVARIANCE_SENTINEL_ONLY; NONE_FOR_CURVATURE_FORCE_ACCURACY. The parent retains one Ge_d-specific bounded-positive mutual GRACE/DFT local basin, but that physical credit is not transferred to the curved child.",
+      "limit": "The H6 force-support role remains a GRACE-3L architecture inference and H7 remains a one-shell sentinel. Both are irregular numerical graph cuts, not physical exterior material. The pass does not establish exact dependency closure, H8/full-parent equality, force accuracy, physical boundary behavior, total energy, stress, halo forces or curvature physics.",
+      "evidence": [
+        {"path": "benchmarks/nanosheet/si_sige_curvature_transfer_v1/evaluation.json", "sha256": "47984fd88dfc93a24108d83814c824d4c0029e3d493f8c5d00bfa14752722a70"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_transfer_v1/independent-audit.json", "sha256": "f72c77426af00a1a618a61098f00c342888a5abfdfc2db4239cfe0ceac7bd557"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_clearance_v1/evaluation.json", "sha256": "154bb2258bc36541c163aa2665b5a8763123e8e07f77ff6c59726764f6584735"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_clearance_v1/atom-clearance.jsonl.gz", "sha256": "67eb94094280cc124d789d7514d3d7bf70ffccedcf8cc06637555be04b146ba5"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_clearance_v1/independent-audit.json", "sha256": "daab5683f2e1c220a531b1e25c00e7ec719e5ebeec9edd1578688a130b4421c3"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_h6_h7_v1/evaluation.json", "sha256": "5bd6052b649beb743560272d5e3c06fbc4b61e98f5705107e2795201d32750b1"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_h6_h7_v1/independent-audit.json", "sha256": "386317b42688b8760fe3eb1f5b08cbcc1a15840a1fc650e30c5907f31c77ab0f"},
+        {"path": "benchmarks/nanosheet/si_sige_curvature_h6_h7_grace_invariance_v1/attempt-001-outcome.json", "sha256": "9ff3c905e8aba6f0e5ce5717892855920992bd9ebd99818be234a53462719bce"}
+      ]
+    },
+    {
+      "shape": "96-atom Nx3 periodic transverse-corrugation ordered Si/SiGe method control",
+      "atoms": 96,
+      "construction": "PASS_INDEPENDENT_CONSTRUCTION_BYTE_AND_SEMANTIC_AUDIT; exact DFT-relaxed parent tiled three times, PPP, Si72Ge24, balanced-eight target map, amplitude0.0030631501403703015 A and peak graph curvature1/2195.2 A^-1",
+      "numerical": "One exact combined response completed in fixed order GRACE planar/corrugated then VASP planar/corrugated. Both GRACE arms and both 32-rank Ge_d/PBE VASP arms returned zero; VASP reached EDIFF in 21/22 electronic steps, all96 positions/cells and dual force parsers pass. DFT signal and every model-response error gate pass report-only, but VASP planar folding replication is 8e-5 against the frozen5e-5 gate, so terminal status is INCONCLUSIVE and credit NONE.",
+      "physical_credit": "NONE_INCONCLUSIVE_NUMERICAL_REPLICATION",
+      "limit": "The periodic corrugation is not H6, a uniform cylinder or pure plate bending. Automatic Nx3 FFT/band grids are not exact threefold replicas of the parent and break primitive-tile force equivalence. Favorable GRACE-vs-DFT response metrics are nonconsumable until a separately authorized explicit-grid planar sensitivity passes.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/si_sige_periodic_curvature_method_control_v1/attempt-001-outcome.json",
+        "sha256": "e20566af776981ef2159eb6dbcda65b70f7a51e2bd2f40f4130d3773acb25a60"
+      }
+    }
+  ],
+  "material_component_progress": [
+    "monoclinic HfO2: official combined neutron/synchrotron CIF acquired and hash-bound",
+    "rocksalt TiN: experimental COD CIF acquired and hash-bound",
+    "amorphous Si3N4: one response-blind selected 280-atom published PBE coordinate admitted; 300-member archive and generator inputs hash-bound",
+    "ambient B31 NiSi: modern 2002 Pnma refinement admitted; historical 1951 coordinates retained for phase/lattice provenance but not selected because of the observed sublattice discrepancy",
+    "NiSi/Si: one independently audited finite U0 library covers 71680 raw hypotheses/17920 symmetry orbits, but it is ideal, unrelaxed and physically unlabeled; the failed 16-orbit downselection is descriptive only",
+    "NiSi/Si remote runtime/resources: exact checkpoint/runtime/license and one VASP label are bound. v1-v3 close the finite typed3 integrity domain; v4 validates14617 rows and returns one finite MACE response. Same-coordinate screen formally fails only the all80 direction-median gate while7 magnitude/subgroup gates pass; no physical credit. ABACUS stays HOLD and local model stack remains removed",
+    "Si/SiGe curvature: one 928-atom source-lineaged kinematic cylindrical-sector child independently passes geometry, identity and exact topology-disposition replay; an independent first-sheet clearance audit rejects the raw coupon for GRACE because its conservative two-hop support population is empty; no curved physics is labeled",
+    "Si/SiGe curvature clearance: one exact principal-sheet numerical context audit passes and produces a consumable raw-launch rejection mask, not a curved material label",
+    "Si/SiGe H6/H7: one source-lineaged conservative H6 graph ball and one H7 sentinel completed one exact remote GRACE pair for a fixed balanced-eight target; D_inf=2.412159506859357e-7 eV/A passes the frozen 1e-5 numerical-invariance gate, with the original one-ULP local validator false negative and append-only provenance closure preserved; no force-accuracy or curved physical credit",
+    "Si/SiGe periodic curvature method control: one independently audited 96-atom PPP planar/corrugated pair completed GRACE2+VASP2 with no retry; DFT signal and all GRACE response-error gates pass report-only, but VASP parent-folding replication fails8e-5>5e-5 because automatic Nx3 FFT/band realization is not exact threefold, so the result remains INCONCLUSIVE/credit NONE",
+    "Si/SiGe explicit folding successor: attempt-001 staging failed closed before marker/VASP on one missing provenance receipt; corrected attempt-002 closed39/39 receipts and completed one16-rank/NCORE4/NBANDS372 explicit-grid VASP response. Actual grid realization passes, three-tile spread passes4.606e-5, but parent mismatch fails2.5644e-4>5e-5; append-only formal status is FAIL/credit NONE and the exact successor is closed without rerun",
+    "HfO2/TiN coincidence: one complete determinant-12 TiN(111)/m-HfO2(001) 2D metric search passes and recovers one low-strain 5x/3x orbit; no atomic interface credit",
+    "HfO2/TiN METHOD_INSPIRED library: 72 unranked source-lineaged 123-atom hypotheses are persisted and independently byte-audited for construction review only; no paper replay, engine or physical credit",
+    "SiO2/HfO2 mixed-source metric control: one complete determinant-12 search independently replays 42 unselected metric orbits and identifies direct 1x1 as the unique minimum-proxy relation; the SiO2 source is synthetic, so credit stops at geometry review and no atomic interface is admitted",
+    "TiN/W reclassification and topology: one predeclared 15-atom N-top analytic coupon has a valid exploratory VASP/GRACE force screen plus an independently byte-audited 293-record topology ledger; an append-only symmetry receipt selects a proper right-handed internal frame with zero coordinate/topology change, while chemistry, source-backed W orientation and the other 199 cases remain HOLD",
+    "bulk component or finite construction-library admission does not by itself resolve any of the four associated physical interfaces"
+  ],
+  "priority_queue": [
+    {
+      "rank": 1,
+      "uncertainty": "Does the real target contain a Si/SiNx spacer adjacency, and if so what CAD patch, Si facet, Si:N:H:O chemistry, deposition/nitridation history, transition width and boundary type define it?",
+      "next_action": "Use the six-field acceptance contract in spacer_contact_source_v2/si_sinx_fact_pack_v1/real-device-adjacency-fact-pack.json to obtain the external target CAD/process/metrology pack before construction. If the target facts remain unavailable, any Pham-scale work must be separately authorized and named METHOD_REPRODUCTION_CONTROL, not device interface evidence.",
+      "evidence_gain": "Prevents a synthetic gap, assumed Si(001), H-free bulk file or solar-cell chemistry from becoming a false device interface."
+    },
+    {
+      "rank": 2,
+      "uncertainty": "Can source-author bytes replace both the 72 arbitrary HfO2/TiN hypotheses and the synthetic-metric-only SiO2/HfO2 control?",
+      "next_action": "Request the Prodhomme TiN/HfO2 and SiO2/HfO2 initial, staged and relaxed coordinates, layer/site definitions, cell vectors, boundaries and SIESTA resources, plus a hash-bound primary beta-cristobalite coordinate source such as COD 1010944. Do not response-select among the 72 TiN/HfO2 members or atomize the SiO2/HfO2 1x1 metric while those source requests are open.",
+      "evidence_gain": "Would replace arbitrary or synthetic cut/stacking/gap conventions with source-defensible atom identity across both gate-stack oxide interfaces and prevent compute on invented structures."
+    },
+    {
+      "rank": 3,
+      "uncertainty": "Is the intended W/TiN contact crystalline with a source-backed orientation, or amorphous-like as in the Cho process model?",
+      "next_action": "If crystalline, obtain a hash-bound primary ambient bcc-W coordinate source plus direct TiN/W surface-normal and in-plane orientation evidence. If amorphous-like, prohibit 2D coincidence and request the W melt/quench protocol or coordinate ensemble with the TiN facet/termination. Do not reuse coupon descendants as source evidence.",
+      "evidence_gain": "Determines whether the existing N-top method control can seed a source-defensible construction family or must remain a narrow regression fixture."
+    }
+  ],
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "observed_evidence": "Exact planar Si/SiO2 and Si/SiGe constructions coexist with full-scene/CSG mappings, admitted component sources, an audited NiSi/Si U0 library plus one fixed-coordinate VASP label, a same-atom curved Si/SiGe transfer whose H6/H7 maps were replayed, one independently audited 96-atom PPP periodic-corrugation child with a complete four-arm response, and a same-POSCAR explicit-folding successor whose all96 mapping and numerical inputs remain unchanged. Its first staging tree failed closed on one omitted source receipt; corrected attempt-002 now replays39/39 receipts. HfO2/TiN, SiO2/HfO2 and TiN/W retain their bounded construction controls. A six-field Si/SiNx fact pack now proves the current frontend is a gap and freezes the exact external CAD/facet/chemistry/process/transition/boundary inputs required for a real target interface.",
+      "status": "PARTIAL_MATERIAL_COMPONENTS_IMPROVED_INTERFACES_AND_CURVED_CHEMISTRY_SPARSE",
+      "largest_uncertainty": "H6/H7 are numerical cuts; HfO2/TiN remains method-inspired/unrelaxed; SiO2/HfO2 is synthetic metric-only; NiSi/Si now has one response and negative screen but no equilibrium/population construction; Si/Si3N4 adjacency is unconfirmed; TiN/W chemistry and source orientation remain HOLD.",
+      "next_action": "Keep H6, the periodic corrugation and the now-closed folding successor distinct. Do not add another Si/SiGe geometry to rescue the failed numerical hypothesis; prioritize source-defensible missing interfaces or an independently labeled existing target."
+    },
+    "L2_numerical_executability": {
+      "observed_evidence": "The raw928 Si/SiGe coupon remains NO-GO; H6/H7 is one numerical sentinel; periodic curvature stays INCONCLUSIVE and explicit folding FAIL. NiSi/Si v4 now passes typed runtime integrity and produces one finite one-call MACE response after three preserved zero-response failures.",
+      "status": "PARTIAL_FAMILY_SPECIFIC / SIGE_H6_H7_SENTINEL_PASS_PERIODIC_CONTROL_INCONCLUSIVE_FOLDING_SUCCESSOR_FAIL",
+      "largest_uncertainty": "No H6/device-bending force accuracy exists. NiSi/Si runtime is executable for one coordinate, but repeatability, relaxation and population behavior are untested.",
+      "next_action": "Do not retry/tune the completed NiSi/Si anchor. Prioritize missing source/device facts or independently justified population labels."
+    },
+    "L3_physical_credibility": {
+      "observed_evidence": "Planar Si/SiGe has bounded positive evidence but no curvature credit. Bonded Si/SiO2 remains a robust negative. NiSi/Si now has one same-coordinate MACE/PBE comparison and formally fails the frozen all80 direction criterion despite passing all magnitude gates. TiN/W remains sparse.",
+      "status": "SPARSE_NO_DEVICE_WIDE_CREDIT",
+      "largest_uncertainty": "No HfO2 or Si3N4 device interface has an exact project label; the NiSi/Si label is one synthetic unrelaxed anchor without population, equilibrium or magnetic-state sensitivity; the one TiN/W label is an unrelaxed project hypothesis without source-backed W phase/orientation or population coverage; the SiO2/HfO2 control is metric-only and synthetic on one side; no curved material stack has an independent label.",
+      "next_action": "Do not grant curvature credit or nominate MACE for NiSi/Si physical prediction from one synthetic failed screen. Obtain source-defensible/population evidence or missing device facts."
+    },
+    "L4_decision_usability": {
+      "observed_evidence": "The evidence closes Si/SiGe folding as FAIL and NiSi/Si runtime as executable but its one-coordinate accuracy screen as FAIL. Construction, runtime, response, accuracy and physical credits remain separate.",
+      "status": "USABLE_FOR_BOUNDED_SCREENING_SOURCE_SELECTION_AND_STOP_DECISIONS_ONLY",
+      "largest_uncertainty": "No full-stack, bend-dependent material, process, reliability, transport or production decision is supported; GRACE licensing is academic/non-commercial only.",
+      "next_action": "Close the NiSi/Si anchor without retry or threshold changes. Highest remaining action is obtaining Si/SiNx device adjacency facts, followed by source-author HfO2/TiN/SiO2-HfO2 coordinates and W/TiN phase/orientation evidence."
+    }
+  }
+}

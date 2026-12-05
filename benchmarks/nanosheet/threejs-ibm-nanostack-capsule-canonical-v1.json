@@ -1,0 +1,531 @@
+{
+  "cell": {
+    "boundary_tokens": [
+      "F",
+      "F",
+      "T"
+    ],
+    "finite_boundary_intent": {
+      "x": "UNKNOWN_NOT_A_DECLARED_CONTACT_PORT_OR_FREE_SURFACE",
+      "y": "UNKNOWN_NOT_A_DECLARED_CONTACT_PORT_OR_FREE_SURFACE"
+    },
+    "pbc": [
+      false,
+      false,
+      true
+    ],
+    "periodic_axis": "z",
+    "periodic_translation_A": [
+      0.0,
+      0.0,
+      42.24287731
+    ],
+    "vectors_A": [
+      [
+        194.08,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        109.28,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        42.24287731
+      ]
+    ]
+  },
+  "coordinate_frame": {
+    "capsule_center_A": [
+      97.04,
+      54.64,
+      0.0
+    ],
+    "extrusion_axis": "+z",
+    "forward_axis": "+z",
+    "handedness": "right",
+    "scene_to_v2_serialized_coordinates": "identity",
+    "thickness_axis": "+y",
+    "up_axis": "+y",
+    "width_axis": "+x"
+  },
+  "credit_limits": {
+    "construction": "CANONICAL_SEMANTIC_PROJECTION_OF_EXISTING_V2_L1_SCENE_ONLY",
+    "decision": "NOT_DECISION_READY",
+    "numerical": "NONE_NOT_RUN",
+    "physical": "NONE"
+  },
+  "depth_resolution": {
+    "requested_depth_nm": 4.99,
+    "resolved_depth_nm": 4.224287731,
+    "status": "RESOLVED_VALUE_IS_NOT_EQUIVALENT_TO_REQUESTED_VALUE"
+  },
+  "execution_policy": {
+    "atom_generation": "NOT_PERFORMED",
+    "dft": "NOT_SELECTED_OR_RUN",
+    "minimization_or_md": "NOT_SELECTED_OR_RUN",
+    "potential_or_mlip": "NOT_SELECTED_OR_RUN",
+    "stress_or_phase_claim": "FORBIDDEN_FROM_THIS_SCENE"
+  },
+  "mapped_v2_inventory": {
+    "atom_count": 46372,
+    "regions": {
+      "high_k": {
+        "atom_count": 19903,
+        "element_counts": {
+          "Hf": 6679,
+          "O": 13224
+        }
+      },
+      "il_oxide": {
+        "atom_count": 1091,
+        "element_counts": {
+          "O": 728,
+          "Si": 363
+        }
+      },
+      "metal_gate": {
+        "atom_count": 16072,
+        "element_counts": {
+          "N": 8036,
+          "Ti": 8036
+        }
+      },
+      "si_core": {
+        "atom_count": 9306,
+        "element_counts": {
+          "Si": 9306
+        }
+      }
+    },
+    "status": "TRACEABILITY_RECEIPT_NOT_SCENE_CONTENT"
+  },
+  "materials": [
+    {
+      "display": {
+        "base_color_srgb": "#f2cf5b",
+        "metalness": 0.0,
+        "opacity": 0.55,
+        "roughness": 0.4
+      },
+      "id": "high-k-material",
+      "physical": {
+        "chemical_formula": "HfO2",
+        "construction_template": "fluorite_HfO2",
+        "credit": "NO_PHASE_PROCESS_INTERFACE_OR_POTENTIAL_CREDIT",
+        "device_role": "HIGH_K_GATE_DIELECTRIC",
+        "elements": [
+          "Hf",
+          "O"
+        ],
+        "material_id": "HfO2",
+        "representation": "GEOMETRIC_PLACEHOLDER"
+      },
+      "provenance": {
+        "additional_z_pbc_cleanup_removals": 2,
+        "imposed_z_strain": 0.039440878595863205,
+        "mapped_region_id": "high_k",
+        "v2_atom_count": 19903
+      }
+    },
+    {
+      "display": {
+        "base_color_srgb": "#72b7b2",
+        "metalness": 0.0,
+        "opacity": 0.78,
+        "roughness": 0.45
+      },
+      "id": "il-oxide-material",
+      "physical": {
+        "chemical_formula": "SiO2",
+        "credit": "CONSTRUCTION_ROLE_ONLY",
+        "device_role": "INTERFACIAL_DIELECTRIC",
+        "elements": [
+          "Si",
+          "O"
+        ],
+        "material_id": "SiO2",
+        "process_status": "NOT_PROCESS_GROWN_INTERFACE",
+        "representation": "PREASSEMBLED_GLASS_CONSTRUCTION_FIXTURE"
+      },
+      "provenance": {
+        "imposed_z_strain": -0.0010213963765649536,
+        "mapped_region_id": "il_oxide",
+        "v2_atom_count": 1091
+      }
+    },
+    {
+      "display": {
+        "base_color_srgb": "#e45756",
+        "metalness": 0.72,
+        "opacity": 0.38,
+        "roughness": 0.32
+      },
+      "id": "metal-gate-material",
+      "physical": {
+        "chemical_formula": "TiN",
+        "construction_template": "rocksalt_TiN",
+        "contains_W": false,
+        "credit": "NO_PHASE_PROCESS_INTERFACE_OR_POTENTIAL_CREDIT",
+        "device_role": "GATE_ELECTRODE",
+        "elements": [
+          "Ti",
+          "N"
+        ],
+        "material_id": "TiN",
+        "representation": "GEOMETRIC_PLACEHOLDER",
+        "source_teaching_role": "TiN/W"
+      },
+      "provenance": {
+        "additional_z_pbc_cleanup_removals": 0,
+        "imposed_z_strain": -0.0037057239118897306,
+        "mapped_region_id": "metal_gate",
+        "v2_atom_count": 16072
+      }
+    },
+    {
+      "display": {
+        "base_color_srgb": "#4c78a8",
+        "metalness": 0.0,
+        "opacity": 1.0,
+        "roughness": 0.55
+      },
+      "id": "si-core-material",
+      "physical": {
+        "chemical_formula": "Si",
+        "credit": "CONSTRUCTION_ROLE_ONLY",
+        "device_role": "CHANNEL_SEMICONDUCTOR",
+        "elements": [
+          "Si"
+        ],
+        "material_id": "Si",
+        "orientation_status": "ASSUMED_NOT_CONFIRMED",
+        "representation": "CRYSTALLINE_CONSTRUCTION_FIXTURE"
+      },
+      "provenance": {
+        "mapped_region_id": "si_core",
+        "v2_atom_count": 9306
+      }
+    }
+  ],
+  "nested_capsule_stacks": [
+    {
+      "axis": "z",
+      "id": "ibm-nanostack-capsule",
+      "layer_node_ids": [
+        "si-core",
+        "il-oxide",
+        "high-k",
+        "metal-gate"
+      ],
+      "outer_boundary_policy": "outer_inclusive_inner_exclusive",
+      "ownership_rule": "ordered_inner_to_outer_first_matching_shell",
+      "periodic_axis": "z"
+    }
+  ],
+  "nodes": [
+    {
+      "geometry": {
+        "axis": "z",
+        "boundary_policy": "outer_inclusive_inner_exclusive",
+        "center_A": [
+          97.04,
+          54.64,
+          0.0
+        ],
+        "depth_A": 42.24287731,
+        "inner": {
+          "height_A": 47.92,
+          "width_A": 127.188
+        },
+        "kind": "capsule_extrusion",
+        "outer": {
+          "height_A": 76.672,
+          "width_A": 158.336
+        }
+      },
+      "id": "high-k",
+      "kind": "region",
+      "material_id": "high-k-material",
+      "parent": "nanostack-root",
+      "semantic": {
+        "mapped_v2_region_id": "high_k",
+        "physical_role": "HIGH_K_GATE_DIELECTRIC",
+        "placeholder": true
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "axis": "z",
+        "boundary_policy": "outer_inclusive_inner_exclusive",
+        "center_A": [
+          97.04,
+          54.64,
+          0.0
+        ],
+        "depth_A": 42.24287731,
+        "inner": {
+          "height_A": 40.732,
+          "width_A": 120.0
+        },
+        "kind": "capsule_extrusion",
+        "outer": {
+          "height_A": 47.92,
+          "width_A": 127.188
+        }
+      },
+      "id": "il-oxide",
+      "kind": "region",
+      "material_id": "il-oxide-material",
+      "parent": "nanostack-root",
+      "semantic": {
+        "mapped_v2_region_id": "il_oxide",
+        "physical_role": "INTERFACIAL_DIELECTRIC"
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "axis": "z",
+        "boundary_policy": "outer_inclusive_inner_exclusive",
+        "center_A": [
+          97.04,
+          54.64,
+          0.0
+        ],
+        "depth_A": 42.24287731,
+        "inner": {
+          "height_A": 76.672,
+          "width_A": 158.336
+        },
+        "kind": "capsule_extrusion",
+        "outer": {
+          "height_A": 96.672,
+          "width_A": 178.336
+        }
+      },
+      "id": "metal-gate",
+      "kind": "region",
+      "material_id": "metal-gate-material",
+      "parent": "nanostack-root",
+      "semantic": {
+        "contains_W": false,
+        "mapped_v2_region_id": "metal_gate",
+        "physical_role": "GATE_ELECTRODE",
+        "placeholder": true
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "nanostack-root",
+      "kind": "group",
+      "parent": null,
+      "semantic": {
+        "authority": "DERIVED_TEACHING_SEMANTIC_OVERLAY",
+        "construction_role": "ASSEMBLY"
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "axis": "z",
+        "boundary_policy": "outer_inclusive",
+        "center_A": [
+          97.04,
+          54.64,
+          0.0
+        ],
+        "depth_A": 42.24287731,
+        "inner": null,
+        "kind": "capsule_extrusion",
+        "outer": {
+          "height_A": 40.732,
+          "width_A": 120.0
+        }
+      },
+      "id": "si-core",
+      "kind": "region",
+      "material_id": "si-core-material",
+      "parent": "nanostack-root",
+      "semantic": {
+        "mapped_v2_region_id": "si_core",
+        "physical_role": "CHANNEL_SEMICONDUCTOR"
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "nonclaims": [
+    "This semantic projection is not the missing original Three.js archive, a fabrication CAD model, or a process deck.",
+    "The resolved approximately 4.2243 nm periodic slice is not the requested 4.99 nm depth.",
+    "HfO2 and TiN remain geometric placeholders; no W material implementation or W atoms are present.",
+    "The scene establishes no physical interface, free surface, contact, port, cut, anchor, termination, H, OH, charge, phase, strain, stress, or material stability.",
+    "The mapped 46,372-atom inventory is traceability metadata only; this scene does not generate, embed, relax, or evaluate atoms.",
+    "One capsule scene does not establish unrestricted Three.js, CAD, arbitrary-geometry, device, or industry-wide coverage."
+  ],
+  "region_graph": {
+    "anchors": [],
+    "cuts": [],
+    "interfaces": [
+      {
+        "id": "si_core__il_oxide",
+        "physical_status": "GEOMETRIC_ADJACENCY_ONLY",
+        "regions": [
+          "si_core",
+          "il_oxide"
+        ]
+      },
+      {
+        "id": "il_oxide__high_k",
+        "physical_status": "GEOMETRIC_ADJACENCY_ONLY",
+        "regions": [
+          "il_oxide",
+          "high_k"
+        ]
+      },
+      {
+        "id": "high_k__metal_gate",
+        "physical_status": "GEOMETRIC_ADJACENCY_ONLY",
+        "regions": [
+          "high_k",
+          "metal_gate"
+        ]
+      }
+    ],
+    "ownership": {
+      "exhaustive_inside_outer_capsule": true,
+      "mutually_exclusive": true,
+      "outside_region": "EXTERIOR_UNKNOWN_ENVIRONMENT"
+    },
+    "ports": [],
+    "radial_order_inner_to_outer": [
+      "si_core",
+      "il_oxide",
+      "high_k",
+      "metal_gate"
+    ]
+  },
+  "scene_id": "threejs-ibm-nanostack-capsule-canonical-v1",
+  "schema": "bravais-bridge/threejs-semiconductor-scene@1",
+  "source_binding": {
+    "authority": "DERIVED_TEACHING_SPEC_NOT_FABRICATION_CAD",
+    "canonical_scope": "TOOLS_THREEJS_SEMICONDUCTOR_SCENE_SEMANTIC_TRANSPORT_ONLY",
+    "derived_device_spec": {
+      "path": "benchmarks/nanosheet/device-spec-ibm-nanosheet.json",
+      "sha256": "044b60c43cb8ecf7f22efb79eb5abb79386322ca264c4d8cd8e4df5b3f56023b"
+    },
+    "exporter_and_adapter_identity": {
+      "rule": "No exporter or adapter identity is fabricated by this projection.",
+      "status": "NOT_AVAILABLE_FOR_ORIGINAL_THREEJS_SOURCE"
+    },
+    "input_semantic_fixture": {
+      "path": "benchmarks/nanosheet/threejs-ibm-nanostack-capsule-v1.json",
+      "sha256": "e1a6ebbfd78b98668aef80ac714429fd29d8e0e5f2f6c4b2d3e095772d8b1ca2"
+    },
+    "raw_threejs": {
+      "rule": "This canonical semantic projection is not a recovered raw Three.js scene and must not be used as raw-scene lineage evidence.",
+      "status": "MISSING_FROM_CURRENT_WORKTREE_AND_GIT_OBJECTS"
+    },
+    "v2_candidate_metadata": {
+      "path": "benchmarks/nanosheet/candidates/four-layer-capsule-v2-d4p224/nanosheet_4layer_v2_meta.json",
+      "sha256": "d8d757ac4247dfec368f4e4375430f801d063f7d1eaccf3e6fff9f48aca9aa1c"
+    },
+    "v2_candidate_plan": {
+      "path": "benchmarks/nanosheet/four-layer-candidate-v2-plan.json",
+      "sha256": "61c04b3c1869dad9b322781602d5a13eff76b2b4e59b4dff1a874ca25f099d2b"
+    },
+    "v2_independent_l1_audit": {
+      "path": "benchmarks/nanosheet/four-layer-candidate-v2-audit-result.json",
+      "sha256": "21b6f4c5db9d7d784e769f10a5fc3ff95c958e9d1de6c3ff6a3d72cacae06d1b",
+      "status": "PASS_CONSTRUCTION_SCENE_AUDIT"
+    }
+  },
+  "status": "CANONICAL_DERIVED_SEMANTIC_PROJECTION_ONLY",
+  "units": {
+    "angle": "radian",
+    "length": "angstrom"
+  }
+}

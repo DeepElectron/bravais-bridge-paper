@@ -1,0 +1,169 @@
+{
+  "attempt_002": {
+    "allowed_delta": "REPLACE_ONLY_LEGACY_PARSE_EXTXYZ_WITH_INDEPENDENT_NINE_FLOAT_3X3_LATTICE_PARSER",
+    "attempt_001_status": "FAIL_REMOTE_CONSTRUCTION_HEADER_VALIDATOR",
+    "attempt_id": "attempt-002",
+    "base_audit_status": "PASS_PROVISIONAL_CORE_GAA_CONSTRUCTION",
+    "base_failed_gates": [],
+    "bound_receipts": {
+      "attempt_001_outcome": {
+        "bytes": 7467,
+        "sha256": "f3e72e62dae36e1cfde5d5acd1407a77a7ff3911d14b8db9008a6be4e50ddb1d"
+      },
+      "attempt_plan": {
+        "bytes": 16402,
+        "sha256": "62eba82d3c4040e28a898d83f79b7c3e35e6667d2a5e11ad2c4e3dc433166b2d"
+      },
+      "base_plan": {
+        "bytes": 14677,
+        "sha256": "b3e4158a9ab92b53d1cf4d4c75e6957ca2a18d97273a3de7f58a1d19835882c2"
+      },
+      "legacy_auditor": {
+        "bytes": 15976,
+        "sha256": "745b095143575ae8563bafa6bd0e779faf78377f7c840393429347e58cd5310c"
+      }
+    },
+    "engine_eligible": false,
+    "lattice_observation": {
+      "all_scalars_finite": true,
+      "flat_values_A": [
+        240.0,
+        0.0,
+        0.0,
+        0.0,
+        160.0,
+        0.0,
+        0.0,
+        0.0,
+        120.0
+      ],
+      "matrix_A": [
+        [
+          240.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          160.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          120.0
+        ]
+      ],
+      "quoted_field": "Lattice",
+      "quoted_field_count": 1,
+      "scalar_count": 9
+    },
+    "physical_credit": "NONE",
+    "schema": "bravais-bridge/full-device-remote-construction-successor-audit@1",
+    "zero_semantic_changes": true
+  },
+  "credit": {
+    "construction": "PROVISIONAL_GLOBAL_REGIONGRAPH_AND_BYTE_PRESERVED_CSG_ATOMS",
+    "decision": "SOURCE_REQUEST_AND_CONSTRUCTION_SCHEDULING_ONLY",
+    "numerical": "NONE",
+    "physical": "NONE"
+  },
+  "device_id": "provisional-core-gaa-device-v1",
+  "failed_gates": [],
+  "gates": {
+    "all_boundaries_declared_or_unknown": true,
+    "all_interfaces_device_physical_credit_none": true,
+    "all_interfaces_engine_ineligible": true,
+    "all_observed_relations_engine_ineligible": true,
+    "all_region_records_engine_ineligible": true,
+    "atom_count_exact": true,
+    "atom_map_hash_matches_frozen_input": true,
+    "attempt_002_base_audit_pass": true,
+    "attempt_002_bound_receipts_exact": true,
+    "attempt_002_invariants_exact": true,
+    "attempt_002_lattice_matrix_exact": true,
+    "attempt_002_nine_float_lattice_parser_pass": true,
+    "attempt_002_zero_semantic_changes": true,
+    "boundary_intent_values_exact": true,
+    "coverage_evidence_semantics_exact": true,
+    "cross_scene_merge_zero": true,
+    "device_and_map_region_counts_match": true,
+    "device_hash_matches_frozen_input": true,
+    "device_ids_contiguous": true,
+    "device_region_counts_exact": true,
+    "device_uids_unique": true,
+    "graph_engine_ineligible": true,
+    "instantiated_region_records_exact": true,
+    "instantiated_regions_exact": true,
+    "manifest_device_receipt_exact": true,
+    "manifest_engine_ineligible": true,
+    "manifest_graph_receipt_exact": true,
+    "manifest_input_receipts_exact": true,
+    "manifest_map_receipt_exact": true,
+    "manifest_pending_audit_status": true,
+    "manifest_schema_exact": true,
+    "map_ids_contiguous": true,
+    "map_region_counts_exact": true,
+    "map_rows_exact": true,
+    "map_uids_unique": true,
+    "observed_relation_records_exact": true,
+    "observed_relations_match_frozen_lineage_exact": true,
+    "one_builder_call": true,
+    "physical_credit_none": true,
+    "plan_engine_ineligible": true,
+    "plan_schema_exact": true,
+    "plan_status_frozen": true,
+    "planned_region_records_exact": true,
+    "planned_regions_exact": true,
+    "region_graph_schema_exact": true,
+    "region_graph_status_exact": true,
+    "required_interface_records_exact": true,
+    "seven_required_interfaces_exact": true,
+    "sinx_alias_and_chemistry_unknown_exact": true,
+    "sinx_gap_preserved": true,
+    "six_observed_relations_exact": true,
+    "synthetic_nonprogram_relations_downgraded": true,
+    "unmerged_gate_stack_registered": true,
+    "zero_model_or_engine_calls": true
+  },
+  "observed": {
+    "atom_map": {
+      "ids_contiguous": true,
+      "region_counts": {
+        "channel": 393,
+        "contacts": 1310,
+        "gate": 1941,
+        "spacers": 178
+      },
+      "rows": 3822,
+      "schemas": [
+        "bravais-bridge/csg-atom-map-row@1"
+      ],
+      "uids_unique": true
+    },
+    "cross_scene_coordinate_merge_count": 0,
+    "device": {
+      "atom_count": 3822,
+      "element_counts": {
+        "N": 1069,
+        "Si": 468,
+        "Ti": 975,
+        "W": 1310
+      },
+      "ids_contiguous": true,
+      "region_counts": {
+        "channel": 393,
+        "contacts": 1310,
+        "gate": 1941,
+        "spacers": 178
+      },
+      "uids_unique": true
+    },
+    "instantiated_region_count": 4,
+    "model_or_engine_call_count": 0,
+    "planned_uninstantiated_region_count": 4,
+    "required_interface_count": 7
+  },
+  "schema": "bravais-bridge/full-device-remote-construction-audit@1",
+  "status": "PASS_PROVISIONAL_CORE_GAA_CONSTRUCTION"
+}

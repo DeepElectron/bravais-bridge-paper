@@ -1,0 +1,617 @@
+{
+  "C1_proposed_free_max_force_eV_A": 0.05,
+  "C3_scope": "Proposed final-state structural criterion; baseline measurement is not an engine failure and does not silently replace the original 1.5/1.8 A construction floors.",
+  "atom_count": 4441,
+  "baseline_pair_minima": [
+    {
+      "distance_A": 2.3516232707814746,
+      "engine_ids": [
+        8,
+        11
+      ],
+      "proposed_C3_floor_A": 1.7760000000000002,
+      "proposed_C3_pass": true,
+      "species": [
+        "Si",
+        "Si"
+      ]
+    },
+    {
+      "distance_A": 4.744653521441204,
+      "engine_ids": [
+        227,
+        1742
+      ],
+      "proposed_C3_floor_A": 2.168,
+      "proposed_C3_pass": true,
+      "species": [
+        "Si",
+        "Ti"
+      ]
+    },
+    {
+      "distance_A": 1.6015472214614779,
+      "engine_ids": [
+        3919,
+        3943
+      ],
+      "proposed_C3_floor_A": 1.4560000000000002,
+      "proposed_C3_pass": true,
+      "species": [
+        "Si",
+        "N"
+      ]
+    },
+    {
+      "distance_A": 1.8003679648711501,
+      "engine_ids": [
+        8,
+        2941
+      ],
+      "proposed_C3_floor_A": 2.1840000000000006,
+      "proposed_C3_pass": false,
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.998088344561704,
+      "engine_ids": [
+        1760,
+        1761
+      ],
+      "proposed_C3_floor_A": 2.5600000000000005,
+      "proposed_C3_pass": true,
+      "species": [
+        "Ti",
+        "Ti"
+      ]
+    },
+    {
+      "distance_A": 2.1199542977916637,
+      "engine_ids": [
+        1486,
+        1483
+      ],
+      "proposed_C3_floor_A": 1.848,
+      "proposed_C3_pass": true,
+      "species": [
+        "Ti",
+        "N"
+      ]
+    },
+    {
+      "distance_A": 1.835845212411074,
+      "engine_ids": [
+        1486,
+        3004
+      ],
+      "proposed_C3_floor_A": 2.5760000000000005,
+      "proposed_C3_pass": false,
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.381550054557354,
+      "engine_ids": [
+        4094,
+        4113
+      ],
+      "proposed_C3_floor_A": 1.136,
+      "proposed_C3_pass": true,
+      "species": [
+        "N",
+        "N"
+      ]
+    },
+    {
+      "distance_A": 1.8304688616299298,
+      "engine_ids": [
+        1504,
+        3046
+      ],
+      "proposed_C3_floor_A": 1.864,
+      "proposed_C3_pass": false,
+      "species": [
+        "N",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.7410727217897213,
+      "engine_ids": [
+        2874,
+        2941
+      ],
+      "proposed_C3_floor_A": 2.5920000000000005,
+      "proposed_C3_pass": true,
+      "species": [
+        "W",
+        "W"
+      ]
+    }
+  ],
+  "baseline_proposed_C3_all_pairs_pass": false,
+  "baseline_proposed_C3_violating_pairs": [
+    {
+      "distance_A": 2.1152298867271524,
+      "engine_ids": [
+        1,
+        2797
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.846113600300424,
+      "engine_ids": [
+        1,
+        2805
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.9460440459301973,
+      "engine_ids": [
+        5,
+        2797
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.8554157951046646,
+      "engine_ids": [
+        6,
+        2878
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.057567668693621,
+      "engine_ids": [
+        17,
+        2936
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.0026731553829387,
+      "engine_ids": [
+        4,
+        2797
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.145260055912282,
+      "engine_ids": [
+        2,
+        2804
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.9134487854335387,
+      "engine_ids": [
+        17,
+        2935
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.8994866662508505,
+      "engine_ids": [
+        8,
+        2887
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.8003679648711501,
+      "engine_ids": [
+        8,
+        2941
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.179782999249252,
+      "engine_ids": [
+        963,
+        2965
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.8963700562954997,
+      "engine_ids": [
+        1202,
+        2963
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.4237362005603016,
+      "engine_ids": [
+        1226,
+        2966
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.2372343502891674,
+      "engine_ids": [
+        692,
+        2982
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.2616955330087705,
+      "engine_ids": [
+        694,
+        2987
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.5250541676055542,
+      "engine_ids": [
+        988,
+        2984
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.5719870651152315,
+      "engine_ids": [
+        1247,
+        2980
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.8919558207779634,
+      "engine_ids": [
+        1247,
+        2985
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.542362860005124,
+      "engine_ids": [
+        1276,
+        3020
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.324458752345587,
+      "engine_ids": [
+        1270,
+        3021
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.5003830339758646,
+      "engine_ids": [
+        1276,
+        3021
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.2909262509961463,
+      "engine_ids": [
+        1276,
+        3022
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.175139145040893,
+      "engine_ids": [
+        1278,
+        3072
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.0666742498933863,
+      "engine_ids": [
+        1486,
+        2979
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.835845212411074,
+      "engine_ids": [
+        1486,
+        3004
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.1705748935449583,
+      "engine_ids": [
+        1465,
+        3014
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.4221472529934767,
+      "engine_ids": [
+        1760,
+        3005
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.8822391474460387,
+      "engine_ids": [
+        1760,
+        3046
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.8304688616299298,
+      "engine_ids": [
+        1504,
+        3046
+      ],
+      "species": [
+        "N",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.0803727589746894,
+      "engine_ids": [
+        1785,
+        3046
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 1.9759586818951904,
+      "engine_ids": [
+        1532,
+        3022
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.224503776277987,
+      "engine_ids": [
+        1509,
+        3033
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.1582959809878073,
+      "engine_ids": [
+        1509,
+        3073
+      ],
+      "species": [
+        "Ti",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.0577315946184833,
+      "engine_ids": [
+        393,
+        3127
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    },
+    {
+      "distance_A": 2.034099933978442,
+      "engine_ids": [
+        394,
+        3175
+      ],
+      "species": [
+        "Si",
+        "W"
+      ]
+    }
+  ],
+  "bounds_A": [
+    [
+      0.0,
+      240.0
+    ],
+    [
+      0.0,
+      160.0
+    ],
+    [
+      0.0,
+      120.0
+    ]
+  ],
+  "convergence_credit": false,
+  "covalent_radii_A": {
+    "N": 0.71,
+    "Si": 1.11,
+    "Ti": 1.6,
+    "W": 1.62
+  },
+  "covalent_radii_attribution": "Cordero et al., Dalton Trans. 2008, 2832-2838, DOI 10.1039/B801115J",
+  "covalent_radii_source": "https://uspex-team.org/online_utilities/uspex_manual/appendix_radii.html",
+  "criteria_confirmed": false,
+  "engine_calls": 0,
+  "fixed_atom_basis": "No artificial cut faces or explicit anchors are declared in the source CAD. Five fixed-reference identities are diagnostics, not fixed boundary conditions; finite engine box faces are not artificial material cut faces.",
+  "fixed_atom_ids": [],
+  "ionic_optimizer_calls": 0,
+  "material_counts": {
+    "Si": 394,
+    "TiN": 1965,
+    "W": 1323,
+    "aSi3N4": 759
+  },
+  "maximum_evaluations_proposed": 40000,
+  "maximum_steps_proposed": 20000,
+  "periodicity": [
+    false,
+    false,
+    false
+  ],
+  "physical_label": false,
+  "prepared_atomic_receipt": {
+    "bytes": 281804,
+    "path": "deliverables/parallel-research/physical-reference/gaa-joint4441-relaxation-r1/input/candidate.atomic.data",
+    "sha256": "54eee38729e6db0112a5053df6d5cd2a69cab3e0d786b803d4ac1ad75ed8d2ac"
+  },
+  "remaining_before_execution": [
+    "confirm operational C1-C6 definitions in PROJECT-CLOSEOUT-20261008.md",
+    "bind actual runtime/output/resource budget and destination in the same closeout file"
+  ],
+  "remote_uploads": 0,
+  "role_counts": {
+    "channel": 394,
+    "contacts": 1323,
+    "gate": 1965,
+    "spacers": 759
+  },
+  "source_receipts": {
+    "atomic": {
+      "bytes": 281804,
+      "path": "deliverables/parallel-research/physical-reference/gaa-joint4441-force-step-grace-001/input/candidate.atomic.data",
+      "sha256": "54eee38729e6db0112a5053df6d5cd2a69cab3e0d786b803d4ac1ad75ed8d2ac"
+    },
+    "deck": {
+      "bytes": 1596,
+      "path": "deliverables/parallel-research/physical-reference/gaa-joint4441-relaxation-r1/in_relax.lmp",
+      "sha256": "59da000b9c71baf4c8461a20aadc9e69f44d13f3987984b0f987fd4c1ee27f89"
+    },
+    "metadata": {
+      "bytes": 1692611,
+      "path": "deliverables/parallel-research/physical-reference/gaa-joint4441-force-step-grace-001/input/candidate-metadata.json",
+      "sha256": "23aa1e58da05dc393c37e4a0b22f2a8c1b9d073bde6887f9115e9f12b392e3eb"
+    },
+    "model": {
+      "bytes": 1436774,
+      "path": "deliverables/parallel-research/physical-reference/gaa-joint4441-force-step-001/attempt-001/model.json",
+      "sha256": "e1e8c2eb5f18188214ed210f7bb3b127227dd8b397d9ea1e3341efe7bf7fd884"
+    },
+    "preparer": {
+      "bytes": 7121,
+      "path": "deliverables/parallel-research/physical-reference/gaa-joint4441-relaxation-r1/prepare_input.py",
+      "sha256": "e252615de9a07f531a639eb3723989b67a44a15ca6a2cc953ce016768f9ffe1d"
+    }
+  },
+  "status": "LOCAL_R1_INPUT_BOUND_NOT_EXECUTED",
+  "type_species_map": {
+    "1": "Si",
+    "2": "Ti",
+    "3": "N",
+    "4": "W"
+  }
+}

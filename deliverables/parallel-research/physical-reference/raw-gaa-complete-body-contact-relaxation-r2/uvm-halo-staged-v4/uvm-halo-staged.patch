@@ -1,0 +1,869 @@
+--- original/pair_grace_3l_kokkos.cpp
++++ uvm-halo-staged-v4/pair_grace_3l_kokkos.cpp
+@@ -48,7 +48,201 @@
+ #include <unordered_set>
+ #include <vector>
+ 
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++#include <algorithm>
++#include <cstring>
++#include <cuda_runtime_api.h>
++#include <type_traits>
++#include <unordered_map>
++#include <utility>
++#endif
++
+ using namespace LAMMPS_NS;
++
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++namespace {
++template<class DeviceType, typename NNScalar, class TInt1D, class TInt2D, class TNN3D>
++struct BravaisChunkHaloStager {
++  using t_int_1d  = TInt1D;
++  using t_int_2d  = TInt2D;
++  using t_int_0d  = Kokkos::View<int, DeviceType>;
++  using t_nn_3d   = TNN3D;
++  using t_uvm_row = Kokkos::View<NNScalar**, Kokkos::LayoutRight, Kokkos::CudaUVMSpace>;
++
++  t_uvm_row uvm_I_row;
++  t_uvm_row uvm_grad_I_row;
++  t_uvm_row uvm_eq2_row;
++  t_uvm_row uvm_eq2_adj_row;
++
++  t_int_1d d_slot;
++  t_int_1d d_halo_j;
++  t_int_2d d_nearest_halo;
++  t_int_0d d_count;
++  t_nn_3d  d_halo_ind_25, d_halo_adj_25;
++  t_nn_3d  d_halo_ind_50, d_halo_adj_50;
++  int cached_l2_U = 0;
++
++  static bool alloc_advised_row(t_uvm_row &dst, const char *label, int nall, int span, int managed_device) {
++    if ((int) dst.extent(0) < nall || (int) dst.extent(1) != span) {
++      dst = t_uvm_row();
++      t_uvm_row uvm(Kokkos::view_alloc(Kokkos::WithoutInitializing, std::string(label)), nall, span);
++      const size_t nbytes = uvm.span() * sizeof(NNScalar);
++      if (cudaMemAdvise(uvm.data(), nbytes, cudaMemAdviseSetPreferredLocation, cudaCpuDeviceId) != cudaSuccess ||
++          cudaMemAdvise(uvm.data(), nbytes, cudaMemAdviseSetAccessedBy, managed_device) != cudaSuccess ||
++          cudaMemPrefetchAsync(uvm.data(), nbytes, cudaCpuDeviceId) != cudaSuccess ||
++          cudaDeviceSynchronize() != cudaSuccess) {
++        return false;
++      }
++      std::memset(uvm.data(), 0, nbytes);
++      dst = uvm;
++    }
++    return true;
++  }
++
++  void ensure_index_buffers(int nall, int csize, int maxn) {
++    if ((int) d_slot.extent(0) < nall) {
++      d_slot = t_int_1d(Kokkos::view_alloc(Kokkos::WithoutInitializing, "g3l:halo_slot"), nall);
++      Kokkos::deep_copy(d_slot, -1);
++    }
++    const int max_edges = std::max(65536, csize * std::max(maxn, 1));
++    if ((int) d_halo_j.extent(0) < max_edges) {
++      d_halo_j = t_int_1d(Kokkos::view_alloc(Kokkos::WithoutInitializing, "g3l:halo_j"), max_edges);
++    }
++    if ((int) d_nearest_halo.extent(0) < csize || (int) d_nearest_halo.extent(1) < maxn) {
++      d_nearest_halo = t_int_2d(Kokkos::view_alloc(Kokkos::WithoutInitializing, "g3l:nearest_halo"),
++                                std::max(csize, (int) d_nearest_halo.extent(0)),
++                                std::max(maxn, (int) d_nearest_halo.extent(1)));
++    }
++    if (d_count.data() == nullptr) {
++      d_count = t_int_0d("g3l:halo_count");
++    }
++  }
++
++  static void ensure_3d(t_nn_3d &v, const char *label, int u_needed, int d1, int d2) {
++    const int u_cap = std::max(4096, ((u_needed + 4095) / 4096) * 4096);
++    if ((int) v.extent(0) < u_cap || (int) v.extent(1) != d1 || (int) v.extent(2) != d2) {
++      v = t_nn_3d();
++      v = t_nn_3d(Kokkos::view_alloc(Kokkos::WithoutInitializing, std::string(label)), u_cap, d1, d2);
++    }
++  }
++
++  int build_and_gather(int nall, int cs, const t_int_1d &d_ncount, const t_int_2d &d_nearest,
++                       const t_uvm_row &global_row, int nf, int no,
++                       t_nn_3d &halo_ind, const char *ind_label) {
++    const int maxn = (int) d_nearest.extent(1);
++    ensure_index_buffers(nall, cs, maxn);
++    Kokkos::deep_copy(d_count, 0);
++
++    auto slot = d_slot;
++    auto hj = d_halo_j;
++    auto nh = d_nearest_halo;
++    auto cnt = d_count;
++    auto nc = d_ncount;
++    auto near = d_nearest;
++
++    if (cs > 0 && maxn > 0) {
++      Kokkos::parallel_for("BravaisHaloClaim",
++        Kokkos::MDRangePolicy<DeviceType, Kokkos::Rank<2>>({0, 0}, {cs, maxn}),
++        KOKKOS_LAMBDA(const int ii, const int jj) {
++          if (jj < nc(ii)) {
++            const int j = near(ii, jj);
++            if (Kokkos::atomic_compare_exchange(&slot(j), -1, -2) == -1) {
++              const int u = Kokkos::atomic_fetch_add(&cnt(), 1);
++              hj(u) = j;
++              slot(j) = u;
++            }
++          }
++        });
++
++      Kokkos::parallel_for("BravaisHaloMap",
++        Kokkos::MDRangePolicy<DeviceType, Kokkos::Rank<2>>({0, 0}, {cs, maxn}),
++        KOKKOS_LAMBDA(const int ii, const int jj) {
++          if (jj < nc(ii)) {
++            nh(ii, jj) = slot(near(ii, jj));
++          }
++        });
++    }
++
++    int U = 0;
++    Kokkos::deep_copy(U, d_count);
++
++    if (U > 0) {
++      Kokkos::parallel_for("BravaisHaloResetSlot",
++        Kokkos::RangePolicy<DeviceType>(0, U),
++        KOKKOS_LAMBDA(const int u) {
++          slot(hj(u)) = -1;
++        });
++    }
++
++    ensure_3d(halo_ind, ind_label, std::max(U, 1), nf, no);
++
++    if (U > 0) {
++      auto hind = halo_ind;
++      auto grow = global_row;
++      const int span = nf * no;
++      using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++      Kokkos::parallel_for("BravaisHaloGatherInd",
++        Kokkos::TeamPolicy<DeviceType>(U, 256),
++        KOKKOS_LAMBDA(const member_type &team) {
++          const int u = team.league_rank();
++          const int j = hj(u);
++          for (int m = team.team_rank(); m < span; m += team.team_size()) {
++            hind(u, m / no, m % no) = grow(j, m);
++          }
++        });
++    }
++    return U;
++  }
++
++  void zero_halo_adj(t_nn_3d &halo_adj, const char *adj_label, int U, int nf, int no) {
++    ensure_3d(halo_adj, adj_label, std::max(U, 1), nf, no);
++    if (U > 0) {
++      auto hadj = halo_adj;
++      Kokkos::parallel_for("BravaisHaloZeroAdj",
++        Kokkos::MDRangePolicy<DeviceType, Kokkos::Rank<3>>({0, 0, 0}, {U, nf, no}),
++        KOKKOS_LAMBDA(const int u, const int f, const int k) {
++          hadj(u, f, k) = NNScalar(0.0);
++        });
++    }
++  }
++
++  void flush_halo_adj(const t_nn_3d &halo_adj, const t_uvm_row &global_adj_row, int U, int nf, int no) {
++    if (U <= 0) return;
++    auto hj = d_halo_j;
++    auto hadj = halo_adj;
++    auto gadj = global_adj_row;
++    const int span = nf * no;
++    using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++    Kokkos::parallel_for("BravaisHaloFlushAdj",
++      Kokkos::TeamPolicy<DeviceType>(U, 256),
++      KOKKOS_LAMBDA(const member_type &team) {
++        const int u = team.league_rank();
++        const int j = hj(u);
++        for (int m = team.team_rank(); m < span; m += team.team_size()) {
++          gadj(j, m) += hadj(u, m / no, m % no);
++        }
++      });
++  }
++};
++
++template<class DeviceType, typename NNScalar, class TInt1D, class TInt2D, class TNN3D>
++std::unordered_map<const void*, BravaisChunkHaloStager<DeviceType, NNScalar, TInt1D, TInt2D, TNN3D>>&
++bravais_stager_table() {
++  static std::unordered_map<const void*, BravaisChunkHaloStager<DeviceType, NNScalar, TInt1D, TInt2D, TNN3D>> table;
++  return table;
++}
++
++template<class DeviceType, typename NNScalar, class TInt1D, class TInt2D, class TNN3D>
++BravaisChunkHaloStager<DeviceType, NNScalar, TInt1D, TInt2D, TNN3D>& get_bravais_stager(const void *key) {
++  return bravais_stager_table<DeviceType, NNScalar, TInt1D, TInt2D, TNN3D>()[key];
++}
++
++template<class DeviceType, typename NNScalar, class TInt1D, class TInt2D, class TNN3D>
++void erase_bravais_stager(const void *key) {
++  bravais_stager_table<DeviceType, NNScalar, TInt1D, TInt2D, TNN3D>().erase(key);
++}
++} // anonymous namespace
++#endif
+ 
+ // Spherical harmonics constants (used by compute_Y_bond_chunk + the Task 3.3
+ // geometry-force plm/dplm recurrence; verbatim from the validated GRACE-2L
+@@ -528,6 +722,11 @@
+ PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::~PairGRACE3LKokkos()
+ {
+   if (copymode) return;
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    erase_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++  }
++#endif
+   memoryKK->destroy_kokkos(k_eatom, eatom);
+   memoryKK->destroy_kokkos(k_vatom, vatom);
+   memoryKK->destroy_kokkos(k_cvatom, cvatom);
+@@ -2168,6 +2367,38 @@
+ template<class DeviceType, typename NNScalarT, typename GeomScalarT>
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::grow_global(int nall)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    int managed_device = 0;
++    cudaGetDevice(&managed_device);
++    const int span1 = I_n_funcs * I_n_out;
++    const int span2 = I2_n_funcs * I2_n_out;
++    if (!st.alloc_advised_row(st.uvm_I_row, "g3l:I_row_uvm_cpu", nall, span1, managed_device) ||
++        !st.alloc_advised_row(st.uvm_grad_I_row, "g3l:grad_I_row_uvm_cpu", nall, span1, managed_device) ||
++        !st.alloc_advised_row(st.uvm_eq2_row, "g3l:eq2_row_uvm_cpu", nall, span2, managed_device) ||
++        !st.alloc_advised_row(st.uvm_eq2_adj_row, "g3l:eq2_adj_row_uvm_cpu", nall, span2, managed_device)) {
++      error->all(FLERR, "GRACE-3L UVM row-coalesced halo-staged allocation failed");
++    }
++    if ((int) d_rho1_norm_full.extent(0) < nall) {
++      MemKK::realloc_kokkos(d_rho1_norm_full, "g3l:rho1_norm_full", nall,
++                            (int) d_rho1_norm.extent(1), (int) d_rho1_norm.extent(2));
++    }
++    if ((int) d_rho2_norm_full.extent(0) < nall) {
++      MemKK::realloc_kokkos(d_rho2_norm_full, "g3l:rho2_norm_full", nall,
++                            (int) d_rho2_norm.extent(1), (int) d_rho2_norm.extent(2));
++    }
++    if ((int) d_rho1_norm_adj.extent(0) < nall) {
++      MemKK::realloc_kokkos(d_rho1_norm_adj, "g3l:rho1_norm_adj", nall,
++                            (int) d_rho1_norm.extent(1), (int) d_rho1_norm.extent(2));
++    }
++    if ((int) d_rho2_norm_adj.extent(0) < nall) {
++      MemKK::realloc_kokkos(d_rho2_norm_adj, "g3l:rho2_norm_adj", nall,
++                            (int) d_rho2_norm.extent(1), (int) d_rho2_norm.extent(2));
++    }
++    return;
++  }
++#endif
+   if ((int) d_I_global.extent(0) < nall) {
+     MemKK::realloc_kokkos(d_I_global, "g3l:I_global", nall, I_n_funcs, I_n_out);
+     MemKK::realloc_kokkos(d_grad_I_global, "g3l:grad_I_global", nall, I_n_funcs, I_n_out);
+@@ -5314,9 +5545,27 @@
+ template<class DeviceType, typename NNScalarT, typename GeomScalarT>
+ int PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::pack_forward_comm(int n, int *list, double *buf, int /*pbc_flag*/, int * /*pbc*/)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    Kokkos::fence();
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto &R = s2 ? st.uvm_eq2_row : st.uvm_I_row;
++    const int nmax = (int) R.extent(0);
++    int m = 0;
++    for (int i = 0; i < n; i++) {
++      const int j = list[i];
++      if (j >= 0 && j < nmax) {
++        for (int idx = 0; idx < span; idx++) buf[m++] = R(j, idx);
++      } else {
++        for (int idx = 0; idx < span; idx++) buf[m++] = 0.0;
++      }
++    }
++    return m;
++  }
++#endif
+   int m = 0;
+-  // Stage 2 (Task 2.10) packs the parity-doubled round-2 indicator eq2_norm from
+-  // h_eq2_norm_global; stage 1 packs eq1_norm from h_I_global. Same buffer layout.
+   const bool s2 = (comm_stage == 2);
+   const int nf = s2 ? I2_n_funcs : I_n_funcs;
+   const int no = s2 ? I2_n_out   : I_n_out;
+@@ -5340,6 +5589,26 @@
+ template<class DeviceType, typename NNScalarT, typename GeomScalarT>
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::unpack_forward_comm(int n, int first, double *buf)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    Kokkos::fence();
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto &R = s2 ? st.uvm_eq2_row : st.uvm_I_row;
++    const int nmax = (int) R.extent(0);
++    int m = 0;
++    for (int i = 0; i < n; i++) {
++      const int j = first + i;
++      if (j >= 0 && j < nmax) {
++        for (int idx = 0; idx < span; idx++) R(j, idx) = buf[m++];
++      } else {
++        m += span;
++      }
++    }
++    return;
++  }
++#endif
+   int m = 0;
+   const bool s2 = (comm_stage == 2);
+   const int nf = s2 ? I2_n_funcs : I_n_funcs;
+@@ -5353,7 +5622,7 @@
+         for (int k = 0; k < no; k++)
+           G(j, f, k) = buf[m++];
+     } else {
+-      m += nf * no;  // skip
++      m += nf * no;
+     }
+   }
+ }
+@@ -5361,10 +5630,22 @@
+ template<class DeviceType, typename NNScalarT, typename GeomScalarT>
+ int PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::pack_reverse_comm(int n, int first, double *buf)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    Kokkos::fence();
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto &R = s2 ? st.uvm_eq2_adj_row : st.uvm_grad_I_row;
++    int m = 0;
++    for (int i = 0; i < n; i++) {
++      const int j = first + i;
++      for (int idx = 0; idx < span; idx++) buf[m++] = R(j, idx);
++    }
++    return m;
++  }
++#endif
+   int m = 0;
+-  // Stage-aware (Task 3.2), mirroring the forward pack: stage 1 reverse-comms the
+-  // round-1 grad_I from h_grad_I_global (Task 3.3); stage 2 reverse-comms the
+-  // parity-doubled round-2 eq2_norm message adjoint from h_eq2_norm_adj.
+   const bool s2 = (comm_stage == 2);
+   const int nf = s2 ? I2_n_funcs : I_n_funcs;
+   const int no = s2 ? I2_n_out   : I_n_out;
+@@ -5381,6 +5662,21 @@
+ template<class DeviceType, typename NNScalarT, typename GeomScalarT>
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::unpack_reverse_comm(int n, int *list, double *buf)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    Kokkos::fence();
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto &R = s2 ? st.uvm_eq2_adj_row : st.uvm_grad_I_row;
++    int m = 0;
++    for (int i = 0; i < n; i++) {
++      const int j = list[i];
++      for (int idx = 0; idx < span; idx++) R(j, idx) += buf[m++];
++    }
++    return;
++  }
++#endif
+   int m = 0;
+   const bool s2 = (comm_stage == 2);
+   const int nf = s2 ? I2_n_funcs : I_n_funcs;
+@@ -5403,6 +5699,29 @@
+                                                              DAT::tdual_double_1d &buf,
+                                                              int /*pbc_flag*/, int * /*pbc*/)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    auto send = k_sendlist_in.view<DeviceType>();
++    auto vb = buf.view<DeviceType>();
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto R = s2 ? st.uvm_eq2_row : st.uvm_I_row;
++    if (n > 0) {
++      using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++      Kokkos::parallel_for("PackForwardCommUVM",
++        Kokkos::TeamPolicy<DeviceType>(n, 256),
++        KOKKOS_LAMBDA(const member_type &team) {
++          const int i = team.league_rank();
++          const int j = send(i);
++          const int base = i * span;
++          for (int idx = team.team_rank(); idx < span; idx += team.team_size())
++            vb(base + idx) = R(j, idx);
++        });
++    }
++    return n * span;
++  }
++#endif
+   d_sendlist = k_sendlist_in.view<DeviceType>();
+   v_buf = buf.view<DeviceType>();
+   Kokkos::parallel_for("PackForwardComm",
+@@ -5415,8 +5734,6 @@
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::operator() (TagPackForwardComm, const int& i) const
+ {
+   const int j = d_sendlist(i);
+-  // comm_stage (captured by value in *this) selects round-1 (eq1_norm ->
+-  // d_I_global) vs round-2 (eq2_norm -> d_eq2_norm_global, parity-doubled lm).
+   const bool s2 = (comm_stage == 2);
+   const int nf = s2 ? I2_n_funcs : I_n_funcs;
+   const int no = s2 ? I2_n_out   : I_n_out;
+@@ -5436,6 +5753,28 @@
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::unpack_forward_comm_kokkos(int n, int first_in,
+                                                                 DAT::tdual_double_1d &buf)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    auto vb = buf.view<DeviceType>();
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto R = s2 ? st.uvm_eq2_row : st.uvm_I_row;
++    if (n > 0) {
++      using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++      Kokkos::parallel_for("UnpackForwardCommUVM",
++        Kokkos::TeamPolicy<DeviceType>(n, 256),
++        KOKKOS_LAMBDA(const member_type &team) {
++          const int i = team.league_rank();
++          const int j = first_in + i;
++          const int base = i * span;
++          for (int idx = team.team_rank(); idx < span; idx += team.team_size())
++            R(j, idx) = vb(base + idx);
++        });
++    }
++    return;
++  }
++#endif
+   comm_first = first_in;
+   v_buf = buf.view<DeviceType>();
+   Kokkos::parallel_for("UnpackForwardComm",
+@@ -5466,6 +5805,28 @@
+ int PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::pack_reverse_comm_kokkos(int n, int first_in,
+                                                               DAT::tdual_double_1d &buf)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    auto vb = buf.view<DeviceType>();
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto R = s2 ? st.uvm_eq2_adj_row : st.uvm_grad_I_row;
++    if (n > 0) {
++      using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++      Kokkos::parallel_for("PackReverseCommUVM",
++        Kokkos::TeamPolicy<DeviceType>(n, 256),
++        KOKKOS_LAMBDA(const member_type &team) {
++          const int i = team.league_rank();
++          const int j = first_in + i;
++          const int base = i * span;
++          for (int idx = team.team_rank(); idx < span; idx += team.team_size())
++            vb(base + idx) = R(j, idx);
++        });
++    }
++    return n * span;
++  }
++#endif
+   comm_first = first_in;
+   v_buf = buf.view<DeviceType>();
+   Kokkos::parallel_for("PackReverseComm",
+@@ -5478,8 +5839,6 @@
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::operator() (TagPackReverseComm, const int& i) const
+ {
+   const int j = comm_first + i;
+-  // Stage 2 (Task 3.2): pack the round-2 eq2_norm message adjoint (d_eq2_norm_adj,
+-  // parity-doubled lm); stage 1: pack round-1 grad_I (d_grad_I_global, Task 3.3).
+   const bool s2 = (comm_stage == 2);
+   const int nf = s2 ? I2_n_funcs : I_n_funcs;
+   const int no = s2 ? I2_n_out   : I_n_out;
+@@ -5499,6 +5858,29 @@
+ void PairGRACE3LKokkos<DeviceType, NNScalarT, GeomScalarT>::unpack_reverse_comm_kokkos(int n, DAT::tdual_int_1d k_sendlist_in,
+                                                                  DAT::tdual_double_1d &buf)
+ {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    auto send = k_sendlist_in.view<DeviceType>();
++    auto vb = buf.view<DeviceType>();
++    const bool s2 = (comm_stage == 2);
++    const int span = s2 ? (I2_n_funcs * I2_n_out) : (I_n_funcs * I_n_out);
++    auto R = s2 ? st.uvm_eq2_adj_row : st.uvm_grad_I_row;
++    if (n > 0) {
++      using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++      Kokkos::parallel_for("UnpackReverseCommUVM",
++        Kokkos::TeamPolicy<DeviceType>(n, 256),
++        KOKKOS_LAMBDA(const member_type &team) {
++          const int i = team.league_rank();
++          const int j = send(i);
++          const int base = i * span;
++          for (int idx = team.team_rank(); idx < span; idx += team.team_size())
++            Kokkos::atomic_add(&R(j, idx), (NNScalar) vb(base + idx));
++        });
++    }
++    return;
++  }
++#endif
+   d_sendlist = k_sendlist_in.view<DeviceType>();
+   v_buf = buf.view<DeviceType>();
+   Kokkos::parallel_for("UnpackReverseComm",
+@@ -5689,8 +6071,23 @@
+   compute_mlp_radial();  // Opt 15: cuBLAS SGEMM path (or hand-kernel fallback)
+ 
+   // ---- L2 Stage 2: ComputeA2 — equiv-indicator SPBF basis (Task 2.8) ----
+-  // Opt 6: fused team+shared kernel (indicator = d_I_global, out = d_A2).
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    const int nall_cur = (int) st.uvm_I_row.extent(0);
++    st.cached_l2_U = st.build_and_gather(nall_cur, chunk_size, d_ncount, d_nearest,
++                                         st.uvm_I_row, I_n_funcs, I_n_out,
++                                         st.d_halo_ind_25, "g3l:halo_ind_25");
++    auto saved_near = d_nearest;
++    d_nearest = st.d_nearest_halo;
++    compute_spbf_equiv(idx_spbf_A2, st.d_halo_ind_25, d_A2);
++    d_nearest = saved_near;
++  } else {
++    compute_spbf_equiv(idx_spbf_A2, d_I_global, d_A2);
++  }
++#else
+   compute_spbf_equiv(idx_spbf_A2, d_I_global, d_A2);
++#endif
+ 
+   // ---- L2 Stage 3: FunctionReduceN A2_red = reduce_n({"A2": A2}) (Task 2.9) ----
+   {
+@@ -5917,10 +6314,20 @@
+   grow_global(nall);
+   // Zero the whole indicator array: owned rows are overwritten by the L1 loop,
+   // ghost rows by comm->forward_comm; zeroing guards any atom left untouched.
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    Kokkos::fence();
++    std::memset(st.uvm_I_row.data(), 0, st.uvm_I_row.span() * sizeof(NNScalar));
++    std::memset(st.uvm_eq2_row.data(), 0, st.uvm_eq2_row.span() * sizeof(NNScalar));
++  } else {
++    Kokkos::deep_copy(d_I_global, NNScalar(0.0));
++    Kokkos::deep_copy(d_eq2_norm_global, NNScalar(0.0));
++  }
++#else
+   Kokkos::deep_copy(d_I_global, NNScalar(0.0));
+-  // Round-2 (L3) indicator buffer: owned rows written by the L2 loop's eq2_norm
+-  // scatter, ghost rows by the round-2 forward_comm (Task 2.10). Zero first.
+   Kokkos::deep_copy(d_eq2_norm_global, NNScalar(0.0));
++#endif
+ 
+   // ---- UQ / extrapolation grade: allocate per-atom outputs up front. The
+   // basis-RP feature is assembled in three parts across the forward: rho1 in
+@@ -5969,6 +6376,29 @@
+     // d_eq1_norm is chunk-indexed (ii); write it to d_I_global at the atom's
+     // LAMMPS local index i=d_ilist(ii+chunk_offset) so forward_comm can then
+     // fill the ghost rows. Layout matches: (n_out, M) == (I_n_funcs, I_n_out). ----
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++    if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++      auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++      auto eq1n = d_eq1_norm;
++      auto uvm_I = st.uvm_I_row;
++      auto il = d_ilist;
++      const int co = chunk_offset;
++      const int nf = I_n_funcs, no = I_n_out, cs = chunk_size;
++      const int span = nf * no;
++      if (cs > 0) {
++        using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++        Kokkos::parallel_for("ScatterEq1NormUVM",
++          Kokkos::TeamPolicy<DeviceType>(cs, 256),
++          KOKKOS_LAMBDA(const member_type &team) {
++            const int ii = team.league_rank();
++            const int ig = il(ii + co);
++            for (int m = team.team_rank(); m < span; m += team.team_size()) {
++              uvm_I(ig, m) = eq1n(ii, m / no, m % no);
++            }
++          });
++      }
++    } else
++#endif
+     {
+       auto eq1n = d_eq1_norm;
+       auto Ig = d_I_global;
+@@ -6005,6 +6435,11 @@
+   // device->host before and host->device after; otherwise the kokkos-native
+   // pack/unpack operates on d_I_global directly. (Mirrors GRACE-2L.)
+   comm_stage = 1;   // round 1: pack/unpack eq1_norm from d_I_global (Task 2.10)
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    if (comm->nprocs > 1 || atom->nghost > 0) comm->forward_comm(this);
++  } else
++#endif
+   if (lmp->kokkos->forward_pair_comm_legacy) {
+     Kokkos::deep_copy(h_I_global, d_I_global);
+     comm->forward_comm(this);
+@@ -6033,6 +6468,29 @@
+     // d_eq2_norm_global at the atom's LAMMPS local index i=d_ilist(ii+chunk_offset)
+     // so the round-2 forward_comm (after all L2 chunks) can fill the ghost rows.
+     // Layout matches: (n_out, M) == (I2_n_funcs, I2_n_out). Mirrors Stage 14b. ----
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++    if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++      auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++      auto eq2n = d_eq2_norm;
++      auto uvm_eq2 = st.uvm_eq2_row;
++      auto il = d_ilist;
++      const int co = chunk_offset;
++      const int nf = I2_n_funcs, no = I2_n_out, cs = chunk_size;
++      const int span = nf * no;
++      if (cs > 0) {
++        using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++        Kokkos::parallel_for("ScatterEq2NormUVM",
++          Kokkos::TeamPolicy<DeviceType>(cs, 256),
++          KOKKOS_LAMBDA(const member_type &team) {
++            const int ii = team.league_rank();
++            const int ig = il(ii + co);
++            for (int m = team.team_rank(); m < span; m += team.team_size()) {
++              uvm_eq2(ig, m) = eq2n(ii, m / no, m % no);
++            }
++          });
++      }
++    } else
++#endif
+     {
+       auto eq2n = d_eq2_norm;
+       auto Ig = d_eq2_norm_global;
+@@ -6068,6 +6526,11 @@
+   // parity-doubled dims (I2_n_funcs*I2_n_out=3200/atom) in the pack/unpack (host
+   // AND kokkos-native) paths. Mirrors the round-1 forward_comm block above.
+   comm_stage = 2;
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    if (comm->nprocs > 1 || atom->nghost > 0) comm->forward_comm(this);
++  } else
++#endif
+   if (lmp->kokkos->forward_pair_comm_legacy) {
+     Kokkos::deep_copy(h_eq2_norm_global, d_eq2_norm_global);
+     comm->forward_comm(this);
+@@ -6086,7 +6549,19 @@
+   // loop. It is an [nall] buffer that compute_A3_spbf_bwd atomic_add-scatters
+   // across ALL chunks; zeroing it per-chunk (its old spot, inside the loop)
+   // would wipe earlier chunks' contributions under multi-chunk.
+-  if (!do_energy_only) Kokkos::deep_copy(d_eq2_norm_adj, NNScalar(0.0));
++  if (!do_energy_only) {
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++    if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++      auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++      Kokkos::fence();
++      std::memset(st.uvm_eq2_adj_row.data(), 0, st.uvm_eq2_adj_row.span() * sizeof(NNScalar));
++    } else {
++      Kokkos::deep_copy(d_eq2_norm_adj, NNScalar(0.0));
++    }
++#else
++    Kokkos::deep_copy(d_eq2_norm_adj, NNScalar(0.0));
++#endif
++  }
+   chunk_size = MIN(chunksize, inum);
+   chunk_offset = 0;
+   while (chunk_offset < inum) {
+@@ -6129,8 +6604,23 @@
+     compute_mlp_radial_deriv();
+ 
+     // ---- L3 Stage 2: ComputeA3 — equiv-indicator SPBF basis (indicator=eq2_norm) ----
+-    // Opt 6: fused team+shared kernel (indicator = d_eq2_norm_global, out = d_A3).
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++    int halo_U_l3 = 0;
++    if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++      auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++      halo_U_l3 = st.build_and_gather(nall, chunk_size, d_ncount, d_nearest,
++                                      st.uvm_eq2_row, I2_n_funcs, I2_n_out,
++                                      st.d_halo_ind_50, "g3l:halo_ind_50");
++      auto saved_near = d_nearest;
++      d_nearest = st.d_nearest_halo;
++      compute_spbf_equiv(idx_spbf_A3, st.d_halo_ind_50, d_A3);
++      d_nearest = saved_near;
++    } else {
++      compute_spbf_equiv(idx_spbf_A3, d_eq2_norm_global, d_A3);
++    }
++#else
+     compute_spbf_equiv(idx_spbf_A3, d_eq2_norm_global, d_A3);
++#endif
+ 
+     // ---- L3 Stage 3: FunctionReduceN A3_red = reduce_n({"A3": A3}). L3's
+     // downstream products/FCs are ALL built on this reduced A3_red (like L2). ----
+@@ -6310,18 +6800,33 @@
+       // Opt 4: compute adj_prod ONCE here; A3SPBFBwd AND the later ForceEquiv(A3)
+       // both read d_adj_prod (not overwritten between them in P3).
+       compute_adj_prod(idx_spbf_A3, d_A3_adj);
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++      if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++        auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++        st.zero_halo_adj(st.d_halo_adj_50, "g3l:halo_adj_50", halo_U_l3, I2_n_funcs, I2_n_out);
++        auto saved_near = d_nearest;
++        d_nearest = st.d_nearest_halo;
++        compute_spbf_bwd_fused(idx_spbf_A3, st.d_halo_adj_50);
++        st.flush_halo_adj(st.d_halo_adj_50, st.uvm_eq2_adj_row, halo_U_l3, I2_n_funcs, I2_n_out);
++        Kokkos::deep_copy(d_f_ij, GeomScalar(0.0));
++        auto saved_eq2 = d_eq2_norm_global;
++        d_eq2_norm_global = st.d_halo_ind_50;
++        compute_force_equiv(idx_spbf_A3, d_A3_adj, /*ind_stage=*/2, d_spbf[idx_spbf_A3].n_lm_ind);
++        d_eq2_norm_global = saved_eq2;
++        d_nearest = saved_near;
++        scatter_forces_chunk();
++      } else {
++        compute_A3_spbf_bwd();
++        Kokkos::deep_copy(d_f_ij, GeomScalar(0.0));
++        compute_force_equiv(idx_spbf_A3, d_A3_adj, /*ind_stage=*/2, d_spbf[idx_spbf_A3].n_lm_ind);
++        scatter_forces_chunk();
++      }
++#else
+       compute_A3_spbf_bwd();
+-
+-      // ---- Task 3.5b: fold the L3 geometry force into P3 (per chunk). d_A3_adj
+-      // is complete for THIS chunk; A3's radial + dR/dr (d_R1_nl/d_DR1_nl/d_denv)
+-      // are still resident from Stage 1's deriv run (Opt 13 — nothing in Stages
+-      // 2-14 writes them), so no radial recompute here. Zero the per-bond force
+-      // buffer, run the equiv force kernel, and scatter into f[]/virial. f[]
+-      // (atomic_add) and virial[] (+=) accumulate across the 3 layers/phases and
+-      // all chunks -> identical total. ----
+       Kokkos::deep_copy(d_f_ij, GeomScalar(0.0));
+       compute_force_equiv(idx_spbf_A3, d_A3_adj, /*ind_stage=*/2, d_spbf[idx_spbf_A3].n_lm_ind);
+       scatter_forces_chunk();
++#endif
+     }
+ 
+     Kokkos::fence();
+@@ -6341,6 +6846,11 @@
+   // forward_comm branch structure (device vs legacy-host fallback). Do NOT re-zero
+   // d_eq2_norm_adj — the scatter partial must survive into the reverse-comm. ----
+   comm_stage = 2;
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    if (comm->nprocs > 1 || atom->nghost > 0) comm->reverse_comm(this);
++  } else
++#endif
+   if (lmp->kokkos->reverse_pair_comm_legacy) {
+     Kokkos::deep_copy(h_eq2_norm_adj, d_eq2_norm_adj);
+     comm->reverse_comm(this);
+@@ -6368,7 +6878,17 @@
+   const bool single_chunk = (chunk_size >= inum);
+   // Task 3.5b: zero the round-1 message adjoint ONCE before the loop ([nall]
+   // buffer, atomic_add-scattered by compute_A2_spbf_bwd across ALL chunks).
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++    Kokkos::fence();
++    std::memset(st.uvm_grad_I_row.data(), 0, st.uvm_grad_I_row.span() * sizeof(NNScalar));
++  } else {
++    Kokkos::deep_copy(d_grad_I_global, NNScalar(0.0));
++  }
++#else
+   Kokkos::deep_copy(d_grad_I_global, NNScalar(0.0));
++#endif
+   while (chunk_offset < inum) {
+     if (chunk_size > inum - chunk_offset)
+       chunk_size = inum - chunk_offset;
+@@ -6381,6 +6901,29 @@
+     // (ii) Gather the reverse-comm-completed L2 message adjoint from LAMMPS-local
+     // rows (d_eq2_norm_adj[d_ilist(ii+co)]) into chunk-local rows (comm'd buffer
+     // -> keyed by the LAMMPS local index).
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++    if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++      auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++      auto uvm_adj = st.uvm_eq2_adj_row;
++      auto dst = d_eq2_norm_adj_local;
++      auto il = d_ilist;
++      const int co = chunk_offset;
++      const int nf = I2_n_funcs, no = I2_n_out, cs = chunk_size;
++      const int span = nf * no;
++      if (cs > 0) {
++        using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++        Kokkos::parallel_for("GatherEq2NormAdjUVM",
++          Kokkos::TeamPolicy<DeviceType>(cs, 256),
++          KOKKOS_LAMBDA(const member_type &team) {
++            const int ii = team.league_rank();
++            const int ig = il(ii + co);
++            for (int m = team.team_rank(); m < span; m += team.team_size()) {
++              dst(ii, m / no, m % no) = uvm_adj(ig, m);
++            }
++          });
++      }
++    } else
++#endif
+     {
+       auto src = d_eq2_norm_adj;
+       auto dst = d_eq2_norm_adj_local;
+@@ -6490,12 +7033,39 @@
+     // Opt 4: compute adj_prod ONCE here; A2SPBFBwd AND the later ForceEquiv(A2)
+     // both read d_adj_prod (not overwritten between them in P4).
+     compute_adj_prod(idx_spbf_A2, d_A2_adj);
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++    if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++      auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++      int halo_U_l2 = st.cached_l2_U;
++      if (single_chunk) {
++        halo_U_l2 = st.build_and_gather(nall, chunk_size, d_ncount, d_nearest,
++                                        st.uvm_I_row, I_n_funcs, I_n_out,
++                                        st.d_halo_ind_25, "g3l:halo_ind_25");
++      }
++      st.zero_halo_adj(st.d_halo_adj_25, "g3l:halo_adj_25", halo_U_l2, I_n_funcs, I_n_out);
++      auto saved_near = d_nearest;
++      d_nearest = st.d_nearest_halo;
++      compute_spbf_bwd_fused(idx_spbf_A2, st.d_halo_adj_25);
++      st.flush_halo_adj(st.d_halo_adj_25, st.uvm_grad_I_row, halo_U_l2, I_n_funcs, I_n_out);
++      Kokkos::deep_copy(d_f_ij, GeomScalar(0.0));
++      auto saved_Ig = d_I_global;
++      d_I_global = st.d_halo_ind_25;
++      compute_force_equiv(idx_spbf_A2, d_A2_adj, /*ind_stage=*/1, d_spbf[idx_spbf_A2].n_lm_ind);
++      d_I_global = saved_Ig;
++      d_nearest = saved_near;
++      scatter_forces_chunk();
++    } else {
++      compute_A2_spbf_bwd();
++      Kokkos::deep_copy(d_f_ij, GeomScalar(0.0));
++      compute_force_equiv(idx_spbf_A2, d_A2_adj, /*ind_stage=*/1, d_spbf[idx_spbf_A2].n_lm_ind);
++      scatter_forces_chunk();
++    }
++#else
+     compute_A2_spbf_bwd();
+-
+-    // (v) fold the L2 geometry force into f[]/virial for THIS chunk.
+     Kokkos::deep_copy(d_f_ij, GeomScalar(0.0));
+     compute_force_equiv(idx_spbf_A2, d_A2_adj, /*ind_stage=*/1, d_spbf[idx_spbf_A2].n_lm_ind);
+     scatter_forces_chunk();
++#endif
+ 
+     Kokkos::fence();
+     chunk_offset += chunk_size;
+@@ -6508,6 +7078,11 @@
+   // its owning rank's row, so the OWNED rows are COMPLETE (== golden adj_eq1_norm).
+   // Do NOT re-zero d_grad_I_global — the scatter partial must survive. ----
+   comm_stage = 1;
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++  if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++    if (comm->nprocs > 1 || atom->nghost > 0) comm->reverse_comm(this);
++  } else
++#endif
+   if (lmp->kokkos->reverse_pair_comm_legacy) {
+     Kokkos::deep_copy(h_grad_I_global, d_grad_I_global);
+     comm->reverse_comm(this);
+@@ -6542,6 +7117,29 @@
+ 
+     // (ii) Gather the reverse-comm-completed round-1 message adjoint from
+     // LAMMPS-local rows (d_grad_I_global[d_ilist(ii+co)]) into chunk-local rows.
++#ifdef BRAVAIS_3L_UVM_HALO_STAGED
++    if constexpr (std::is_same_v<DeviceType, LMPDeviceType>) {
++      auto &st = get_bravais_stager<DeviceType, NNScalar, t_int_1d, t_int_2d, t_nn_3d>(this);
++      auto uvm_adj = st.uvm_grad_I_row;
++      auto dst = d_eq1_norm_adj_local;
++      auto il = d_ilist;
++      const int co = chunk_offset;
++      const int nf = I_n_funcs, no = I_n_out, cs = chunk_size;
++      const int span = nf * no;
++      if (cs > 0) {
++        using member_type = typename Kokkos::TeamPolicy<DeviceType>::member_type;
++        Kokkos::parallel_for("GatherEq1NormAdjUVM",
++          Kokkos::TeamPolicy<DeviceType>(cs, 256),
++          KOKKOS_LAMBDA(const member_type &team) {
++            const int ii = team.league_rank();
++            const int ig = il(ii + co);
++            for (int m = team.team_rank(); m < span; m += team.team_size()) {
++              dst(ii, m / no, m % no) = uvm_adj(ig, m);
++            }
++          });
++      }
++    } else
++#endif
+     {
+       auto src = d_grad_I_global;
+       auto dst = d_eq1_norm_adj_local;

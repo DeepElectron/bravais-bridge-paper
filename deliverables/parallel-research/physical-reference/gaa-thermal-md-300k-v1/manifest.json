@@ -1,0 +1,57 @@
+{
+  "arms": [
+    {
+      "arm_id": "r1_v5_300k",
+      "atom_count": 4360,
+      "dt_ps": 0.001,
+      "files": {
+        "anchors.include.lmp": {
+          "bytes": 2878,
+          "sha256": "c2c1f35a41f796eab1c455b8450830580c0e0b69958f36a8581a2d55864507d5"
+        },
+        "converged_0k.atomic.data": {
+          "bytes": 276729,
+          "sha256": "7e0e3ab27e9ed7e7e5785b118d36eb42ca8fea88284180add3e3de8df64d4deb"
+        },
+        "in_md.lmp": {
+          "bytes": 1759,
+          "sha256": "26a0f75ceb58f32c5c85a1b33e9827b461df4fc3d83cc1f49c44929022fc6e3b"
+        }
+      },
+      "md_steps": 2000,
+      "snap_every": 200,
+      "source_final_raw": {
+        "bytes": 576820,
+        "sha256": "14a80789e56358ba53249298a5205ab2e91b76c07e4b6aa4444e448990e63a4b"
+      },
+      "total_md_time_ps": 2.0
+    },
+    {
+      "arm_id": "r1_v6_h_300k",
+      "atom_count": 4741,
+      "dt_ps": 0.0005,
+      "files": {
+        "anchors.include.lmp": {
+          "bytes": 2878,
+          "sha256": "c2c1f35a41f796eab1c455b8450830580c0e0b69958f36a8581a2d55864507d5"
+        },
+        "converged_0k.atomic.data": {
+          "bytes": 301043,
+          "sha256": "fa68dccf6bc74e1f4b0f8f18058efaee8e32c8b8954ad7f35ee3024e0f49cb8d"
+        },
+        "in_md.lmp": {
+          "bytes": 1780,
+          "sha256": "1eef104910a270a56fce9e58eab99867ae849062fcf6239b2ad87aad0928201f"
+        }
+      },
+      "md_steps": 2500,
+      "snap_every": 250,
+      "source_final_raw": {
+        "bytes": 628282,
+        "sha256": "cded953fdc447f45f8ba2711b542d40859e18a633e65a9be39a3979a938f580c"
+      },
+      "total_md_time_ps": 1.25
+    }
+  ],
+  "schema": "bravais-bridge/gaa-thermal-md-300k@1"
+}

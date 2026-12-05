@@ -1,0 +1,458 @@
+{
+  "audit_integrity_pass": true,
+  "auditor_sha256": "328406a062183617bc73c9571246e3d1bf6a37693d6dd6fad3f553fe38e2e62a",
+  "bounded_search_pass": true,
+  "credit": "ONE_COMPLETE_DETERMINANT12_2D_TIN111_HFO2_001_COINCIDENCE_GEOMETRY_SEARCH_ONLY",
+  "decision": {
+    "atomic_coordinate_construction_authorized": false,
+    "atomistic_engine_authorized": false,
+    "formal_search_available_for_use": true,
+    "interface_admitted": false,
+    "next_action": "Stop. The bounded two-dimensional geometry search is independently audited; any atomic construction requires separate authority.",
+    "retry_authorized": false
+  },
+  "execution_manifest_sha256": "5c7061d06d9f3d4f8006f3c828811dbc7f7d06dd82608f0c8ef447ef997765ca",
+  "failed_gates": [],
+  "formal_evaluation_byte_check": {
+    "equal": true,
+    "expected_bytes": 11307,
+    "expected_sha256": "a13d8e7ec6be70daca6cd1e09c55d7701eb855b0d6dedb0fa235de5c2190e68f",
+    "observed_bytes": 11307,
+    "observed_sha256": "a13d8e7ec6be70daca6cd1e09c55d7701eb855b0d6dedb0fa235de5c2190e68f"
+  },
+  "formal_status": "PROVISIONAL_PASS_BOUNDED_COINCIDENCE_PENDING_INDEPENDENT_AUDIT",
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "largest_uncertainty": "No atomic termination, registry, interface distance or reconstruction exists.",
+      "next_action": "Stop after the one formal response; any atomic construction needs separate authority.",
+      "observed_evidence": "An implementation-independent replay reconstructs the CIF settings, surface bases, determinant-12 HNF/SL2 search, point-group orbit and complete producer evaluation bytes.",
+      "status": "PASS_INDEPENDENT_COMPLETE_2D_COINCIDENCE_GEOMETRY_SEARCH"
+    },
+    "L2_numerical_executability": {
+      "largest_uncertainty": "There is no atomic interface model to execute.",
+      "next_action": "Do not run an engine.",
+      "observed_evidence": "Only deterministic local integer and 2x2 linear algebra was executed.",
+      "status": "NO_ATOMISTIC_ENGINE_AND_NONE_AUTHORIZED"
+    },
+    "L3_physical_credibility": {
+      "largest_uncertainty": "Interface chemistry, polarity, defects and relaxation remain unconstrained.",
+      "next_action": "Do not infer physical coherence or stability from low strain.",
+      "observed_evidence": "Bulk experimental cells and the published orientation family constrain lattice geometry only.",
+      "status": "BULK_LATTICE_GEOMETRY_ONLY_NO_INTERFACE_CREDIT"
+    },
+    "L4_decision_usability": {
+      "largest_uncertainty": "No gate-stack, contact or device decision is supported.",
+      "next_action": "Keep the result outside interface and device claims.",
+      "observed_evidence": "The bounded metric result can only screen whether a separately authorized atomic construction study is geometrically worth proposing.",
+      "status": "BOUNDED_GEOMETRY_SCREENING_ONLY"
+    }
+  },
+  "gate_results": {
+    "all_independent_search_gates": true,
+    "auditor_does_not_import_or_execute_producer": true,
+    "formal_evaluation_byte_replay": true,
+    "formal_status_exact": true,
+    "manifest_exact_trio_runtime_inputs_disclosure_commands": true,
+    "no_atomic_coordinates_or_engine": true,
+    "producer_credit_contained": true,
+    "reviewed_plan_identity": true,
+    "reviewed_producer_identity": true
+  },
+  "identity": {
+    "auditor_does_not_import_or_execute_producer": true,
+    "input_hashes": {
+      "monoclinic_HfO2": "d3583544658c4b4d8053a37f8d33100b17a9c29126174ede9796582d01ba63d4",
+      "rocksalt_TiN": "9396dc26572edf5154f2bc02bc957b3889e368bbc8f8d3b69aaf0f9115ed4b9d",
+      "source_admission_audit": "277d93b3350146fb6391f19ff2cc69fc0f5f4865f873d42680ef3b555498c512"
+    },
+    "reviewed_plan_sha256": "1138455835442c19ec4ef8f46088620ac54b69fdd8e4fe923718676ecc3fba23",
+    "reviewed_producer_sha256": "0e946f8d175824fc14ca6ae03fd746ee369278fa50e17d6224030add0cc1ca9d"
+  },
+  "independent_result": {
+    "HNF": {
+      "all_column_lattices_unique": true,
+      "counts_by_determinant": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 7,
+        "5": 6,
+        "6": 12,
+        "7": 8,
+        "8": 15,
+        "9": 13,
+        "10": 18,
+        "11": 12,
+        "12": 28
+      },
+      "total_each": 127
+    },
+    "PRB_rectangle": {
+      "HfO2_matrix": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "HfO2_rectangle_lengths_A": [
+        15.343499999999999,
+        5.1682
+      ],
+      "TiN_matrix": [
+        [
+          5,
+          -1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "TiN_rectangle_lengths_A": [
+        15.004805896778537,
+        5.197817234185903
+      ],
+      "atom_proxy": 96,
+      "deformation_TiN_to_fixed_HfO2": [
+        [
+          1.02257237484786,
+          0.0
+        ],
+        [
+          0.0,
+          0.9943019862277742
+        ]
+      ],
+      "maximum_absolute_principal_engineering_strain": 0.0225723748478599,
+      "principal_engineering_strains": [
+        -0.005698013772225785,
+        0.0225723748478599
+      ],
+      "stretch_shear": 0.0,
+      "twist_deg": 0.0
+    },
+    "SL2_outer_guards": {
+      "all_pass": true,
+      "guard_count": 192,
+      "maximum_component_bound": 6,
+      "minimum_guard_margin_A": 5.217849926318106
+    },
+    "complete_raw_hard_candidate_receipt_sha256": "37c4a722986e714f9856a9c3476fb9e7ce0fbc75084ab5473c25d709feeb7dcb",
+    "deduplicated_hard_candidates": [
+      {
+        "HNF_HfO2": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "HNF_TiN": [
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "area_strain": 0.016745743372879263,
+        "atom_proxy": 96,
+        "deformation_TiN_to_fixed_HfO2": [
+          [
+            1.02257237484786,
+            0.0
+          ],
+          [
+            0.0,
+            0.9943019862277742
+          ]
+        ],
+        "det_HfO2": 3,
+        "det_TiN": 10,
+        "effective_supercell_matrix_HfO2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "maximum_absolute_principal_engineering_strain": 0.0225723748478599,
+        "metric_point_group_orbit_sha256": "af89bf40d4a23a4dbccde2cbaec5278930c47241519025c02807c2563dbb1f64",
+        "principal_engineering_strains": [
+          -0.005698013772225785,
+          0.0225723748478599
+        ],
+        "reduced_supercell_matrix_HfO2_before_SL2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "reduced_supercell_matrix_TiN": [
+          [
+            -1,
+            -5
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "relative_SL2Z": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "singular_stretches": [
+          0.9943019862277742,
+          1.02257237484786
+        ],
+        "stretch_shear": 0.0,
+        "twist_deg": 0.0
+      }
+    ],
+    "determinant_pairs": [
+      {
+        "atom_proxy": 66,
+        "det_HfO2": 2,
+        "det_TiN": 7,
+        "fixed_area_ratio": 0.9683292794027417
+      },
+      {
+        "atom_proxy": 96,
+        "det_HfO2": 3,
+        "det_TiN": 10,
+        "fixed_area_ratio": 1.0167457433728788
+      }
+    ],
+    "metric_point_groups": {
+      "HfO2_determinant_histogram": {
+        "-1": 2,
+        "1": 2
+      },
+      "HfO2_order": 4,
+      "TiN_determinant_histogram": {
+        "-1": 6,
+        "1": 6
+      },
+      "TiN_order": 12,
+      "equal_determinant_sign_actions": 24
+    },
+    "point_group_deduplicated_receipt_sha256": "a9793a7dc36f9f6cacc69f6fb8dda4868cedd0849ece00b2cb6869abea834827",
+    "raw_hard_candidates": [
+      {
+        "HNF_HfO2": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "HNF_TiN": [
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "area_strain": 0.016745743372879263,
+        "atom_proxy": 96,
+        "deformation_TiN_to_fixed_HfO2": [
+          [
+            1.02257237484786,
+            0.0
+          ],
+          [
+            0.0,
+            0.9943019862277742
+          ]
+        ],
+        "det_HfO2": 3,
+        "det_TiN": 10,
+        "effective_supercell_matrix_HfO2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "maximum_absolute_principal_engineering_strain": 0.0225723748478599,
+        "principal_engineering_strains": [
+          -0.005698013772225785,
+          0.0225723748478599
+        ],
+        "reduced_supercell_matrix_HfO2_before_SL2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "reduced_supercell_matrix_TiN": [
+          [
+            -1,
+            -5
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "relative_SL2Z": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "singular_stretches": [
+          0.9943019862277742,
+          1.02257237484786
+        ],
+        "stretch_shear": 0.0,
+        "twist_deg": 0.0
+      }
+    ],
+    "source": {
+      "HfO2_angles_deg": {
+        "alpha": 90.0,
+        "beta": 99.211,
+        "gamma": 90.0
+      },
+      "HfO2_blocks": [
+        "I_Neutron",
+        "I_combined_b",
+        "I_synchrotron",
+        "Neutron",
+        "combined",
+        "global"
+      ],
+      "HfO2_cell_A": {
+        "a": 5.1145,
+        "b": 5.1682,
+        "c": 5.29
+      },
+      "HfO2_combined_sites": {
+        "Hf_occupancy": 0.9979,
+        "asymmetric_sites": 3,
+        "multiplicity_each": 4,
+        "oxygen_occupancies": [
+          1.0,
+          1.0
+        ]
+      },
+      "HfO2_selected_block": "combined",
+      "HfO2_setting": "P 21/c unique-b",
+      "TiN_block": "1011099",
+      "TiN_lattice_A": 4.244,
+      "TiN_setting": "Fm-3m conventional cubic",
+      "source_audit_status": "BULK_PHASE_SOURCES_ADMITTED_INTERFACES_NOT_ADMITTED"
+    },
+    "statistics": {
+      "HNF_cell_pairs": 96,
+      "SL2Z_correspondences_tested": 26,
+      "determinant_pairs_after_area_and_proxy": 2,
+      "determinant_pairs_after_proxy": 138,
+      "determinant_pairs_total": 144,
+      "metric_point_group_deduplicated_hard_pass": 1,
+      "principal_strain_pass": 6,
+      "raw_hard_pass": 1,
+      "stretch_shear_pass": 6,
+      "twist_pass": 1
+    },
+    "surface_bases_A": {
+      "HfO2_001": [
+        [
+          5.1145,
+          0.0
+        ],
+        [
+          0.0,
+          5.1682
+        ]
+      ],
+      "TiN_111": [
+        [
+          3.0009611793557074,
+          1.5004805896778537
+        ],
+        [
+          0.0,
+          2.5989086170929516
+        ]
+      ]
+    },
+    "surface_checks": {
+      "HfO2_001_surface_gram": [
+        [
+          26.158110249999996,
+          0.0
+        ],
+        [
+          0.0,
+          26.710291239999997
+        ]
+      ],
+      "HfO2_a_b_orthogonal": true,
+      "HfO2_unique_b_lattice_volume_positive": true,
+      "TiN_111_surface_gram": [
+        [
+          9.005767999999998,
+          4.502883999999999
+        ],
+        [
+          4.502883999999999,
+          9.005767999999998
+        ]
+      ],
+      "TiN_surface_angle_deg": 60.00000000000001,
+      "TiN_surface_vector_lengths_A": [
+        3.000961179355708,
+        3.000961179355708
+      ],
+      "TiN_t1_in_111": true,
+      "TiN_t2_in_111": true
+    }
+  },
+  "plan_sha256": "1138455835442c19ec4ef8f46088620ac54b69fdd8e4fe923718676ecc3fba23",
+  "schema": "bravais-bridge/tin111-hfo2-001-independent-audit@1",
+  "search_script_sha256": "0e946f8d175824fc14ca6ae03fd746ee369278fa50e17d6224030add0cc1ca9d",
+  "status": "PASS_INDEPENDENT_BOUNDED_COINCIDENCE_AUDIT",
+  "strict_response_blind_discovery": false
+}

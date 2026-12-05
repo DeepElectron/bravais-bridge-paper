@@ -1,0 +1,32 @@
+clear
+log ${out}/grace.log
+units metal
+atom_style atomic/kk
+boundary p p p
+read_data ${case_dir}/structure.atomic.data
+pair_style grace/3l/kk chunksize 512
+pair_coeff * * ${model} W
+neighbor 2.0 bin
+neigh_modify every 1 delay 0 check yes
+run_style verlet/kk
+group anchors id 1 2 3 4 5 6 7 8
+group free subtract all anchors
+velocity all set 0.0 0.0 0.0
+variable Fmag atom sqrt(fx*fx+fy*fy+fz*fz)
+compute freeF free reduce max v_Fmag
+thermo 10
+thermo_style custom step atoms pe c_freeF fmax fnorm
+thermo_modify norm no lost error flush yes format float %.17g
+fix initm all nve/kk
+run 0
+unfix initm
+write_dump all custom ${out}/initial.raw id type x y z fx fy fz modify sort id format float %.17g
+fix hold anchors setforce/kk 0.0 0.0 0.0
+min_style cg/kk
+min_modify norm max
+minimize 0.0 0.02 2000 5000
+write_dump all custom ${out}/final.optim id type x y z fx fy fz modify sort id format float %.17g
+unfix hold
+run 0
+write_dump all custom ${out}/final.raw id type x y z fx fy fz modify sort id format float %.17g
+print "GRACE_CASE_DONE"

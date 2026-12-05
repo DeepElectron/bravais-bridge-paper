@@ -1,0 +1,300 @@
+{
+  "cases": [
+    {
+      "atom_count": 20,
+      "case_id": "case_a_w_stepped_ridge_v1",
+      "cell_diag_A": [
+        6.330341852781415,
+        6.330341852781415,
+        18.0
+      ],
+      "cell_volume_A3": 721.3181035153686,
+      "description": "BCC W(001) 2x2 stepped/apex slab spanning CN=3 apex, CN=4-6 step/terrace, and CN=8 bulk interior.",
+      "files": {
+        "INCAR": {
+          "bytes": 303,
+          "path": "cases/case_a_w_stepped_ridge_v1/INCAR",
+          "sha256": "37591f8f0b2b7d06617c5937ad5e1fab1ec9742ca78fb3e57f291921d40b7ab6"
+        },
+        "KPOINTS": {
+          "bytes": 40,
+          "path": "cases/case_a_w_stepped_ridge_v1/KPOINTS",
+          "sha256": "626024b60a9aa09e1e4295f5a1093ffd023701f67b93c70d6e733bd704646703"
+        },
+        "POSCAR": {
+          "bytes": 1336,
+          "path": "cases/case_a_w_stepped_ridge_v1/POSCAR",
+          "sha256": "e9232e6c68af7a5cec7c04d3791adc1f69411ffd64e82689349ad93de726b10b"
+        },
+        "atoms.json": {
+          "bytes": 3050,
+          "path": "cases/case_a_w_stepped_ridge_v1/atoms.json",
+          "sha256": "8be0c01bc7704dd53ca99eca5a06ce5d9e14f9f1fdda97a7d394dd191f5d2edf"
+        },
+        "in_grace.lmp": {
+          "bytes": 1034,
+          "path": "cases/case_a_w_stepped_ridge_v1/in_grace.lmp",
+          "sha256": "d0d341c3d2e61ca294e4e3a0262e4e51961190b02e7360cbd0d44c9bfeb886fc"
+        },
+        "structure.atomic.data": {
+          "bytes": 1186,
+          "path": "cases/case_a_w_stepped_ridge_v1/structure.atomic.data",
+          "sha256": "40393c9a2fa36819e9601137fe38f5dd7d5f0c6c86bf51df3a47b193b5bbc3c5"
+        }
+      },
+      "fixed_atom_count": 8,
+      "free_atom_count": 12,
+      "kpoints": [
+        4,
+        4,
+        1
+      ],
+      "species_counts": {
+        "W": 20
+      },
+      "species_order": [
+        "W"
+      ],
+      "vasp_binary": "vasp_std"
+    },
+    {
+      "atom_count": 14,
+      "case_id": "case_b1_tin_stepped_edge_v1",
+      "cell_diag_A": [
+        4.24,
+        4.24,
+        18.0
+      ],
+      "cell_volume_A3": 323.59680000000003,
+      "description": "Rocksalt TiN(001) slab with stoichiometric [100] 3-coordinated Ti-N step edge.",
+      "files": {
+        "INCAR": {
+          "bytes": 305,
+          "path": "cases/case_b1_tin_stepped_edge_v1/INCAR",
+          "sha256": "866351f734f94cca9fef3c3f6f048108eb9837fcc33230000d338e12c2c9b149"
+        },
+        "KPOINTS": {
+          "bytes": 40,
+          "path": "cases/case_b1_tin_stepped_edge_v1/KPOINTS",
+          "sha256": "4a090fc2d672b5be95273f6bffecec16c94b1a3d0e077936e7c83f7269c2bcb0"
+        },
+        "POSCAR": {
+          "bytes": 1008,
+          "path": "cases/case_b1_tin_stepped_edge_v1/POSCAR",
+          "sha256": "598f8a603b8410fd8c15439a8656c4f9461197420b7116dd2c4a5cd1764197b2"
+        },
+        "atoms.json": {
+          "bytes": 1728,
+          "path": "cases/case_b1_tin_stepped_edge_v1/atoms.json",
+          "sha256": "90841432e7f998b2adfe5e2bf39e195015e3a6fc6a53d49f13474afc84ac997d"
+        },
+        "in_grace.lmp": {
+          "bytes": 1029,
+          "path": "cases/case_b1_tin_stepped_edge_v1/in_grace.lmp",
+          "sha256": "d6cb12f64001ecc5fe105d6b25e08c0d272616f837a2becdedf06fc9680c6f3a"
+        },
+        "structure.atomic.data": {
+          "bytes": 906,
+          "path": "cases/case_b1_tin_stepped_edge_v1/structure.atomic.data",
+          "sha256": "266d2da51d4489a43a4d76a23c9bdaa3f6025cc974ff27444dc23e487209ed8b"
+        }
+      },
+      "fixed_atom_count": 4,
+      "free_atom_count": 10,
+      "kpoints": [
+        5,
+        5,
+        1
+      ],
+      "species_counts": {
+        "N": 7,
+        "Ti": 7
+      },
+      "species_order": [
+        "Ti",
+        "N"
+      ],
+      "vasp_binary": "vasp_std"
+    },
+    {
+      "atom_count": 15,
+      "case_id": "case_b2_tin001_w001_interface_v1",
+      "cell_diag_A": [
+        3.078702982051511,
+        3.078702982051511,
+        23.0
+      ],
+      "cell_volume_A3": 218.00347718893596,
+      "description": "Coherent TiN(001)/W(001) heterointerface relaxed from 1.85 A initial gap to PBE/GRACE equilibrium.",
+      "files": {
+        "INCAR": {
+          "bytes": 310,
+          "path": "cases/case_b2_tin001_w001_interface_v1/INCAR",
+          "sha256": "5452e57039130c3c78d28a3fdb3335f181f0df96eaf68820416974afd73c1e25"
+        },
+        "KPOINTS": {
+          "bytes": 40,
+          "path": "cases/case_b2_tin001_w001_interface_v1/KPOINTS",
+          "sha256": "5ec53b1531065c2e539aea69ed1451bec542a9296dbe77df7e7c9a7692f20f22"
+        },
+        "POSCAR": {
+          "bytes": 1082,
+          "path": "cases/case_b2_tin001_w001_interface_v1/POSCAR",
+          "sha256": "526ed94230f8c1c453b048a198ec336b5ed4b54c36c4e04719ae3aef23d483d1"
+        },
+        "atoms.json": {
+          "bytes": 2263,
+          "path": "cases/case_b2_tin001_w001_interface_v1/atoms.json",
+          "sha256": "e324b0b1e387cdbade73a42d620e1dd7b3460d7d7c7e28277c901693c764f4fc"
+        },
+        "in_grace.lmp": {
+          "bytes": 1026,
+          "path": "cases/case_b2_tin001_w001_interface_v1/in_grace.lmp",
+          "sha256": "73678c10a5d4adf195c2b8e1574a2b726c492d92a779b645c91f1285ba91d979"
+        },
+        "structure.atomic.data": {
+          "bytes": 987,
+          "path": "cases/case_b2_tin001_w001_interface_v1/structure.atomic.data",
+          "sha256": "c21f8747485c5e7940a1d691524a8c5815b4a929ec87b57ef11361a493f6540f"
+        }
+      },
+      "fixed_atom_count": 0,
+      "free_atom_count": 15,
+      "kpoints": [
+        6,
+        6,
+        1
+      ],
+      "species_counts": {
+        "N": 5,
+        "Ti": 5,
+        "W": 5
+      },
+      "species_order": [
+        "Ti",
+        "N",
+        "W"
+      ],
+      "vasp_binary": "vasp_std"
+    },
+    {
+      "atom_count": 18,
+      "case_id": "case_c1_r1_spacer_unpruned_v1",
+      "cell_diag_A": [
+        13.0,
+        14.5,
+        15.5
+      ],
+      "cell_volume_A3": 2921.75,
+      "description": "Literal R1 right_spacer pocket around 1-coordinated N4393/N4398 (unpruned, 18 atoms).",
+      "files": {
+        "INCAR": {
+          "bytes": 308,
+          "path": "cases/case_c1_r1_spacer_unpruned_v1/INCAR",
+          "sha256": "3f824631fe46bfd8060e9379b8a2b459132827f0dbaf76792af5aebe46dee89b"
+        },
+        "KPOINTS": {
+          "bytes": 40,
+          "path": "cases/case_c1_r1_spacer_unpruned_v1/KPOINTS",
+          "sha256": "bd6ad7205db17da4303440151181e4bc02adff700a5a9ce7250292d5c32ed3fd"
+        },
+        "POSCAR": {
+          "bytes": 1244,
+          "path": "cases/case_c1_r1_spacer_unpruned_v1/POSCAR",
+          "sha256": "b3e8d1245950174014ecd9fd43762c5ca1e43e18a0309b3d8faa43157b9ddbf4"
+        },
+        "atoms.json": {
+          "bytes": 3415,
+          "path": "cases/case_c1_r1_spacer_unpruned_v1/atoms.json",
+          "sha256": "ca6dc06e91e93398abd0f6f904a7c1ae5ce9b9ab705b33fc8b8b4fec40b9632b"
+        },
+        "in_grace.lmp": {
+          "bytes": 1052,
+          "path": "cases/case_c1_r1_spacer_unpruned_v1/in_grace.lmp",
+          "sha256": "540abc2befde5c78dd451ef0e13c518a76feeb581c3909d5585509cc9e7ae604"
+        },
+        "structure.atomic.data": {
+          "bytes": 1117,
+          "path": "cases/case_c1_r1_spacer_unpruned_v1/structure.atomic.data",
+          "sha256": "1db2b0fe9a90e71f8308f2bde44a0f0c0b4736663673c808805666c44b69eb00"
+        }
+      },
+      "fixed_atom_count": 13,
+      "free_atom_count": 5,
+      "kpoints": [
+        1,
+        1,
+        1
+      ],
+      "species_counts": {
+        "N": 11,
+        "Si": 7
+      },
+      "species_order": [
+        "Si",
+        "N"
+      ],
+      "vasp_binary": "vasp_gam"
+    },
+    {
+      "atom_count": 16,
+      "case_id": "case_c2_r1_spacer_pruned_v1",
+      "cell_diag_A": [
+        13.0,
+        14.5,
+        15.5
+      ],
+      "cell_volume_A3": 2921.75,
+      "description": "Same R1 right_spacer pocket after min_coord>=2 pruning removes dangling N4393/N4398 (16 atoms).",
+      "files": {
+        "INCAR": {
+          "bytes": 306,
+          "path": "cases/case_c2_r1_spacer_pruned_v1/INCAR",
+          "sha256": "3bcdacc42f83d35edc53919207aee479135d8c299fade36b18e531a1ac688df0"
+        },
+        "KPOINTS": {
+          "bytes": 40,
+          "path": "cases/case_c2_r1_spacer_pruned_v1/KPOINTS",
+          "sha256": "bd6ad7205db17da4303440151181e4bc02adff700a5a9ce7250292d5c32ed3fd"
+        },
+        "POSCAR": {
+          "bytes": 1129,
+          "path": "cases/case_c2_r1_spacer_pruned_v1/POSCAR",
+          "sha256": "8a0dae06b4e16352bd33dada99cd665332dbf6471728a4a73632dcfee1e9a41c"
+        },
+        "atoms.json": {
+          "bytes": 3032,
+          "path": "cases/case_c2_r1_spacer_pruned_v1/atoms.json",
+          "sha256": "34930a6be61bc1da6ef4d1ca8f83885a048c7bb14697a9249c4bab845c22938b"
+        },
+        "in_grace.lmp": {
+          "bytes": 1052,
+          "path": "cases/case_c2_r1_spacer_pruned_v1/in_grace.lmp",
+          "sha256": "2b125e31fd31fc7202a921749dc2b3bef38ccbdd5b2e9d39a56aabdce2727a17"
+        },
+        "structure.atomic.data": {
+          "bytes": 1015,
+          "path": "cases/case_c2_r1_spacer_pruned_v1/structure.atomic.data",
+          "sha256": "9ed63d6f73ff8bf1280f19b7f5b1c4dedce4c9af78fba9beb720904c51295f4f"
+        }
+      },
+      "fixed_atom_count": 13,
+      "free_atom_count": 3,
+      "kpoints": [
+        1,
+        1,
+        1
+      ],
+      "species_counts": {
+        "N": 9,
+        "Si": 7
+      },
+      "species_order": [
+        "Si",
+        "N"
+      ],
+      "vasp_binary": "vasp_gam"
+    }
+  ],
+  "schema": "bravais-bridge/matched-surface-termination-dft@1"
+}

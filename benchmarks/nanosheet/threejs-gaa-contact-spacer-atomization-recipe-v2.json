@@ -1,0 +1,394 @@
+{
+  "cell_origin_A": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "credit_limits": {
+    "decision": "NONE",
+    "mapping": "CONSTRUCTION_MEMBERSHIP_ONLY",
+    "numerical": "NONE",
+    "physical": "NONE"
+  },
+  "mapping_namespace": "threejs-gaa-contact-spacer-mapping-v2-bcc-w",
+  "numeric_policy": {
+    "candidate_chunk_size": 100000,
+    "commensurability_tolerance_A": 1e-08,
+    "coordinate_quantum_A": 1e-10,
+    "cutoff_guard_A": 1e-08,
+    "duplicate_position_tolerance_A": 1e-08,
+    "float_model": "IEEE754_BINARY64",
+    "geometry_boundary_guard_A": 1e-08,
+    "matrix_condition_number_max": 100000000.0,
+    "max_csg_steps": 256,
+    "max_discard_fraction_per_region": 0.95,
+    "max_final_atoms": 200000,
+    "max_raw_candidates": 1000000
+  },
+  "outputs": {
+    "atom_map": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-map-v2.jsonl",
+    "extxyz": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atoms-v2.extxyz",
+    "ledger": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-lineage-v2.json"
+  },
+  "ownership_policy": {
+    "cross_region_minimum_separation_A": 1.8,
+    "default_overlap_action": "reject",
+    "pair_overlap_rules": [
+      {
+        "reason": "The synthetic contact frusta intentionally overlap the channel ends; contact ownership carves the channel fixture sites.",
+        "regions": [
+          "channel",
+          "contacts"
+        ],
+        "selectors": {
+          "channel": [
+            "$direct"
+          ],
+          "contacts": [
+            "drain-frustum",
+            "source-frustum"
+          ]
+        },
+        "winner_region": "contacts"
+      },
+      {
+        "reason": "The gate via intentionally meets the gate riser in the frontend construction fixture.",
+        "regions": [
+          "contacts",
+          "gate"
+        ],
+        "selectors": {
+          "contacts": [
+            "gate-via"
+          ],
+          "gate": [
+            "gate-outer",
+            "gate-riser",
+            "gate-window"
+          ]
+        },
+        "winner_region": "contacts"
+      },
+      {
+        "reason": "Spacer tori intentionally cross the analytic wrap-gate envelope; spacer ownership carves the synthetic gate sites.",
+        "regions": [
+          "gate",
+          "spacers"
+        ],
+        "selectors": {
+          "gate": [
+            "gate-outer",
+            "gate-riser",
+            "gate-window"
+          ],
+          "spacers": [
+            "left-spacer",
+            "right-spacer"
+          ]
+        },
+        "winner_region": "spacers"
+      }
+    ],
+    "same_region_minimum_separation_A": 1.5,
+    "unlisted_close_contact_action": "reject",
+    "unlisted_overlap_action": "reject"
+  },
+  "recipe_id": "threejs-gaa-contact-spacer-atomization-v2-bcc-w",
+  "region_fills": [
+    {
+      "expected_nonempty": true,
+      "imposed_strain_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "imposed_strain_status": "NONE_MAPPING_FIXTURE",
+      "orientation_status": "AXIS_ALIGNED_MAPPING_FIXTURE_NOT_DEVICE_ORIENTATION",
+      "region_id": "channel",
+      "scene_material_id": "si-channel-material",
+      "site_source_id": "si-diamond-construction",
+      "world_lattice_vectors_A": [
+        [
+          5.43095,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.43095,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.43095
+        ]
+      ],
+      "world_origin_A": [
+        120.137,
+        80.271,
+        50.389
+      ]
+    },
+    {
+      "expected_nonempty": true,
+      "imposed_strain_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "imposed_strain_status": "NONE_MAPPING_FIXTURE",
+      "orientation_status": "AXIS_ALIGNED_CONVENTIONAL_BCC_BULK_TEMPLATE_NOT_INTERFACE_ORIENTATION",
+      "region_id": "contacts",
+      "scene_material_id": "contact-material",
+      "site_source_id": "w-bcc-literature-construction-v1",
+      "world_lattice_vectors_A": [
+        [
+          3.1651709263907075,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.1651709263907075,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.1651709263907075
+        ]
+      ],
+      "world_origin_A": [
+        120.113,
+        80.071,
+        50.193
+      ]
+    },
+    {
+      "expected_nonempty": true,
+      "imposed_strain_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "imposed_strain_status": "NONE_MAPPING_FIXTURE",
+      "orientation_status": "AXIS_ALIGNED_MAPPING_FIXTURE_NOT_DEVICE_ORIENTATION",
+      "region_id": "gate",
+      "scene_material_id": "gate-material",
+      "site_source_id": "tin-rocksalt-construction",
+      "world_lattice_vectors_A": [
+        [
+          4.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.24,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.24
+        ]
+      ],
+      "world_origin_A": [
+        120.233,
+        80.317,
+        50.173
+      ]
+    },
+    {
+      "expected_nonempty": true,
+      "imposed_strain_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "imposed_strain_status": "NONE_MAPPING_FIXTURE",
+      "orientation_status": "AXIS_ALIGNED_MAPPING_FIXTURE_NOT_DEVICE_ORIENTATION",
+      "region_id": "spacers",
+      "scene_material_id": "spacer-material",
+      "site_source_id": "si3n4-synthetic-mapping",
+      "world_lattice_vectors_A": [
+        [
+          7.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          7.0
+        ]
+      ],
+      "world_origin_A": [
+        120.173,
+        80.229,
+        50.347
+      ]
+    }
+  ],
+  "region_graph": [
+    {
+      "id": "channel__contacts",
+      "kind": "interface",
+      "minimum_atoms_per_side": 1,
+      "minimum_neighbor_pairs": 1,
+      "neighbor_cutoff_A": 6.0,
+      "regions": [
+        "channel",
+        "contacts"
+      ],
+      "selectors": {
+        "channel": [
+          "$direct"
+        ],
+        "contacts": [
+          "drain-frustum",
+          "source-frustum"
+        ]
+      }
+    },
+    {
+      "id": "channel__gate_gap",
+      "kind": "declared_gap",
+      "maximum_distance_A": 12.0,
+      "minimum_distance_A": 0.0,
+      "regions": [
+        "channel",
+        "gate"
+      ]
+    },
+    {
+      "id": "channel__spacers_gap",
+      "kind": "declared_gap",
+      "maximum_distance_A": 20.0,
+      "minimum_distance_A": 0.0,
+      "regions": [
+        "channel",
+        "spacers"
+      ]
+    },
+    {
+      "id": "contacts__gate",
+      "kind": "interface",
+      "minimum_atoms_per_side": 1,
+      "minimum_neighbor_pairs": 1,
+      "neighbor_cutoff_A": 6.0,
+      "regions": [
+        "contacts",
+        "gate"
+      ],
+      "selectors": {
+        "contacts": [
+          "gate-via"
+        ],
+        "gate": [
+          "gate-outer",
+          "gate-riser",
+          "gate-window"
+        ]
+      }
+    },
+    {
+      "id": "contacts__spacers_disconnected",
+      "kind": "disconnected",
+      "minimum_distance_A": 3.0,
+      "regions": [
+        "contacts",
+        "spacers"
+      ]
+    },
+    {
+      "id": "gate__spacers",
+      "kind": "interface",
+      "minimum_atoms_per_side": 1,
+      "minimum_neighbor_pairs": 1,
+      "neighbor_cutoff_A": 6.0,
+      "regions": [
+        "gate",
+        "spacers"
+      ],
+      "selectors": {
+        "gate": [
+          "gate-outer",
+          "gate-riser",
+          "gate-window"
+        ],
+        "spacers": [
+          "left-spacer",
+          "right-spacer"
+        ]
+      }
+    }
+  ],
+  "scene_ref": {
+    "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-canonical-v2.json",
+    "require_canonical": true,
+    "scene_id": "threejs-gaa-contact-spacer-canonical-v2",
+    "scene_schema": "bravais-bridge/threejs-semiconductor-scene@2",
+    "sha256": "14acb5836fc4d23f5cd6ecbc378f28a6c86f364fb55ba149868fb411d9a771f4"
+  },
+  "schema": "bravais-bridge/csg-atomization-recipe@1",
+  "site_sources_ref": {
+    "path": "benchmarks/nanosheet/material-templates/gaa-construction-site-sources-v2.json",
+    "schema": "bravais-bridge/csg-atom-site-sources@1",
+    "sha256": "522ff3a4940db6f39bbe75b9afb2e666afabda17c609ab16899633f458c09a1d"
+  }
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4248,
+    "species": "Si",
+    "tag": "R1_4248_Si",
+    "xyz": [
+      5.425302777603775,
+      3.5,
+      10.128454375779008
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4349,
+    "species": "Si",
+    "tag": "R1_4349_Si",
+    "xyz": [
+      3.753173906488513,
+      8.910194759653251,
+      7.343705138513805
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4352,
+    "species": "Si",
+    "tag": "R1_4352_Si",
+    "xyz": [
+      5.751234024020448,
+      9.211407172664181,
+      9.573984587163807
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4354,
+    "species": "Si",
+    "tag": "R1_4354_Si",
+    "xyz": [
+      8.620734375414855,
+      9.283642594977152,
+      9.902612868726997
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4360,
+    "species": "Si",
+    "tag": "R1_4360_Si",
+    "xyz": [
+      7.84619826370843,
+      10.694315837070775,
+      7.60916875739705
+    ]
+  },
+  {
+    "fixed": false,
+    "host_engine_id": null,
+    "r1_engine_id": 4361,
+    "species": "Si",
+    "tag": "R1_4361_Si",
+    "xyz": [
+      5.98820345189111,
+      6.93807418121412,
+      7.671246565107488
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4366,
+    "species": "Si",
+    "tag": "R1_4366_Si",
+    "xyz": [
+      4.955231273081324,
+      6.453821659384587,
+      10.559270185915445
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4368,
+    "species": "N",
+    "tag": "R1_4368_N",
+    "xyz": [
+      8.461798087832705,
+      6.054693005766495,
+      11.93601402120153
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4370,
+    "species": "N",
+    "tag": "R1_4370_N",
+    "xyz": [
+      6.015397090584287,
+      5.115173019383377,
+      10.84132894399577
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4374,
+    "species": "N",
+    "tag": "R1_4374_N",
+    "xyz": [
+      9.03958059979081,
+      9.739979361017049,
+      6.830981450399129
+    ]
+  },
+  {
+    "fixed": false,
+    "host_engine_id": null,
+    "r1_engine_id": 4375,
+    "species": "N",
+    "tag": "R1_4375_N",
+    "xyz": [
+      4.613744118334779,
+      7.535129079892343,
+      6.728226021829826
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4379,
+    "species": "N",
+    "tag": "R1_4379_N",
+    "xyz": [
+      4.423830961958487,
+      10.079454077625073,
+      8.61334276659025
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4383,
+    "species": "N",
+    "tag": "R1_4383_N",
+    "xyz": [
+      6.245285206679995,
+      7.967343776817785,
+      3.5
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4387,
+    "species": "N",
+    "tag": "R1_4387_N",
+    "xyz": [
+      3.5,
+      5.535640709498466,
+      10.296297175385725
+    ]
+  },
+  {
+    "fixed": false,
+    "host_engine_id": null,
+    "r1_engine_id": 4391,
+    "species": "N",
+    "tag": "R1_4391_N",
+    "xyz": [
+      5.491363734397368,
+      7.536643812709912,
+      9.30869615990553
+    ]
+  },
+  {
+    "fixed": true,
+    "host_engine_id": null,
+    "r1_engine_id": 4397,
+    "species": "N",
+    "tag": "R1_4397_N",
+    "xyz": [
+      7.275092702792392,
+      9.602233739917835,
+      8.871097508671419
+    ]
+  },
+  {
+    "fixed": false,
+    "host_engine_id": null,
+    "r1_engine_id": null,
+    "species": "H",
+    "tag": "H_on_None_None",
+    "xyz": [
+      4.481253951692325,
+      7.146962413225676,
+      5.79432399558085
+    ]
+  },
+  {
+    "fixed": false,
+    "host_engine_id": null,
+    "r1_engine_id": null,
+    "species": "H",
+    "tag": "H_on_None_None",
+    "xyz": [
+      7.346548358815741,
+      7.295740847880786,
+      7.205013072758996
+    ]
+  },
+  {
+    "fixed": false,
+    "host_engine_id": null,
+    "r1_engine_id": null,
+    "species": "H",
+    "tag": "H_on_None_None",
+    "xyz": [
+      5.82930930227079,
+      5.478629736769675,
+      7.858795392874238
+    ]
+  }
+]

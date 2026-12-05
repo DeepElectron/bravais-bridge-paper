@@ -1,0 +1,51 @@
+clear
+log ${out}/r1_v5_300k.log
+units metal
+atom_style atomic/kk
+boundary f f f
+read_data ${root}/inputs/r1_v5_300k/converged_0k.atomic.data
+pair_style grace/3l/kk chunksize 512
+pair_coeff * * ${model} Si Ti N W
+neighbor 2.0 bin
+neigh_modify every 1 delay 0 check yes
+run_style verlet/kk
+
+include ${root}/inputs/r1_v5_300k/anchors.include.lmp
+group free subtract all anchors
+velocity anchors set 0.0 0.0 0.0
+fix hold anchors setforce/kk 0.0 0.0 0.0
+
+variable Fmag atom sqrt(fx*fx+fy*fy+fz*fz)
+compute freeF free reduce max v_Fmag
+compute freeT free temp
+
+thermo 20
+thermo_style custom step time atoms c_freeT pe ke etotal c_freeF fmax
+thermo_modify temp freeT norm no lost error flush yes format float %.17g
+
+timestep 0.001
+run 0
+write_dump all custom ${out}/r1_v5_300k_pre_md.dump id type x y z fx fy fz modify sort id format float %.17g
+
+velocity free create 300.0 20261114 mom yes rot no dist gaussian temp freeT
+dump mdsnap all custom 200 ${out}/r1_v5_300k_md_snapshots.dump id type x y z vx vy vz
+dump_modify mdsnap sort id format float %.17g
+
+fix therm free nvt/kk temp 300.0 300.0 0.05
+fix_modify therm temp freeT
+run 2000
+unfix therm
+undump mdsnap
+write_dump all custom ${out}/r1_v5_300k_end_300k.dump id type x y z vx vy vz fx fy fz modify sort id format float %.17g
+
+# Post-anneal 0 K quench to verify absence of irreversible thermal bond breakage / defect creation
+velocity all set 0.0 0.0 0.0
+min_style cg/kk
+min_modify norm max dmax 0.015
+minimize 0.0 0.05 5000 10000
+write_dump all custom ${out}/r1_v5_300k_quench.optim id type x y z fx fy fz modify sort id format float %.17g
+
+unfix hold
+run 0
+write_dump all custom ${out}/r1_v5_300k_quench.raw id type x y z fx fy fz modify sort id format float %.17g
+print "THERMAL_MD_QUENCH_DONE_r1_v5_300k"

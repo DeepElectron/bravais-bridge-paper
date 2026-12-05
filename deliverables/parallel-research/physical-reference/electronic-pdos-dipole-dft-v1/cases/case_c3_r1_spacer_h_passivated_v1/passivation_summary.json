@@ -1,0 +1,34 @@
+{
+  "depth_skipped_hosts_by_species": {},
+  "eligible_hosts_by_species": {
+    "N": 1,
+    "Si": 1
+  },
+  "input_atom_count": 16,
+  "max_passivant_outside_cad_A": 0.0,
+  "min_h_nonhost_heavy_distance_A": 2.416064862875324,
+  "min_hh_distance_A": 2.4558783493740357,
+  "output_atom_count": 19,
+  "passivated_hosts_by_species": {
+    "N": 1,
+    "Si": 1
+  },
+  "placed_by_host_species": {
+    "N": 1,
+    "Si": 2
+  },
+  "placed_passivant_count": 3,
+  "policy": {
+    "host_bond_cutoff_A": 2.25,
+    "max_bond_dot": -0.08,
+    "max_outside_cad_A": 1.48,
+    "max_surface_depth_A": 3.0,
+    "min_hh_clearance_A": 1.65,
+    "min_other_heavy_clearance_A": 1.85,
+    "n_rays": 360,
+    "unlike_species_only": true
+  },
+  "region": "spacers",
+  "schema": "bravais-bridge/chemical-surface-passivation@1",
+  "steric_skipped_slots_by_species": {}
+}

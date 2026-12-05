@@ -1,0 +1,3014 @@
+{
+  "audit_script_receipt": {
+    "bytes": 17652,
+    "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/audit.py",
+    "sha256": "a15cd813f44281444b4301f33052cb7af9760349435bcf5cf88ba6e5020096c3"
+  },
+  "cases": {
+    "concave_r3": {
+      "NiSi_Ni_minus_Si": 12,
+      "all_pairs": {
+        "clearance_status": "FAIL",
+        "finite_pair_count": 30628,
+        "floor_A": 1.4,
+        "minimum_pair": {
+          "cross_material": true,
+          "distance_A": 1.048866559264643,
+          "materials": [
+            "Si",
+            "NiSi"
+          ],
+          "raw_ids": [
+            108,
+            248
+          ],
+          "species": [
+            "Si",
+            "Si"
+          ]
+        },
+        "minimum_pair_A": 1.048866559264643,
+        "short_pair_count": 7,
+        "short_pairs_below_1p4_A": [
+          {
+            "cross_material": true,
+            "distance_A": 1.1250751317403207,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              4,
+              109
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.1447367659774452,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              13,
+              119
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.3738159125511682,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              28,
+              151
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.1414568341154214,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              162
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.167217834423036,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              204
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.0610949784961055,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              102,
+              237
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.048866559264643,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              108,
+              248
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          }
+        ]
+      },
+      "builder_readout_agreement": "PASS",
+      "case_id": "concave_r3",
+      "complete_independent_cube_enumeration": {
+        "NiSi": {
+          "conservative_cube_A": [
+            -38.549,
+            38.549
+          ],
+          "expected_site_count": 140,
+          "trial_sites": 71874
+        },
+        "Si": {
+          "conservative_cube_A": [
+            -38.549,
+            38.549
+          ],
+          "expected_site_count": 108,
+          "trial_sites": 48655
+        }
+      },
+      "cross_material_contacts": {
+        "count": 84,
+        "minimum_pair": {
+          "cross_material": true,
+          "distance_A": 1.048866559264643,
+          "materials": [
+            "Si",
+            "NiSi"
+          ],
+          "raw_ids": [
+            108,
+            248
+          ],
+          "species": [
+            "Si",
+            "Si"
+          ]
+        },
+        "pairs": [
+          {
+            "cross_material": true,
+            "distance_A": 1.1250751317403207,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              4,
+              109
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.114723907035823,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              4,
+              111
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.1850079922368955,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              4,
+              152
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.1402801808417515,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              4,
+              200
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.6455779933082786,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              7,
+              115
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.3184275656272937,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              7,
+              117
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.1447367659774452,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              13,
+              119
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.121879758796053,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              13,
+              121
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.9774732109513433,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              13,
+              163
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.948103427569492,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              13,
+              208
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.9154838577789457,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              13,
+              229
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.659082621022986,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              16,
+              125
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.328032342640561,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              16,
+              127
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.656673341788486,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              16,
+              235
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.127788369594337,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              18,
+              237
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.3738159125511682,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              28,
+              151
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.98336673438047,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              28,
+              185
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.1414568341154214,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              162
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.05455040028057,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              192
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.907261605966412,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              40,
+              109
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.972875905041514,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              42,
+              111
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.914735201056598,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              42,
+              202
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.746595668373195,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              44,
+              115
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.422559916991786,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              44,
+              204
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.031712550374194,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              48,
+              119
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.191043452723459,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              48,
+              208
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0946893364837766,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              50,
+              121
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.890767392732181,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              50,
+              210
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.878002555262312,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              52,
+              125
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.403661164696316,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              52,
+              212
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.029316130241639,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              151
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.905946075972316,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              152
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.878824223876547,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              227
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.8819461055693774,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              111
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.720761707230992,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              121
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.7694544339877476,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              154
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.848527423517217,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              200
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.2043562587511123,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              202
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.157159070189274,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              229
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.075256156815965,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              125
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.5744432478613506,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              156
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.2771967759635747,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              158
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.167217834423036,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              204
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.813005018121795,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              233
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.946225557455929,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              117
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.7887588543175443,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              127
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.8723249381341105,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              160
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.9833122857787453,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              237
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.056249068152713,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              74,
+              162
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.924817749925438,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              74,
+              163
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.750880711060078,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              74,
+              238
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.120770262167099,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              76,
+              121
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.4877747368591274,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              76,
+              131
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.8002792193931754,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              76,
+              165
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.0050752629263573,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              76,
+              208
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.3371905549182768,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              76,
+              210
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0409487284369656,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              76,
+              240
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.11220375037601,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              78,
+              133
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.8711808204734335,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              78,
+              135
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.5957261624213945,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              78,
+              167
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.3012304165986723,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              78,
+              169
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.4020237685214907,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              78,
+              212
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.6819233781900627,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              78,
+              244
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.180226204097203,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              80,
+              127
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.5619630796236117,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              80,
+              137
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.9014828286836831,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              80,
+              171
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.860046847340511,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              80,
+              248
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.193203966394943,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              84,
+              119
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0958081801850064,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              84,
+              121
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0183144728318902,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              84,
+              200
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.716881047681403,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              86,
+              123
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.758286571134406,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              88,
+              127
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.1108701638079332,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              92,
+              129
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.010812165109342,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              92,
+              131
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.619619100617569,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              94,
+              133
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.6625375891375507,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              96,
+              137
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.329728788851204,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              102,
+              127
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.9468470812265948,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              102,
+              144
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.504558374728926,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              102,
+              160
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.0610949784961055,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              102,
+              237
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.215535563847283,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              108,
+              137
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0870676098141576,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              108,
+              150
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.6603254796161306,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              108,
+              171
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.048866559264643,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              108,
+              248
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          }
+        ],
+        "strict_cutoff_A": 3.2
+      },
+      "product_receipts": {
+        "lineage.csv": {
+          "bytes": 12284,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/concave_r3/lineage.csv",
+          "sha256": "25822a42914366f9f56854a9fb5dbba33aa1bbb58ef6c8565228b43183165da7"
+        },
+        "raw.extxyz": {
+          "bytes": 18313,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/concave_r3/raw.extxyz",
+          "sha256": "a07f72341a6c292f476699a6efd9d0940f08adb001bbb5031e1e9046d6b54c75"
+        },
+        "report.json": {
+          "bytes": 27105,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/concave_r3/report.json",
+          "sha256": "9bc400b7e4b40a8b45ccb3ae43d4e40cd5bd4dbabd13f2fb10f050e8749c1c5b"
+        }
+      },
+      "raw_atoms": 248,
+      "raw_material_counts": {
+        "NiSi": 140,
+        "Si": 108
+      },
+      "raw_species_by_material": {
+        "NiSi": {
+          "Ni": 76,
+          "Si": 64
+        },
+        "Si": {
+          "Si": 108
+        }
+      },
+      "scope": "Construction/source identity and finite geometric distances only. Si atoms in NiSi remain assigned to NiSi, separate from the Si material. No NiSi neighbor cutoff, chemical graph, interface-physics or energy/force claim.",
+      "source_geometry_status": "PASS",
+      "source_replay_max_abs_error_A": 0.0
+    },
+    "convex_r3": {
+      "NiSi_Ni_minus_Si": 13,
+      "all_pairs": {
+        "clearance_status": "FAIL",
+        "finite_pair_count": 33930,
+        "floor_A": 1.4,
+        "minimum_pair": {
+          "cross_material": true,
+          "distance_A": 1.2756246403301605,
+          "materials": [
+            "Si",
+            "NiSi"
+          ],
+          "raw_ids": [
+            66,
+            230
+          ],
+          "species": [
+            "Si",
+            "Si"
+          ]
+        },
+        "minimum_pair_A": 1.2756246403301605,
+        "short_pair_count": 1,
+        "short_pairs_below_1p4_A": [
+          {
+            "cross_material": true,
+            "distance_A": 1.2756246403301605,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              230
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          }
+        ]
+      },
+      "builder_readout_agreement": "PASS",
+      "case_id": "convex_r3",
+      "complete_independent_cube_enumeration": {
+        "NiSi": {
+          "conservative_cube_A": [
+            -38.549,
+            38.549
+          ],
+          "expected_site_count": 181,
+          "trial_sites": 71874
+        },
+        "Si": {
+          "conservative_cube_A": [
+            -38.549,
+            38.549
+          ],
+          "expected_site_count": 80,
+          "trial_sites": 48655
+        }
+      },
+      "cross_material_contacts": {
+        "count": 43,
+        "minimum_pair": {
+          "cross_material": true,
+          "distance_A": 1.2756246403301605,
+          "materials": [
+            "Si",
+            "NiSi"
+          ],
+          "raw_ids": [
+            66,
+            230
+          ],
+          "species": [
+            "Si",
+            "Si"
+          ]
+        },
+        "pairs": [
+          {
+            "cross_material": true,
+            "distance_A": 3.1713210940934697,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              16,
+              158
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.132900030779182,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              16,
+              223
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.973146977379587,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              22,
+              165
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0335687433048557,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              22,
+              230
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.907261605966412,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              32,
+              83
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.9730466470449326,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              32,
+              196
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.522685915053368,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              32,
+              225
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.972875905041514,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              85
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.914735201056598,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              200
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.746595668373195,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              36,
+              89
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.422559916991786,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              36,
+              202
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.545843638936855,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              36,
+              204
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.031712550374194,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              96
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.9497957622964646,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              210
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.191043452723459,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              212
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.170119268695525,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              235
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.3082072199554893,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              237
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0946893364837766,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              40,
+              98
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.890767392732181,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              40,
+              214
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.878002555262312,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              42,
+              102
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.403661164696316,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              42,
+              216
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.5278667443457636,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              42,
+              218
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.4268035477964425,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              44,
+              225
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.16207017388884,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              47,
+              230
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.355362930652811,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              49,
+              237
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.1075789386745107,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              52,
+              242
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.193203966394943,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              62,
+              96
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0958081801850064,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              62,
+              98
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0183144728318902,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              62,
+              198
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.0531987204158906,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              62,
+              225
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.716881047681403,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              64,
+              100
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.758286571134406,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              104
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.619051262682367,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              165
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.1652179288172957,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              204
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.2756246403301605,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              230
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.1108701638079332,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              109
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.010812165109342,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              111
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.1373972003966526,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              237
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.619619100617569,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              113
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.6625375891375507,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              117
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.526252327854069,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              175
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.4071460584329725,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              242
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.146556363525021,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              80,
+              175
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          }
+        ],
+        "strict_cutoff_A": 3.2
+      },
+      "product_receipts": {
+        "lineage.csv": {
+          "bytes": 13016,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/convex_r3/lineage.csv",
+          "sha256": "9cc0c80d4807ce498f37b64c1bf038e88860f609e3442f7823adf50a4e7a9204"
+        },
+        "raw.extxyz": {
+          "bytes": 20079,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/convex_r3/raw.extxyz",
+          "sha256": "49f8940e6c95ac4866d6c585a0530b8f6b0c1ead374ba1f74571642857e59004"
+        },
+        "report.json": {
+          "bytes": 14149,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/convex_r3/report.json",
+          "sha256": "2d48cbb576c8ebd7fa8350aeec31d480f96080775f593afe21c5e00d69713d58"
+        }
+      },
+      "raw_atoms": 261,
+      "raw_material_counts": {
+        "NiSi": 181,
+        "Si": 80
+      },
+      "raw_species_by_material": {
+        "NiSi": {
+          "Ni": 97,
+          "Si": 84
+        },
+        "Si": {
+          "Si": 80
+        }
+      },
+      "scope": "Construction/source identity and finite geometric distances only. Si atoms in NiSi remain assigned to NiSi, separate from the Si material. No NiSi neighbor cutoff, chemical graph, interface-physics or energy/force claim.",
+      "source_geometry_status": "PASS",
+      "source_replay_max_abs_error_A": 0.0
+    },
+    "planar": {
+      "NiSi_Ni_minus_Si": 14,
+      "all_pairs": {
+        "clearance_status": "PASS",
+        "finite_pair_count": 34191,
+        "floor_A": 1.4,
+        "minimum_pair": {
+          "cross_material": true,
+          "distance_A": 1.848210597691521,
+          "materials": [
+            "Si",
+            "NiSi"
+          ],
+          "raw_ids": [
+            40,
+            219
+          ],
+          "species": [
+            "Si",
+            "Si"
+          ]
+        },
+        "minimum_pair_A": 1.848210597691521,
+        "short_pair_count": 0,
+        "short_pairs_below_1p4_A": []
+      },
+      "builder_readout_agreement": "PASS",
+      "case_id": "planar",
+      "complete_independent_cube_enumeration": {
+        "NiSi": {
+          "conservative_cube_A": [
+            -10.8619,
+            10.8619
+          ],
+          "expected_site_count": 182,
+          "trial_sites": 5808
+        },
+        "Si": {
+          "conservative_cube_A": [
+            -10.8619,
+            10.8619
+          ],
+          "expected_site_count": 80,
+          "trial_sites": 3735
+        }
+      },
+      "cross_material_contacts": {
+        "count": 31,
+        "minimum_pair": {
+          "cross_material": true,
+          "distance_A": 1.848210597691521,
+          "materials": [
+            "Si",
+            "NiSi"
+          ],
+          "raw_ids": [
+            40,
+            219
+          ],
+          "species": [
+            "Si",
+            "Si"
+          ]
+        },
+        "pairs": [
+          {
+            "cross_material": true,
+            "distance_A": 2.907261605966412,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              26,
+              83
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.9730466470449326,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              26,
+              195
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.972875905041514,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              28,
+              85
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.914735201056598,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              28,
+              199
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.746595668373195,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              30,
+              89
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.422559916991786,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              30,
+              201
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.545843638936855,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              30,
+              203
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0481790481000943,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              32,
+              93
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.872723142956601,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              32,
+              205
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.031712550374194,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              97
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.9497957622964646,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              209
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.191043452723459,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              34,
+              211
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0946893364837766,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              36,
+              99
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.890767392732181,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              36,
+              213
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.878002555262312,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              103
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.403661164696316,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              215
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.5278667443457636,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              38,
+              217
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.167097480635289,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              40,
+              107
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 1.848210597691521,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              40,
+              219
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.6874381308693227,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              58,
+              95
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.193203966394943,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              60,
+              97
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0958081801850064,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              60,
+              99
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.0183144728318902,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              60,
+              197
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.716881047681403,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              62,
+              101
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.758286571134406,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              64,
+              105
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.1652179288172957,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              64,
+              203
+            ],
+            "species": [
+              "Si",
+              "Si"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.589070356772948,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              66,
+              109
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.1108701638079332,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              111
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 3.010812165109342,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              68,
+              113
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.619619100617569,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              70,
+              115
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          },
+          {
+            "cross_material": true,
+            "distance_A": 2.6625375891375507,
+            "materials": [
+              "Si",
+              "NiSi"
+            ],
+            "raw_ids": [
+              72,
+              119
+            ],
+            "species": [
+              "Si",
+              "Ni"
+            ]
+          }
+        ],
+        "strict_cutoff_A": 3.2
+      },
+      "product_receipts": {
+        "lineage.csv": {
+          "bytes": 13062,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/planar/lineage.csv",
+          "sha256": "156775e2dec0c1a2706742b1cfb1ced9cafeba4da99fb2b92f1f49762a9d4821"
+        },
+        "raw.extxyz": {
+          "bytes": 19981,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/planar/raw.extxyz",
+          "sha256": "5db7b2ae8597afe1ebcc428af53066af893e052ae304da31e869310e5cfb8cbc"
+        },
+        "report.json": {
+          "bytes": 10464,
+          "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/planar/report.json",
+          "sha256": "7b43103583286aaf39dfddc691d879a086d6297a60e363e3b76955e432470ec9"
+        }
+      },
+      "raw_atoms": 262,
+      "raw_material_counts": {
+        "NiSi": 182,
+        "Si": 80
+      },
+      "raw_species_by_material": {
+        "NiSi": {
+          "Ni": 98,
+          "Si": 84
+        },
+        "Si": {
+          "Si": 80
+        }
+      },
+      "scope": "Construction/source identity and finite geometric distances only. Si atoms in NiSi remain assigned to NiSi, separate from the Si material. No NiSi neighbor cutoff, chemical graph, interface-physics or energy/force claim.",
+      "source_geometry_status": "PASS",
+      "source_replay_max_abs_error_A": 0.0
+    }
+  },
+  "execution": {
+    "audit_calls": 1,
+    "coordinate_outputs": 0,
+    "engine_calls": 0,
+    "optimizer_calls": 0
+  },
+  "input_receipts": {
+    "geometry_reference": {
+      "path": "benchmarks/nanosheet/si_asi3n4_curved_contact_v1/recipe.json",
+      "sha256": "c7aca7f2638fa0c8cde8ce7ef1f72fe3a823f5e418d88a2f2c011835c8927022"
+    },
+    "nisi_admission": {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-bulk-source-admission.json",
+      "sha256": "5b62a745baf3d3e5ea33003f9d073ec50fa08ffcf625d66e37db733d02005206"
+    },
+    "nisi_xyz": {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-rabadanov-2002-pnma.extxyz",
+      "sha256": "3cd357c1c77a37eac621ea77710d80f1bcc5023b1cc4d7bf0d1a26b127a13573"
+    },
+    "site_sources": {
+      "path": "benchmarks/nanosheet/material-templates/gaa-construction-site-sources-v2.json",
+      "sha256": "522ff3a4940db6f39bbe75b9afb2e666afabda17c609ab16899633f458c09a1d"
+    }
+  },
+  "interpretation": "Complete raw native-source clipping may pass source/geometry checks while failing the separate 1.4-A clearance readout. No repair, relaxed state, orientation relationship, fabricated-device or interface physical credit.",
+  "recipe_receipt": {
+    "bytes": 6722,
+    "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/recipe.json",
+    "sha256": "a57991a17fa865ec30214772a7622b9b197b1115b2dc9bd396bc9dfaa19d506f"
+  },
+  "source_cells_receipt": {
+    "bytes": 4153,
+    "path": "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/source-cells.json",
+    "sha256": "a16a1bd80bafd382502f03a5558e7f784e7b9c3431a130016d812dee93623632"
+  },
+  "source_geometry_status": "PASS",
+  "status": "PASS_SOURCE_GEOMETRY_WITH_RAW_CLEARANCE_READOUTS",
+  "wall_seconds": 0.11119291605427861
+}

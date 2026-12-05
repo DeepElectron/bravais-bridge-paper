@@ -1,0 +1,438 @@
+{
+  "credit": "NONE",
+  "decision": {
+    "atomic_coordinate_construction_authorized": false,
+    "atomistic_engine_authorized": false,
+    "draft_only": false,
+    "formal_search_authorized": true,
+    "formal_search_available_for_use": false,
+    "freeze_authorized": true,
+    "interface_admitted": false,
+    "next_action": "Run the frozen independent bounded-search audit; do not construct coordinates or run an engine.",
+    "retry_authorized": false
+  },
+  "execution_identity": {
+    "manifest_status": "FROZEN_BEFORE_FORMAL_BOUNDED_COINCIDENCE_RESPONSE",
+    "one_response_no_retry": true,
+    "runtime": {
+      "numpy_version": "2.5.1",
+      "python_binary_sha256": "b502cb4c5b46b8d4192ec6bcb600ce8922f1afc396fcf646e8765c6eba74a0bf",
+      "python_executable": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "python_version": "3.14.6",
+      "zlib_runtime_version": "1.2.12"
+    }
+  },
+  "execution_manifest_sha256": "5c7061d06d9f3d4f8006f3c828811dbc7f7d06dd82608f0c8ef447ef997765ca",
+  "failed_gates": [],
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "largest_uncertainty": "No atomic termination, registry, interface distance or reconstruction exists.",
+      "next_action": "Independently audit integer completeness and point-group orbit receipts.",
+      "observed_evidence": "Every determinant-12 HNF pair surviving analytic size/area bounds is searched over every SL2 correspondence allowed by the 3% stretch ceiling; the literature rectangle is recovered and metric point-group orbits are deduplicated after enumeration.",
+      "status": "PROVISIONAL_FORMAL_BOUNDED_SEARCH_PENDING_INDEPENDENT_AUDIT"
+    },
+    "L2_numerical_executability": {
+      "largest_uncertainty": "No atomic model is available to execute.",
+      "next_action": "Do not run an engine.",
+      "observed_evidence": "One frozen local deterministic integer/linear-algebra lattice-search response is produced; no atomistic engine or coordinates are invoked.",
+      "status": "FORMAL_LOCAL_LATTICE_SEARCH_PENDING_INDEPENDENT_AUDIT_NO_ENGINE"
+    },
+    "L3_physical_credibility": {
+      "largest_uncertainty": "Interface chemistry, polarity, defects and relaxation are unconstrained.",
+      "next_action": "Do not infer interface stability from coincidence strain.",
+      "observed_evidence": "The two bulk experimental cells and published orientation-family rectangle constrain lattice geometry only.",
+      "status": "BULK_LATTICE_GEOMETRY_ONLY_NO_INTERFACE_CREDIT"
+    },
+    "L4_decision_usability": {
+      "largest_uncertainty": "No gate-stack, contact or device decision is supported.",
+      "next_action": "Keep every candidate outside interface and device claims.",
+      "observed_evidence": "The frozen bounded lattice-search response awaits independent audit and can only screen whether a later atomic construction study is geometrically worth proposing.",
+      "status": "FORMAL_LATTICE_BRANCH_SCREEN_PENDING_INDEPENDENT_AUDIT"
+    }
+  },
+  "gate_results": {
+    "HNF_counts": true,
+    "PRB_rectangle_recovered": true,
+    "all_reported_candidates_pass_hard_gates": true,
+    "complete_search_nonempty": true,
+    "credit_none": true,
+    "disclosed_nonwriting_prototype_replayed": true,
+    "no_atomic_coordinates": true,
+    "no_engine": true,
+    "point_group_dedup_bounded": true,
+    "source_identity_and_bulk_only_boundary": true
+  },
+  "input_hashes": {
+    "monoclinic_HfO2": "d3583544658c4b4d8053a37f8d33100b17a9c29126174ede9796582d01ba63d4",
+    "rocksalt_TiN": "9396dc26572edf5154f2bc02bc957b3889e368bbc8f8d3b69aaf0f9115ed4b9d",
+    "source_admission_audit": "277d93b3350146fb6391f19ff2cc69fc0f5f4865f873d42680ef3b555498c512"
+  },
+  "outputs": {},
+  "plan_sha256": "1138455835442c19ec4ef8f46088620ac54b69fdd8e4fe923718676ecc3fba23",
+  "result": {
+    "PRB_rectangle": {
+      "bounded_search_candidate": {
+        "HNF_HfO2": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "HNF_TiN": [
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "area_strain": 0.016745743372879263,
+        "atom_proxy": 96,
+        "deformation_TiN_to_fixed_HfO2": [
+          [
+            1.02257237484786,
+            0.0
+          ],
+          [
+            0.0,
+            0.9943019862277742
+          ]
+        ],
+        "det_HfO2": 3,
+        "det_TiN": 10,
+        "effective_supercell_matrix_HfO2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "maximum_absolute_principal_engineering_strain": 0.0225723748478599,
+        "principal_engineering_strains": [
+          -0.005698013772225785,
+          0.0225723748478599
+        ],
+        "reduced_supercell_matrix_HfO2_before_SL2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "reduced_supercell_matrix_TiN": [
+          [
+            -1,
+            -5
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "relative_SL2Z": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "singular_stretches": [
+          0.9943019862277742,
+          1.02257237484786
+        ],
+        "stretch_shear": 0.0,
+        "twist_deg": 0.0
+      },
+      "direct_reconstruction": {
+        "HfO2_matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "HfO2_rectangle_lengths_A": [
+          15.343499999999999,
+          5.1682
+        ],
+        "TiN_matrix": [
+          [
+            5,
+            -1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "TiN_rectangle_lengths_A": [
+          15.004805896778537,
+          5.197817234185903
+        ],
+        "atom_proxy": 96,
+        "deformation_TiN_to_fixed_HfO2": [
+          [
+            1.02257237484786,
+            0.0
+          ],
+          [
+            0.0,
+            0.9943019862277742
+          ]
+        ],
+        "maximum_absolute_principal_engineering_strain": 0.0225723748478599,
+        "principal_engineering_strains": [
+          -0.005698013772225785,
+          0.0225723748478599
+        ],
+        "stretch_shear": 0.0,
+        "twist_deg": 0.0
+      },
+      "maximum_metric_error": 0.0,
+      "recovered": true
+    },
+    "base_surface_cells_A": {
+      "HfO2_001_unique_b_rectangle": [
+        [
+          5.1145,
+          0.0
+        ],
+        [
+          0.0,
+          5.1682
+        ]
+      ],
+      "TiN_111_primitive_triangular": [
+        [
+          3.0009611793557074,
+          1.5004805896778537
+        ],
+        [
+          0.0,
+          2.5989086170929516
+        ]
+      ]
+    },
+    "best_deduplicated_hard_candidate": {
+      "HNF_HfO2": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "HNF_TiN": [
+        [
+          5,
+          4
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "area_strain": 0.016745743372879263,
+      "atom_proxy": 96,
+      "deformation_TiN_to_fixed_HfO2": [
+        [
+          1.02257237484786,
+          0.0
+        ],
+        [
+          0.0,
+          0.9943019862277742
+        ]
+      ],
+      "det_HfO2": 3,
+      "det_TiN": 10,
+      "effective_supercell_matrix_HfO2": [
+        [
+          0,
+          -3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "maximum_absolute_principal_engineering_strain": 0.0225723748478599,
+      "metric_point_group_orbit_sha256": "af89bf40d4a23a4dbccde2cbaec5278930c47241519025c02807c2563dbb1f64",
+      "principal_engineering_strains": [
+        -0.005698013772225785,
+        0.0225723748478599
+      ],
+      "reduced_supercell_matrix_HfO2_before_SL2": [
+        [
+          0,
+          -3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "reduced_supercell_matrix_TiN": [
+        [
+          -1,
+          -5
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "relative_SL2Z": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "singular_stretches": [
+        0.9943019862277742,
+        1.02257237484786
+      ],
+      "stretch_shear": 0.0,
+      "twist_deg": 0.0
+    },
+    "bounded_feasible": true,
+    "complete_raw_hard_candidate_receipt_sha256": "37c4a722986e714f9856a9c3476fb9e7ce0fbc75084ab5473c25d709feeb7dcb",
+    "point_group_deduplicated_receipt_sha256": "a9793a7dc36f9f6cacc69f6fb8dda4868cedd0849ece00b2cb6869abea834827",
+    "statistics": {
+      "HNF_HfO2": 127,
+      "HNF_TiN": 127,
+      "HNF_cell_pairs": 96,
+      "SL2Z_correspondences_tested": 26,
+      "determinant_pairs_after_area_and_proxy": 2,
+      "determinant_pairs_after_proxy": 138,
+      "determinant_pairs_total": 144,
+      "metric_point_group_orders": {
+        "HfO2": 4,
+        "TiN": 12,
+        "proper_paired_actions": 24
+      },
+      "point_group_deduplicated_hard_pass": 1,
+      "principal_strain_pass": 6,
+      "raw_hard_pass": 1,
+      "stretch_shear_pass": 6,
+      "twist_pass": 1
+    },
+    "top_deduplicated_hard_candidates": [
+      {
+        "HNF_HfO2": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "HNF_TiN": [
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "area_strain": 0.016745743372879263,
+        "atom_proxy": 96,
+        "deformation_TiN_to_fixed_HfO2": [
+          [
+            1.02257237484786,
+            0.0
+          ],
+          [
+            0.0,
+            0.9943019862277742
+          ]
+        ],
+        "det_HfO2": 3,
+        "det_TiN": 10,
+        "effective_supercell_matrix_HfO2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "maximum_absolute_principal_engineering_strain": 0.0225723748478599,
+        "metric_point_group_orbit_sha256": "af89bf40d4a23a4dbccde2cbaec5278930c47241519025c02807c2563dbb1f64",
+        "principal_engineering_strains": [
+          -0.005698013772225785,
+          0.0225723748478599
+        ],
+        "reduced_supercell_matrix_HfO2_before_SL2": [
+          [
+            0,
+            -3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "reduced_supercell_matrix_TiN": [
+          [
+            -1,
+            -5
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "relative_SL2Z": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "singular_stretches": [
+          0.9943019862277742,
+          1.02257237484786
+        ],
+        "stretch_shear": 0.0,
+        "twist_deg": 0.0
+      }
+    ]
+  },
+  "schema": "bravais-bridge/tin111-hfo2-001-bounded-coincidence-evaluation@1",
+  "search_script_sha256": "0e946f8d175824fc14ca6ae03fd746ee369278fa50e17d6224030add0cc1ca9d",
+  "status": "PROVISIONAL_PASS_BOUNDED_COINCIDENCE_PENDING_INDEPENDENT_AUDIT"
+}

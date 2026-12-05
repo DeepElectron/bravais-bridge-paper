@@ -1,0 +1,5575 @@
+{
+  "kept_atom_count": 4232,
+  "parent_atom_count": 4441,
+  "pruned_atom_count": 209,
+  "removed_atoms": [
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 5,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-111q",
+        -7,
+        -2,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        83.4780994739996,
+        70.7668679005945,
+        40.88481929523247
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 8,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-011",
+        -7,
+        -2,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        82.12040313161799,
+        72.1245663596892,
+        47.67356322807118
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 64,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-133q",
+        -5,
+        -3,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        94.33998892677799,
+        68.05136326008426,
+        43.60031304189624
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 92,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-110",
+        -5,
+        0,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        95.69772700291362,
+        82.98647401206912,
+        44.95805043785619
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 97,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-313q",
+        -4,
+        -2,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        102.48641437895064,
+        70.76683794169183,
+        43.600313611175224
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 157,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-331q",
+        -3,
+        0,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        107.91736052033683,
+        84.34421192152617,
+        46.31578839414117
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 163,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-111q",
+        -2,
+        -2,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        110.6328381791467,
+        70.7668387282838,
+        46.31578750890543
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 190,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-101",
+        -2,
+        1,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        111.99057664966487,
+        85.7019489401219,
+        47.67352536231528
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 194,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-331q",
+        -1,
+        -2,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        118.77926421337925,
+        73.4823132008478,
+        46.31578826811186
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 195,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-331q",
+        -1,
+        -2,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        118.77926057914986,
+        73.48231328947696,
+        51.746736874473996
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 218,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-101",
+        -1,
+        1,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        117.42152684382303,
+        85.7019491006284,
+        47.67352565374478
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 220,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-101",
+        -1,
+        1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        117.4215233446715,
+        85.70194927939438,
+        53.10447430115633
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 245,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-313q",
+        0,
+        1,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        124.21021032385335,
+        87.05968635804119,
+        49.03126297787555
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 275,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-313q",
+        2,
+        -1,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        135.07211394207627,
+        76.19778827670311,
+        49.03126288948391
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 297,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-110",
+        2,
+        1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        133.71437689071098,
+        88.41742391013427,
+        50.389000348984354
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 380,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-000",
+        6,
+        0,
+        1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        152.72270164081814,
+        80.27100091148083,
+        55.81994934516285
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 408,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        -5,
+        3,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        101.68300602586143,
+        95.15700278306633,
+        45.933008493793636
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 435,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        -4,
+        -2,
+        2
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        103.80300486410054,
+        71.83700643328667,
+        60.77299899847676
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 441,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        -4,
+        -1,
+        1
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        103.8030009736522,
+        76.07699237051,
+        56.533004454423924
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 471,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        -4,
+        1,
+        1
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        103.8029989586422,
+        84.55700409338866,
+        56.53300343989243
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 498,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-010",
+        -4,
+        2,
+        0
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        103.80299959974656,
+        90.91700292657796,
+        50.17300381059168
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 553,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        -3,
+        -5,
+        -3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299976189217,
+        61.237003764776325,
+        39.573003477086054
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 555,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -3,
+        -5,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.1630002642677,
+        59.11700453817512,
+        43.813006571203644
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 575,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        -3,
+        -5,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        108.04299850798343,
+        61.23700470651301,
+        56.53299189896798
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 583,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -3,
+        -4,
+        -3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299955958831,
+        63.35700348753316,
+        37.45300363572169
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 1,
+      "original_engine_id": 639,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        -3,
+        -3,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.1630002745317,
+        69.71700697385026,
+        69.2529998549018
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 694,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -3,
+        -1,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299530116913,
+        76.07700436128846,
+        71.37299385720132
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 721,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        -3,
+        0,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        108.04300361636123,
+        82.43700087736975,
+        69.25300867726699
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 726,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        -3,
+        0,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        108.04300615182329,
+        80.31700922100954,
+        71.37300183003602
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 939,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -2,
+        -2,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        114.40299660191754,
+        71.83700414877083,
+        67.13299431217341
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 1,
+      "original_engine_id": 940,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        -2,
+        -2,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        112.28300412978842,
+        71.83700181865134,
+        71.37299356022595
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1022,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        -2,
+        1,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        112.28301007671257,
+        84.55700073880362,
+        71.37299484446447
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1245,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -1,
+        0,
+        3
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        118.64300018933699,
+        80.3170012519658,
+        65.01300343717733
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1247,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        -1,
+        0,
+        3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        116.52299432631513,
+        80.31700264115157,
+        65.01296036746028
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1461,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        0,
+        -2,
+        3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        120.76299871938001,
+        71.83700100881492,
+        65.01300330419849
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1464,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        0,
+        -2,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        120.76299995194849,
+        71.8370029762208,
+        67.13300224361667
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1465,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        0,
+        -2,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        120.76300204940158,
+        71.83698751160902,
+        69.25299291845953
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1466,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        0,
+        -2,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        120.76300583296596,
+        71.83700037791552,
+        71.37300185238362
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1467,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        0,
+        -2,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        122.88299710290354,
+        73.95699426623233,
+        71.37300389940172
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1468,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        0,
+        -2,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        122.88299205820907,
+        71.83700848772688,
+        71.37299923870081
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1486,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        0,
+        -1,
+        3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        120.76299918924748,
+        76.07701465351714,
+        65.01295406276766
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1543,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        0,
+        1,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        120.76300463607049,
+        84.5569984277868,
+        73.49299383666721
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1730,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        1,
+        -2,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        127.12299127221002,
+        73.95699734637178,
+        71.37299379007688
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1758,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        1,
+        -1,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        127.1230020301303,
+        76.07699117890294,
+        69.25299371667582
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1762,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        1,
+        -1,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00299561112881,
+        76.07700058315125,
+        71.37299641123757
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1763,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        1,
+        -1,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00299321098926,
+        78.19700738613932,
+        73.49299982774977
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2129,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        2,
+        3,
+        3
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        131.36300252581037,
+        93.03699113208096,
+        65.01299391682628
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2170,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        2,
+        5,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        131.36300253455235,
+        101.5169939758613,
+        56.53299085357079
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2260,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        3,
+        -1,
+        -3
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        135.6029930021096,
+        78.19699991073583,
+        37.45300491257247
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2269,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        3,
+        -1,
+        2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        135.60299338156702,
+        76.07699199578967,
+        60.772997503904854
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2302,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-010",
+        3,
+        1,
+        3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        133.48299692569108,
+        86.6769953158139,
+        62.8929999715309
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2309,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        3,
+        2,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        135.60299082899886,
+        88.79699856250569,
+        43.812994202688444
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2325,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-010",
+        3,
+        4,
+        -1
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        133.4829935666503,
+        99.39699592296617,
+        45.933000462040255
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2337,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-010",
+        4,
+        -4,
+        2
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.72299270553515,
+        65.47700051059104,
+        58.65299032117603
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2343,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        4,
+        -3,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.7230023807959,
+        69.71699366254816,
+        48.05299158703436
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2359,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        4,
+        0,
+        -3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.72299473474328,
+        80.31699325828487,
+        39.573000990223846
+      ]
+    },
+    {
+      "cutoff_A": 2.953144677982493,
+      "material": "W",
+      "observed_coordination": 2,
+      "original_engine_id": 2695,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "contacts",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "W",
+        "w-bcc-literature-construction-v1",
+        "w-111h",
+        -10,
+        -6,
+        -7
+      ],
+      "species": "W",
+      "type": 4,
+      "unlike_species_only": false,
+      "xyz_A": [
+        83.65789615220096,
+        64.96260432106293,
+        41.63485006349861
+      ]
+    },
+    {
+      "cutoff_A": 2.953144677982493,
+      "material": "W",
+      "observed_coordination": 2,
+      "original_engine_id": 2949,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "contacts",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "W",
+        "w-bcc-literature-construction-v1",
+        "w-111h",
+        -6,
+        -10,
+        -7
+      ],
+      "species": "W",
+      "type": 4,
+      "unlike_species_only": false,
+      "xyz_A": [
+        80.39996424786096,
+        82.48962799010766,
+        43.30060667839374
+      ]
+    },
+    {
+      "cutoff_A": 2.953144677982493,
+      "material": "W",
+      "observed_coordination": 2,
+      "original_engine_id": 2965,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "contacts",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "W",
+        "w-bcc-literature-construction-v1",
+        "w-000",
+        1,
+        1,
+        -5
+      ],
+      "species": "W",
+      "type": 4,
+      "unlike_species_only": false,
+      "xyz_A": [
+        113.0028035574795,
+        77.36356911520717,
+        64.77413720455098
+      ]
+    },
+    {
+      "cutoff_A": 2.953144677982493,
+      "material": "W",
+      "observed_coordination": 2,
+      "original_engine_id": 3120,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "contacts",
+      "required_min_coordination": 3,
+      "round": 1,
+      "source_key": [
+        "W",
+        "w-bcc-literature-construction-v1",
+        "w-111h",
+        5,
+        9,
+        6
+      ],
+      "species": "W",
+      "type": 4,
+      "unlike_species_only": false,
+      "xyz_A": [
+        159.82603705172542,
+        77.65237189518896,
+        57.085393751546896
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3694,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0156",
+        -2,
+        -2,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        98.08207411996347,
+        58.62072788178706,
+        35.730637816277536
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3718,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0086",
+        -2,
+        -2,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        99.37911250067313,
+        56.26646040779264,
+        38.390550318509206
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3740,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0217",
+        -2,
+        -2,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        101.88248423698265,
+        54.415561219440285,
+        47.16260599295896
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3781,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0171",
+        -2,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        101.77612097598015,
+        58.50716727929607,
+        53.243891035550455
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3792,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0219",
+        -2,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.94554303963163,
+        60.959766732720034,
+        51.661820214577205
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3796,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0253",
+        -2,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        98.0472257276252,
+        59.65790434737563,
+        60.65426016245663
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3809,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0037",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        102.48648365897458,
+        74.87951087982304,
+        30.610157029940346
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3827,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0113",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        100.29369910369694,
+        68.03751894827775,
+        28.08487880702366
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3834,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0170",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.80992213604455,
+        72.46334768987433,
+        27.304266378842907
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3837,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0184",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.00405875676263,
+        73.06693723796573,
+        29.74902378274364
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3856,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0275",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.69061241768352,
+        76.92753527777842,
+        29.459718278355094
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3858,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0237",
+        -2,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        100.76127825310962,
+        66.29377660612138,
+        36.3267183402619
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3867,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0056",
+        -2,
+        -1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.11721892391706,
+        74.78705044352328,
+        65.0114816254763
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3885,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0194",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.35244494521366,
+        76.63650683137809,
+        61.58525082990917
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3891,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0212",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.38346283299272,
+        79.26829691277986,
+        62.848664974945486
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3892,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0221",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        93.09059186209043,
+        67.60115399932292,
+        62.922339651720264
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3896,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0240",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        91.78045680687279,
+        71.59723952102752,
+        63.23608884297102
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3908,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0161",
+        -2,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        93.0978222917585,
+        71.76181433483225,
+        65.87686966591524
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3918,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0066",
+        -2,
+        0,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.74695652359243,
+        81.65454605974816,
+        27.542883396854787
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3919,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0069",
+        -2,
+        0,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        98.74265395473182,
+        81.9206959011877,
+        33.54108730490769
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3926,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0135",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.71937249074793,
+        92.57658267110486,
+        35.266541535284915
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3930,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0167",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        94.20433757620118,
+        84.36085818689267,
+        29.833826167059556
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3932,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0177",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        99.89228341416262,
+        83.9870636095591,
+        29.420709297051754
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3933,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0178",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        92.6793241950032,
+        91.88240655601308,
+        34.99127753931141
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3938,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0210",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        93.15466973878478,
+        88.88300533246424,
+        33.835089977075064
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3942,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0250",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        100.67455636681791,
+        81.12862735697087,
+        28.496833047663173
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3960,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0048",
+        -2,
+        0,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        91.34275507052938,
+        92.19313576352383,
+        44.162302349860134
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3971,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0145",
+        -2,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        90.94009629436968,
+        94.29322671367218,
+        42.36376583277974
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3981,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0212",
+        -2,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.38346292353867,
+        94.02851784358595,
+        48.08844399344052
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3999,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0025",
+        -2,
+        0,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.69419684988456,
+        91.06252576697004,
+        57.37318506854884
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4037,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0184",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.00405844059345,
+        87.8271583152583,
+        59.26946961791834
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4039,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0199",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        94.93906276985588,
+        86.75127725128779,
+        63.70154946941289
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4041,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0211",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        94.68502710219899,
+        87.23133593110036,
+        56.66816133946673
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4049,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0241",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        94.39138286750546,
+        84.2337875980792,
+        64.68736110712504
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4053,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0261",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.3276626957381,
+        80.36322314094967,
+        65.38604057541664
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4059,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0121",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        91.97059105734715,
+        97.58424655810066,
+        45.34372649152905
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4060,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0125",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.067357381916,
+        96.82763822234699,
+        42.15204682988064
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4061,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0129",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.92796181762641,
+        95.22545257530837,
+        38.865007159327654
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4062,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0133",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.60598529812206,
+        96.7011208920959,
+        48.70715129933999
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4064,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0186",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        90.24002602641013,
+        95.22337434637647,
+        45.52929750294984
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4065,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0205",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        93.48336752464488,
+        96.96426154879846,
+        42.608492697077224
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4067,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0269",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        92.09334127606006,
+        96.19623201122722,
+        40.29534744639545
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4068,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0277",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.79281247137,
+        96.81590482641596,
+        45.47687900624381
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4072,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0269",
+        -2,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        92.09334151821066,
+        96.19623291000678,
+        55.05556809039695
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4081,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0095",
+        1,
+        -2,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        146.4790519150497,
+        64.71829934946562,
+        62.00279831279756
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4085,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0166",
+        1,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.98750436372552,
+        63.62671387740523,
+        58.13736131214511
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4086,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0185",
+        1,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.19864729062294,
+        63.994338600843996,
+        57.87267106855788
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4087,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0231",
+        1,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.18085883343446,
+        64.7645411176701,
+        60.32966620164344
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4111,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0140",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.5968077917646,
+        77.52495666023468,
+        37.59137680416844
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4117,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0180",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.0326388759641,
+        75.35696923363697,
+        39.39279938551996
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4118,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0183",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.3217083470903,
+        70.51220673725811,
+        37.96376908226624
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4122,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0227",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        146.48066861329002,
+        68.32974417702924,
+        39.864187518381684
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4144,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0098",
+        1,
+        -1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.61346365691256,
+        65.77654380833279,
+        64.28016281732788
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4147,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0124",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.423042631343,
+        66.61660683433296,
+        58.7146717717418
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4150,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0149",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        147.3360157514144,
+        67.5865844018049,
+        63.97517678291506
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4158,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0226",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.90309950731782,
+        71.97341706298978,
+        62.30082834356937
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4160,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0230",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        146.03426317318971,
+        69.07459642213459,
+        57.20020188464031
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4164,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0251",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.57681692636964,
+        67.23830273687933,
+        61.52543899275696
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4166,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0258",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        147.09030927729162,
+        71.04027024229043,
+        65.02405859011733
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4173,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0040",
+        1,
+        -1,
+        1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        139.01920467804305,
+        78.32898490363635,
+        70.73792914326873
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4179,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0093",
+        1,
+        -1,
+        1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.33587156552875,
+        71.89428594227313,
+        69.91335274896562
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4184,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0157",
+        1,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.79901444790548,
+        75.65532274227294,
+        66.50884739183505
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4189,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0185",
+        1,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.19864836164075,
+        78.75455785841801,
+        72.63289443512392
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4191,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0202",
+        1,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        146.38051932730255,
+        68.54805416847033,
+        66.3944916033935
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4192,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0206",
+        1,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.60443557196967,
+        76.43206954793443,
+        71.56346834037215
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4204,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0091",
+        1,
+        0,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.10127052025732,
+        85.13948098930851,
+        33.08719272199517
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4207,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0135",
+        1,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.00003299737136,
+        92.57658383385403,
+        35.26653833843775
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4240,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0219",
+        1,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.2262068577892,
+        90.4802061853607,
+        36.90159970100659
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4249,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0027",
+        1,
+        0,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.60264308777457,
+        94.17395445784544,
+        64.30528695357546
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4253,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0004",
+        1,
+        0,
+        1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        139.01033130266467,
+        80.9978343914023,
+        72.06329867503766
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4281,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0188",
+        1,
+        0,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.04059469559698,
+        92.64351838186467,
+        69.86192740398752
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4292,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0266",
+        1,
+        0,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.5535428659228,
+        87.30900721117234,
+        68.80177394177291
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4295,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0278",
+        1,
+        0,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.0944101493646,
+        82.74224076973307,
+        68.13926821115646
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4320,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0129",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.20862476602184,
+        95.22544994224683,
+        38.86500691877018
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4325,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0167",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        138.48500246139477,
+        99.12107738309695,
+        44.594048833315355
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4333,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0207",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.11653653120638,
+        99.55330963818922,
+        41.365821931995264
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4337,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0237",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.0419401331106,
+        95.81421837733001,
+        36.32671469052391
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4341,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0250",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.955220731241,
+        95.88885208972184,
+        43.2570537590763
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4350,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0025",
+        1,
+        1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        139.9748606486071,
+        105.82274395438961,
+        57.373184895246276
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4359,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0072",
+        1,
+        1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.6399276413657,
+        104.3738389758175,
+        53.27397045102256
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4368,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0122",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.33305286888248,
+        97.64064602043719,
+        64.56205937329551
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4371,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0141",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.93844477933135,
+        100.36438290298109,
+        64.07365928642632
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4373,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0163",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.05944408275218,
+        103.9286311680167,
+        57.17764126964129
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4374,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0165",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.91083538084058,
+        101.32593237568774,
+        59.45702680249311
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4381,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0196",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.0526767353003,
+        103.55856909805988,
+        62.102846981171055
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4383,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0207",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.11653998772977,
+        99.55329679148848,
+        56.12604535209398
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4385,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0216",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        138.3173654700477,
+        104.51929532063058,
+        60.32731811499962
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4392,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0255",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.83341780707647,
+        100.2098227685302,
+        51.64532186467204
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4393,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0256",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.5308791853739,
+        98.76381285486221,
+        59.83511443694345
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4395,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0266",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.55354129496416,
+        102.06922503001125,
+        54.041553851734136
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4398,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0277",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.07347465472267,
+        96.81589981484909,
+        60.23709921801976
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4405,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0214",
+        1,
+        1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.27655502278387,
+        98.47764094071192,
+        67.08423446118611
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4411,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0265",
+        2,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        147.8790319765873,
+        62.72026260230447,
+        56.21506056216248
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4412,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0002",
+        2,
+        -1,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        149.74018779106154,
+        74.2030249091803,
+        37.18732225868355
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4421,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0144",
+        2,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        149.78059619885724,
+        68.93776003391602,
+        47.89354425773008
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4439,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0102",
+        2,
+        0,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        149.55944106103377,
+        80.63084734772598,
+        36.40766782411238
+      ]
+    },
+    {
+      "cutoff_A": 3.095965953313314,
+      "material": "Si",
+      "observed_coordination": 1,
+      "original_engine_id": 11,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "channel",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "Si",
+        "si-diamond-construction",
+        "si-133q",
+        -7,
+        -2,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": false,
+      "xyz_A": [
+        83.47808600191259,
+        73.48231250292437,
+        49.031265199020474
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 429,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        -4,
+        -2,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        103.80300327872871,
+        73.95700742769628,
+        56.533003449474165
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 693,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        -3,
+        -1,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16300399699874,
+        78.19699595420775,
+        71.37300086984169
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 1,
+      "original_engine_id": 728,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-010",
+        -3,
+        0,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        108.04300883403215,
+        82.43698936387769,
+        71.3729896364318
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 932,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -2,
+        -2,
+        3
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        114.40299743812658,
+        71.83699900198917,
+        65.0130017860173
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 938,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        -2,
+        -2,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        112.28299880768053,
+        71.83700239046182,
+        69.25300563477178
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1023,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -2,
+        1,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        114.40299569043401,
+        84.55699601839581,
+        71.37299465112282
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1484,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        0,
+        -1,
+        3
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        122.88300219105115,
+        76.07700030360121,
+        65.01299955667783
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1540,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        0,
+        1,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        120.76299769046958,
+        84.55699903703658,
+        71.3730054229322
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1729,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        1,
+        -2,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        127.12299554779862,
+        73.95701071866542,
+        69.25300532661917
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 1,
+      "original_engine_id": 1731,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-010",
+        1,
+        -2,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00300786452445,
+        73.9570093857263,
+        71.37299339658875
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1764,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-010",
+        1,
+        -1,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00300133813742,
+        78.19699917674998,
+        71.37300333663994
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1795,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        1,
+        0,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00299908573307,
+        80.31699770882172,
+        73.49299411727287
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2311,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        3,
+        2,
+        -2
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        133.4830109229648,
+        88.79700698744419,
+        43.8129978305364
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 2335,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 2,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        4,
+        -4,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.7229979672699,
+        65.47699905021904,
+        56.5330056032436
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3864,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0031",
+        -2,
+        -1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.1094299564619,
+        75.14536353420895,
+        61.93496409867494
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3943,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0251",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        98.29615962240878,
+        81.9985222517147,
+        32.00500808398905
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3977,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0192",
+        -2,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        92.13352671482149,
+        93.55305309379091,
+        44.64718471945577
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4078,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0009",
+        1,
+        -2,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.71445685307603,
+        65.43500675050052,
+        58.912528964803336
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4194,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0232",
+        1,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.6596334774626,
+        78.06067714760307,
+        71.58949611031315
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4354,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0046",
+        1,
+        1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.49198915646463,
+        100.86959560964785,
+        62.52865822082098
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4378,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0174",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.55451464541713,
+        104.38312824575867,
+        56.964261599346024
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4424,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0155",
+        2,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        148.49683205630427,
+        74.64620502473508,
+        38.13595386141071
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 431,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        -4,
+        -2,
+        1
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        105.92299328345112,
+        73.95699503445344,
+        56.53300310512918
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 661,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -3,
+        -2,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299983174565,
+        71.83699751943772,
+        69.2529966486447
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 727,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        -3,
+        0,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299278763994,
+        82.43699439640373,
+        71.37299863544604
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 729,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -3,
+        0,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299130281895,
+        80.31700205808504,
+        71.37299590728841
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 937,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        -2,
+        -2,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        112.28300042171608,
+        71.83699741379482,
+        67.13299972697737
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1277,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        -1,
+        1,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        116.52299860546621,
+        84.55699956458173,
+        71.37299750594998
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1278,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -1,
+        1,
+        5
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        118.64299910323291,
+        84.55701053833965,
+        71.37299667701096
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 1,
+      "original_engine_id": 1726,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        1,
+        -2,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00299973209975,
+        73.95699738484474,
+        69.252999926728
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1757,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        1,
+        -1,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00299728716544,
+        78.19700210042491,
+        69.25300375229656
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1793,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 3,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        1,
+        0,
+        5
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00300235960559,
+        80.31700022931068,
+        71.37300164331049
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 1,
+      "original_engine_id": 663,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 4,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -3,
+        -2,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16300614861882,
+        71.83700452339687,
+        67.13300507984002
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 664,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 4,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        -3,
+        -2,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16300316351435,
+        73.95699987104803,
+        69.25299357712082
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 934,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 4,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        -2,
+        -2,
+        3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        112.28300615839555,
+        71.83700752431189,
+        65.01299833943236
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1274,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 4,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -1,
+        1,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        118.64299807890879,
+        84.55700086306081,
+        69.25299954340825
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1791,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 4,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        1,
+        0,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        125.00299735158373,
+        80.31699717250724,
+        69.25300077937865
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 662,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 5,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        -3,
+        -2,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.162996625113,
+        73.95699892835034,
+        67.13300201348459
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 689,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 5,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -3,
+        -1,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299876403424,
+        76.07699705754746,
+        69.25300119973606
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 931,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 5,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-011",
+        -2,
+        -2,
+        3
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        112.28299392196232,
+        73.95699434627396,
+        65.01299670460428
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1275,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 5,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-001",
+        -1,
+        1,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        116.52299836323147,
+        84.55700001085937,
+        69.2530023630158
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1276,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 5,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -1,
+        1,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        118.64299586950449,
+        84.55701353075102,
+        67.13300509161982
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 660,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 6,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        -3,
+        -2,
+        3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16300799676256,
+        73.95700529694783,
+        65.01299841257077
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 691,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 6,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -3,
+        -1,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16300478208471,
+        76.07700044656417,
+        67.13300044308303
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 692,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 6,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        -3,
+        -1,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.1629917823306,
+        78.196995415365,
+        69.2530029263698
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1019,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 6,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -2,
+        1,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        114.40300141073848,
+        84.5570019033346,
+        69.2530006448438
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1273,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 6,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-000",
+        -1,
+        1,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        116.52299980650001,
+        84.55700146636971,
+        67.13299843018224
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 685,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 7,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -3,
+        -1,
+        3
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299743851096,
+        76.07699971438974,
+        65.01300109956861
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 690,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 7,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-110",
+        -3,
+        -1,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16299797308166,
+        78.19699990952134,
+        67.1330000846767
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 722,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 7,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "n-101",
+        -3,
+        0,
+        4
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16300131389607,
+        80.31699685815715,
+        69.25299935173696
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 1021,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 7,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-100",
+        -2,
+        1,
+        4
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        114.40300121400116,
+        84.55699848782128,
+        67.1330001501141
+      ]
+    },
+    {
+      "cutoff_A": 2.5590663761154806,
+      "material": "TiN",
+      "observed_coordination": 2,
+      "original_engine_id": 688,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "gate",
+      "required_min_coordination": 3,
+      "round": 8,
+      "source_key": [
+        "TiN",
+        "tin-rocksalt-construction",
+        "ti-111",
+        -3,
+        -1,
+        3
+      ],
+      "species": "Ti",
+      "type": 2,
+      "unlike_species_only": true,
+      "xyz_A": [
+        110.16300156563474,
+        78.19699814280534,
+        65.01300022421938
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "removed_by_region": {
+        "channel": 16,
+        "contacts": 4,
+        "gate": 40,
+        "spacers": 96
+      },
+      "removed_by_species": {
+        "N": 98,
+        "Si": 35,
+        "Ti": 19,
+        "W": 4
+      },
+      "removed_count": 156,
+      "round": 1
+    },
+    {
+      "removed_by_region": {
+        "channel": 1,
+        "gate": 14,
+        "spacers": 8
+      },
+      "removed_by_species": {
+        "N": 11,
+        "Si": 4,
+        "Ti": 8
+      },
+      "removed_count": 23,
+      "round": 2
+    },
+    {
+      "removed_by_region": {
+        "gate": 10
+      },
+      "removed_by_species": {
+        "N": 7,
+        "Ti": 3
+      },
+      "removed_count": 10,
+      "round": 3
+    },
+    {
+      "removed_by_region": {
+        "gate": 5
+      },
+      "removed_by_species": {
+        "N": 1,
+        "Ti": 4
+      },
+      "removed_count": 5,
+      "round": 4
+    },
+    {
+      "removed_by_region": {
+        "gate": 5
+      },
+      "removed_by_species": {
+        "N": 3,
+        "Ti": 2
+      },
+      "removed_count": 5,
+      "round": 5
+    },
+    {
+      "removed_by_region": {
+        "gate": 5
+      },
+      "removed_by_species": {
+        "N": 2,
+        "Ti": 3
+      },
+      "removed_count": 5,
+      "round": 6
+    },
+    {
+      "removed_by_region": {
+        "gate": 4
+      },
+      "removed_by_species": {
+        "N": 3,
+        "Ti": 1
+      },
+      "removed_count": 4,
+      "round": 7
+    },
+    {
+      "removed_by_region": {
+        "gate": 1
+      },
+      "removed_by_species": {
+        "Ti": 1
+      },
+      "removed_count": 1,
+      "round": 8
+    }
+  ],
+  "rules": {
+    "channel": {
+      "cutoff_A": 3.095965953313314,
+      "min_coordination_by_species": {
+        "Si": 2
+      },
+      "rationale": "Remove 0/1-coordinated dangling Si radicals on clipped nanosheet surfaces while retaining >=2-coordinated bridge/facet sites.",
+      "unlike_species_only": false
+    },
+    "contacts": {
+      "cutoff_A": 2.953144677982493,
+      "min_coordination_by_species": {
+        "W": 3
+      },
+      "rationale": "Remove <3-coordinated protruding W corner tips on free contact surfaces while exempting explicit 4.0 A semi-infinite continuation plug anchors.",
+      "unlike_species_only": false
+    },
+    "gate": {
+      "cutoff_A": 2.5590663761154806,
+      "min_coordination_by_species": {
+        "N": 3,
+        "Ti": 3
+      },
+      "rationale": "Remove <3-coordinated protruding corner Ti/N ions on rocksalt TiN facets while retaining (001)/(110)/stepped >=3-coordinated terminations and ~1:1 stoichiometry.",
+      "unlike_species_only": true
+    },
+    "spacers": {
+      "cutoff_A": 2.25,
+      "min_coordination_by_species": {
+        "N": 2,
+        "Si": 2
+      },
+      "rationale": "Remove 0/1-coordinated dangling N and Si radicals on torus-clipped a-Si3N4 surfaces (preventing unphysical N2 gas dimerization) while preserving the continuous Si-N network.",
+      "unlike_species_only": true
+    }
+  },
+  "schema": "bravais-bridge/conditioned-termination-and-anchoring@1"
+}

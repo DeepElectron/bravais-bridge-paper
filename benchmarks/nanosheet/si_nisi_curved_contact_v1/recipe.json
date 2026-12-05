@@ -1,0 +1,156 @@
+{
+  "authority": "The user's current request covers varied microscopic material and shape junctions. This is a new local synthetic construction addressing the documented missing curved NiSi/Si family; it does not retry an old interface or promote an old physical label. No remote or engine work is authorized by this recipe.",
+  "budget": {
+    "builder_calls": 1,
+    "engine_calls": 0,
+    "maximum_atoms_per_coordinate": 2000,
+    "maximum_cases": 3,
+    "maximum_enumerated_sites_per_case": 200000,
+    "maximum_local_wall_seconds": 30,
+    "maximum_output_bytes": 5000000,
+    "maximum_total_raw_atoms": 6000,
+    "optimizer_calls": 0,
+    "remote_calls": 0,
+    "retries": 0
+  },
+  "cases": [
+    {
+      "id": "planar",
+      "radius_A": null,
+      "sigma": 0
+    },
+    {
+      "id": "convex_r3",
+      "radius_A": 30.549,
+      "sigma": 1
+    },
+    {
+      "id": "concave_r3",
+      "radius_A": 30.549,
+      "sigma": -1
+    }
+  ],
+  "construction_policy": {
+    "coordinate_moves": 0,
+    "deletions": 0,
+    "phase_searches": 0,
+    "physical_credit": "NONE",
+    "rule": "Emit every eligible source identity once and preserve all contacts, including clashes. No deletions, additions outside the source enumeration, displacements, phase or gap search, stoichiometry balancing or replacement."
+  },
+  "geometry": {
+    "boundary_conditions": "Finite unpassivated X, arc and outer normal cuts. No anchors, restraints or relaxation.",
+    "cell_padding_A": 6.0,
+    "extrusion_X_A": 10.8619,
+    "geometry_authority": "An independently declared synthetic coupon with two 8 A layers, not measured device dimensions, process morphology or interface termination. The reference recipe supplies only the signed-region geometry convention.",
+    "mapping": "Planar: Y=s,Z=u. Curved: theta=s/R,r=R+sigma*u,Y=r*sin(theta),Z=sigma*(r*cos(theta)-R). Material-region boundaries curve; the native crystal coordinates do not.",
+    "material_order": [
+      "Si",
+      "NiSi"
+    ],
+    "membership": "0<=X<Lx; -L/2<=s<L/2; each material owns its half-open u interval. Require R+sigma*u>0 throughout each curved layer.",
+    "normal_boundaries_A": [
+      -8.0,
+      0.0,
+      8.0
+    ],
+    "normal_bounds_A": {
+      "NiSi": [
+        0.0,
+        8.0
+      ],
+      "Si": [
+        -8.0,
+        0.0
+      ]
+    },
+    "orientation_limit": "The planar center is NiSi(001)/Si(001) under this synthetic identity setting. It is not the old NiSi(010)/Si(001) coherent U0 hypothesis or an asserted real contact orientation.",
+    "pbc": [
+      false,
+      false,
+      false
+    ],
+    "reference_arc_length_A": 21.7238,
+    "source_orientation": "Identity for both sources in global X/Y/Z. Modern standard Pnma NiSi a,b,c axes map directly to X,Y,Z. No local rotation, lattice strain, source wrapping or coherent matching."
+  },
+  "implementation": {
+    "build_script": "build.py",
+    "build_script_sha256": "5dc972be79c0192d9452676c490669d25eff50ee9a11cfc3c1c1719d9d385bbd",
+    "execution": "Root must statically review and freeze the builder hash before one invocation. Existing attempt/product/terminal prevents a new invocation. Preserve every result and failure."
+  },
+  "independent_audit_budget": {
+    "audit_calls": 1,
+    "coordinate_outputs": 0,
+    "engine_calls": 0,
+    "maximum_local_wall_seconds": 30,
+    "maximum_output_bytes": 5000000,
+    "remote_calls": 0,
+    "retries": 0
+  },
+  "inputs": {
+    "geometry_reference": {
+      "path": "benchmarks/nanosheet/si_asi3n4_curved_contact_v1/recipe.json",
+      "sha256": "c7aca7f2638fa0c8cde8ce7ef1f72fe3a823f5e418d88a2f2c011835c8927022"
+    },
+    "nisi_admission": {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-bulk-source-admission.json",
+      "sha256": "5b62a745baf3d3e5ea33003f9d073ec50fa08ffcf625d66e37db733d02005206"
+    },
+    "nisi_xyz": {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-rabadanov-2002-pnma.extxyz",
+      "sha256": "3cd357c1c77a37eac621ea77710d80f1bcc5023b1cc4d7bf0d1a26b127a13573"
+    },
+    "site_sources": {
+      "path": "benchmarks/nanosheet/material-templates/gaa-construction-site-sources-v2.json",
+      "sha256": "522ff3a4940db6f39bbe75b9afb2e666afabda17c609ab16899633f458c09a1d"
+    }
+  },
+  "limits": [
+    "The bulk NiSi source is admitted; this interface, registry and termination are not physically admitted.",
+    "Native source preservation is not evidence of chemical bonding, acceptable force, stability or real device fidelity.",
+    "Three finite examples do not exhaust continuous shapes, orientations, material combinations or morphologies.",
+    "This independent construction gap does not replace the pending Si/a-Si3N4 force observation or authorize it."
+  ],
+  "question": "Can the admitted native Si and B31 NiSi sources be completely and faithfully instantiated in planar, convex and concave adjacent material regions, and what contacts and short distances does that construction actually produce?",
+  "readouts": {
+    "cross_material_contact_cutoff_A": 3.2,
+    "required": [
+      "complete source identity enumeration",
+      "source Cartesian base plus tile replay",
+      "material and element assignment",
+      "all finite 3D pair distances",
+      "all short-pair IDs and species",
+      "cross-material minimum and contact counts",
+      "Ni minus Si count inside NiSi region",
+      "exact FFF padded cell"
+    ],
+    "short_pair_cutoff_A": 1.4,
+    "source_networks": "No new NiSi chemical-bond cutoff is introduced. Source-distance network or physical bonding claims are outside this minimal geometry comparison.",
+    "strict_cutoffs": true,
+    "threshold_policy": "These are unchanged diagnostic distance definitions, not force or chemical acceptance thresholds. Retain every observed short pair."
+  },
+  "source_ids": {
+    "NiSi": "cod-1532040-nisi-pnma",
+    "Si": "si-diamond-construction"
+  },
+  "source_phases": {
+    "NiSi": [
+      0,
+      0,
+      0
+    ],
+    "Si": [
+      0,
+      0,
+      0
+    ]
+  },
+  "status": "FROZEN_SYNTHETIC_NATIVE_SOURCE_GEOMETRY_COMPARISON",
+  "visualization": {
+    "language": "English",
+    "local": "Center on the independently audited closest cross-material pair midpoint. Y/Z half-width 4 A; X half-width max(1.4 A,half the pair's X span+0.1 A). This is an explicit diagnostic view selection, not a model change.",
+    "maximum_local_wall_seconds": 30,
+    "maximum_output_bytes": 2000000,
+    "overview": "X=5.43095 +/-1.4 A slice, YZ=[-15,15] x [-12,12] A, fixed across all three cases.",
+    "short_pair_marking": "Rings only on endpoints of actual audited 3D pairs below 1.4 A. State complete model counts and visible/hidden endpoint counts; projected near overlap is not a 3D clash."
+  }
+}

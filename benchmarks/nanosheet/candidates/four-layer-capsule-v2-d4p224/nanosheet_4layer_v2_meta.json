@@ -1,0 +1,122 @@
+{
+  "artifact": {
+    "extxyz_path": "benchmarks/nanosheet/candidates/four-layer-capsule-v2-d4p224/nanosheet_4layer_v2.extxyz",
+    "extxyz_sha256": "c4d0154bdf8cedaf6b0dc2fca9d8d99447483e6ba21328c3e8afebbcbe26bf30"
+  },
+  "candidate_id": "four-layer-capsule-v2-w12-d4p224",
+  "cell_A": [
+    194.08,
+    109.28,
+    42.24287730613588
+  ],
+  "construction": {
+    "additional_z_pbc_cleanup_removals": {
+      "high_k": 2,
+      "metal_gate": 0
+    },
+    "imposed_z_strain": {
+      "high_k_eps_z": 0.039440878595863205,
+      "il_eps_z": -0.0010213963765649536,
+      "metal_gate_eps_z": -0.0037057239118897306
+    }
+  },
+  "execution_source": {
+    "latest_path_commit": "c1bd3babaf3fb90defbcdefaf7ebda1389479570",
+    "path": "benchmarks/nanosheet/four_layer_candidate_v2.py",
+    "plan_path": "benchmarks/nanosheet/four-layer-candidate-v2-plan.json",
+    "plan_sha256": "61c04b3c1869dad9b322781602d5a13eff76b2b4e59b4dff1a874ca25f099d2b",
+    "sha256": "3cf143fd4fa80a4fdd88df39d8bfdb461a6261e61176ca6f5a26def24e02309f"
+  },
+  "inventory": {
+    "high_k": {
+      "atom_count": 19903,
+      "element_counts": {
+        "Hf": 6679,
+        "O": 13224
+      }
+    },
+    "il_oxide": {
+      "atom_count": 1091,
+      "element_counts": {
+        "O": 728,
+        "Si": 363
+      }
+    },
+    "metal_gate": {
+      "atom_count": 16072,
+      "element_counts": {
+        "N": 8036,
+        "Ti": 8036
+      }
+    },
+    "si_core": {
+      "atom_count": 9306,
+      "element_counts": {
+        "Si": 9306
+      }
+    }
+  },
+  "minimum_distances": {
+    "adjacent_region_pbc_A": {
+      "high_k__metal_gate": 2.5176785925597516,
+      "il_oxide__high_k": 2.5006400745836537,
+      "si_core__il_oxide": 2.5001366828141673
+    },
+    "global_pbc_A": 1.5472392766776568,
+    "global_pbc_atom_ids": [
+      10272,
+      10284
+    ],
+    "global_pbc_image_z": 0
+  },
+  "nonclaims": [
+    "The resolved approximately 4.2243 nm periodic slice is not equivalent to the requested or archived 4.99 nm slice.",
+    "HfO2 and TiN remain geometric placeholders; no W atoms are generated.",
+    "No physical interface, free surface, port, contact, termination, phase stability, strain, stress, or process fidelity is established.",
+    "No potential, minimization, MD, DFT, H, or OH operation is executed.",
+    "A passing candidate is one calibration scene, not unrestricted arbitrary-geometry validation."
+  ],
+  "parameters": {
+    "W_si_nm": 12.0,
+    "metal_nm": 1.0,
+    "nm_per_model_unit": 11.98,
+    "requested_depth_nm": 4.99,
+    "resolution_policy": "Nearest Si-repeat count that also fits an integer source-glass z period with at most 2% source-glass strain. The requested 4.99 nm is not an identity requirement; the resolved depth is a new explicit construction choice and must not be called 4.99 nm.",
+    "resolved_depth_A": 42.24287730613588,
+    "resolved_depth_nm": 4.224287730613588,
+    "resolved_minus_requested_depth_A": -7.657122693864125
+  },
+  "pbc": [
+    "F",
+    "F",
+    "T"
+  ],
+  "representation": {
+    "contains_w_atoms": false,
+    "high_k": "GEOMETRIC_PLACEHOLDER",
+    "il_oxide": "PREASSEMBLED_GLASS_CONSTRUCTION_FIXTURE",
+    "metal_gate": "GEOMETRIC_PLACEHOLDER",
+    "physical_credit": "NONE",
+    "si_core": "CRYSTALLINE_CONSTRUCTION_FIXTURE"
+  },
+  "schema": "bravais-bridge/four-layer-candidate-meta@2",
+  "source_refs": {
+    "archived_v1_negative_result": {
+      "path": "benchmarks/nanosheet/four-layer-scene-audit-result.json",
+      "sha256": "c135759e8e5075febda4eb021fbac04f9611ef18c2b126961f6281f0aefa892f"
+    },
+    "builder": {
+      "path": "benchmarks/nanosheet/nanosheet_gen.py",
+      "sha256": "497615a94579a5c9a39ca5bd3a5b965d237311f3dbcf0e98a8320fc608380699"
+    },
+    "device_spec": {
+      "path": "benchmarks/nanosheet/device-spec-ibm-nanosheet.json",
+      "sha256": "044b60c43cb8ecf7f22efb79eb5abb79386322ca264c4d8cd8e4df5b3f56023b"
+    },
+    "source_glass": {
+      "path": "benchmarks/s5/_g1v3/v3_s11.dump",
+      "sha256": "5c622dcbf1838936cf3dca46af4e96ab27c6c0a5699d2e428a743e105defe71e"
+    }
+  },
+  "status": "CONSTRUCTION_CANDIDATE_ONLY"
+}

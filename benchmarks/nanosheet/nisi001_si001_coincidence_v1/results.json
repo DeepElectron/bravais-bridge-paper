@@ -1,0 +1,252 @@
+{
+  "candidate_archive_sha256": "722b6ce1365cb81586573a04552919c6220bab31df2265cac24d9c35b9d8557f",
+  "elapsed_seconds": 0.4220025830436498,
+  "hard_pass_count": 2,
+  "hard_record_ids": [
+    3,
+    31
+  ],
+  "inputs": {
+    "benchmarks/nanosheet/material-templates/gaa-construction-site-sources-v2.json": "522ff3a4940db6f39bbe75b9afb2e666afabda17c609ab16899633f458c09a1d",
+    "benchmarks/nanosheet/si_nisi_curved_contact_v1/independent-audit.json": "30c67ded393c8c8ba2e0434b8297702308c05b4677e422fee053d693719e27be",
+    "benchmarks/nanosheet/si_nisi_curved_contact_v1/product/source-cells.json": "a16a1bd80bafd382502f03a5558e7f784e7b9c3431a130016d812dee93623632",
+    "benchmarks/nanosheet/si_nisi_curved_contact_v1/recipe.json": "a57991a17fa865ec30214772a7622b9b197b1115b2dc9bd396bc9dfaa19d506f",
+    "benchmarks/nanosheet/spacer_contact_source_v2/nisi-bulk-source-admission.json": "5b62a745baf3d3e5ea33003f9d073ec50fa08ffcf625d66e37db733d02005206",
+    "benchmarks/nanosheet/spacer_contact_source_v2/nisi-rabadanov-2002-pnma.extxyz": "3cd357c1c77a37eac621ea77710d80f1bcc5023b1cc4d7bf0d1a26b127a13573",
+    "benchmarks/nanosheet/spacer_contact_source_v2/nisi_si_coincidence_v1/search_coincidence.py": "f6221a0e9d79ac504ba7cd1e0c144145ad968247bffa1f11ed24f04559fe6607"
+  },
+  "limits": [
+    "Fixed central NiSi(001)/Si(001) plane; no local tangent matching along a curve.",
+    "A complete integer enumeration only within the stated determinant, strain, shear, twist and bulk atom-proxy limits.",
+    "Equivalent matrices are descriptions, not independent physical interfaces.",
+    "No termination, phase, gap, atom coordinates, force, energy or physical validation is produced.",
+    "The existing curved collisions and all pending user authorizations are unchanged."
+  ],
+  "minimum_proxy_hard_examples": [
+    {
+      "HNF_NiSi": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "HNF_Si": [
+        [
+          6,
+          5
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "area_strain": 0.026260691577618456,
+      "branch": "nisi001_si001_current_sources",
+      "deformation_2x2": [
+        [
+          1.0494183799659917,
+          -1.0662086008224547e-16
+        ],
+        [
+          0.0,
+          0.9779328351490053
+        ]
+      ],
+      "det_NiSi": 5,
+      "det_Si": 6,
+      "effective_supercell_matrix_Si": [
+        [
+          1,
+          3
+        ],
+        [
+          -1,
+          3
+        ]
+      ],
+      "hard_pass": true,
+      "log_strain_offdiagonal": 0.0,
+      "maximum_absolute_principal_strain": 0.04941837996599174,
+      "minimum_slab_atom_proxy": 304,
+      "passes_shear": true,
+      "passes_twist": true,
+      "preferred_pass": false,
+      "principal_engineering_strains": [
+        -0.02206716485099469,
+        0.04941837996599174
+      ],
+      "record_id": 3,
+      "reduced_supercell_matrix_NiSi": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "reduced_supercell_matrix_Si_before_correspondence": [
+        [
+          1,
+          3
+        ],
+        [
+          -1,
+          3
+        ]
+      ],
+      "relative_SL2Z_correspondence": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_twist_deg": 0.0,
+      "singular_stretches": [
+        0.9779328351490053,
+        1.0494183799659917
+      ],
+      "stretch_shear": 0.0
+    }
+  ],
+  "normal_repeat_thicknesses_A": {
+    "NiSi": 22.4376,
+    "Si": 32.5857
+  },
+  "pareto_equivalence_groups": [
+    {
+      "record_ids": [
+        3
+      ],
+      "slab_atom_proxy": 304,
+      "strain_equivalence_value": 0.049418379966
+    }
+  ],
+  "policy": {
+    "area_prefilter_roundoff": 1e-14,
+    "coordinate_outputs": 0,
+    "det_NiSi_max": 12,
+    "det_Si_max": 64,
+    "engine_calls": 0,
+    "maximum_absolute_principal_strain": 0.05,
+    "maximum_absolute_twist_deg": 0.5,
+    "maximum_output_bytes": 3000000,
+    "maximum_stretch_shear": 0.03,
+    "maximum_wall_seconds": 60,
+    "pareto_metrics": [
+      "slab_atom_proxy",
+      "maximum_absolute_principal_strain"
+    ],
+    "preferred_strain": 0.03,
+    "proxy_definition": "32*det_NiSi+24*det_Si: four pure c repeats of NiSi and six pure a repeats of Si; a bulk volume proxy, not an emitted curved model count.",
+    "retries": 0,
+    "roundoff_tolerance": 1e-12,
+    "search_calls": 1,
+    "slab_atom_proxy_max": 512,
+    "strain_equivalence_decimal_places": 12
+  },
+  "preferred_pass_count": 0,
+  "preferred_record_ids": [],
+  "source_translation_checks": {
+    "NiSi": {
+      "basis_sites": 8,
+      "normal_axis": [
+        0,
+        0,
+        1
+      ],
+      "same_species_permutations_under_two_surface_translations": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    "Si": {
+      "basis_sites": 8,
+      "normal_axis": [
+        0,
+        0,
+        1
+      ],
+      "same_species_permutations_under_two_surface_translations": [
+        [
+          6,
+          5,
+          8,
+          7,
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          6,
+          5,
+          8,
+          7,
+          2,
+          1,
+          4,
+          3
+        ]
+      ]
+    }
+  },
+  "statistics": {
+    "HNF_NiSi": 127,
+    "HNF_Si": 3403,
+    "HNF_cell_pairs": 899,
+    "SL2Z_correspondences_tested": 288,
+    "determinant_pairs_admitted": 7
+  },
+  "status": "COMPLETE_NEW_NISI001_INTEGER_SEARCH",
+  "stretch_envelope_records": 32,
+  "surface_bases_A": {
+    "NiSi": [
+      [
+        5.1752,
+        0.0
+      ],
+      [
+        0.0,
+        3.3321
+      ]
+    ],
+    "Si": [
+      [
+        2.715475,
+        -2.715475
+      ],
+      [
+        2.715475,
+        2.715475
+      ]
+    ]
+  }
+}

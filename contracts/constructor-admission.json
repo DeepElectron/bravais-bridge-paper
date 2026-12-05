@@ -1,0 +1,743 @@
+{
+  "schema": "bravais-bridge/constructor-admission@1",
+  "policy_status": "ENFORCED_FOR_NEW_ARTIFACTS",
+  "note": "G18 向前适用：新 .data 工件只接受 ADMITTED_NATIVE 构造器并必须发不可变 as-built 侧车。LEGACY_ONLY 只作库存封存，不授权新发射；执行前已启动的三项作业仅在 grandfathered_jobs 精确哈希范围内存续，不得倒签。",
+  "admitted": [
+    {
+      "id": "grace-e2e-v1-input",
+      "path": "benchmarks/e2e/grace_e2e_v1_input.py",
+      "sha256": "0575a7c14af78fa82cf6d2ac979dc3275edd2753fd677a24e79cde9174cac1b3",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/e2e/grace_e2e_v1_smoke/inputs/e2e-v3c-native.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5",
+        "T-1",
+        "T-2",
+        "T-3",
+        "T-4",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4",
+        "X-4",
+        "X-5",
+        "X-6"
+      ],
+      "not_applicable": {
+        "P-1": "构造器只发有限 data/meta/sidecar；新生产 deck 的 boundary f f f 必须由冻结发射包独立验证。",
+        "P-2": "本工件三轴有限且没有声明周期轴，不存在多材料晶格公度命题。",
+        "P-3": "本工件不做周期折叠；连续 ID、15 Å 盒边余量和全局近对由 U-2/T-1 约束。",
+        "P-4": "本工件不做周期折叠，不存在跨周期缺层；共形壳连续性由 G-4/T-2/T-3/T-4 直接检查。",
+        "P-5": "没有周期切面；有限 T 节点和共形壳的外表面本来就是自由表面。",
+        "X-2": "弯臂有意施加 κt=0.03 的有限应变映射，写盘最短键不应等于未弯晶体键长；U-1 以显式 a0 和确定性弯曲近对作长度锚。",
+        "O-1": "本地确定性重放不是长任务；后续 GRACE/HPC 作业由独立 wrapper 提供 flush、heartbeat 和硬墙时。"
+      }
+    },
+    {
+      "id": "nanosheet-p1",
+      "path": "benchmarks/nanosheet/nanosheet_gen.py",
+      "sha256": "497615a94579a5c9a39ca5bd3a5b965d237311f3dbcf0e98a8320fc608380699",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/nanosheet/nanosheet_p1.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "T-1",
+        "T-2",
+        "T-3",
+        "T-4",
+        "P-2",
+        "P-3",
+        "P-4",
+        "P-5",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-2",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4",
+        "X-6"
+      ],
+      "not_applicable": {
+        "G-5": "phase1 工件明确是沿电流方向的共同周期代表片，不声称实现 device-spec 的完整有限 view-depth；实际片深与排除范围写入 sidecar。",
+        "P-1": "本构造器只产 data/meta/sidecar，不产 LAMMPS deck；使用方 deck 的 boundary 由 launch/preflight 另行检查。",
+        "O-1": "本地确定性构造约 2 秒，不是长任务；无心跳适用域。",
+        "X-4": "直纳米片，无弯曲映射；T1 正确返回 NOT_APPLICABLE。",
+        "X-5": "直纳米片，无弯曲中性面。"
+      }
+    },
+    {
+      "id": "p1-columnar-texture",
+      "path": "benchmarks/p1/columnar_texture_sample.py",
+      "sha256": "732d8395e0c1764dde9a5491eaf22d20242f59542dde49b34d9a2d3431bffa96",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/p1/columnar12.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5",
+        "T-1",
+        "T-3",
+        "P-3",
+        "P-4",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4"
+      ],
+      "not_applicable": {
+        "T-2": "未弛豫 Voronoi 晶界按构造必含自由体积，金刚石空洞半径门没有相同 estimand；以 U-3 密度、T-3 几何内域和 P-4 无延展自缝约束，但不冒充 T-2。",
+        "T-4": "多晶构造有意新建跨粒界面，跨粒近对不可能等于单晶源基线；T-1 只锁硬下限，正式晶界须经另行预注册弛豫。",
+        "P-1": "本构造器只产 data/meta/sidecar，不产 LAMMPS deck；使用方必须在发射清单中另验 boundary p p p。",
+        "P-2": "随机 xy 方位与盒不晶格公度；工件声称的是周期 Voronoi 多晶而非单晶跨面延拓。P-4 强制每个晶粒不触自身像，使盒面只能形成异粒真实 GB。",
+        "P-5": "无共形雕刻或自由表面，周期切面不参与表面处理。",
+        "X-2": "全局最小对距包含有意新建的未弛豫 GB 接触，不应等于单晶键长；T-3 另证几何内域 4 配位，X-2 的全局口径不适用。",
+        "O-1": "固定样本本地约 2 秒生成，不是长任务，无心跳适用域。",
+        "X-4": "无弯曲映射。",
+        "X-5": "无弯曲中性面。",
+        "X-6": "三向周期体多晶，无曲面或自由表面。"
+      }
+    },
+    {
+      "id": "p1-pit9-sigma5-input",
+      "path": "benchmarks/p1/pit9_sigma5_input.py",
+      "sha256": "6239b90e34661f3f9a5213d347e5f450c1cbdd5ff6b50081a5607c4b5907853b",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/p1/pit9_sigma5.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5",
+        "T-1",
+        "T-3",
+        "P-2",
+        "P-3",
+        "P-4",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4"
+      ],
+      "not_applicable": {
+        "T-2": "未弛豫晶界有意含界面自由体积，金刚石空洞半径门会混淆物理 GB 与延展空缺；P-4 另以共同周期和循环层间隙排除周期缝。",
+        "T-4": "双晶有意引入源单晶中不存在的跨界近对；T-1 锁 2.0 Å 硬下限，T-3 锁两侧体相内域。",
+        "P-1": "构造器只发 data/meta/sidecar；生产 deck 的 boundary p p p 由发射清单和已提交 deck 单独锁定。",
+        "P-5": "三向周期体双晶，无自由表面、共形雕刻或端盖。",
+        "X-2": "全局最小对距包含有意的跨 GB 接触，不应等于单晶键长；U-1 在两块保守体相内域逐原子验证理论键长锚。",
+        "O-1": "固定 1840 原子输入在本地秒级生成，不是长任务；后续退火由独立发射清单提供心跳。",
+        "X-4": "平直双晶，无弯曲映射。",
+        "X-5": "平直双晶，无弯曲中性面。",
+        "X-6": "平直周期晶界，无曲面或自由表面。"
+      }
+    },
+    {
+      "id": "m3-pit9-time-input",
+      "path": "benchmarks/s2/m3/pit9_m3_input.py",
+      "sha256": "1c83178e215dc0c16abf4cc0ccbde9be9b06e7226325c444d20336ec2b187680",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/s2/m3/pit9_m3_inputs/model.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5",
+        "T-1",
+        "T-3",
+        "T-4",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4",
+        "X-4",
+        "X-5",
+        "X-6"
+      ],
+      "not_applicable": {
+        "T-2": "梁与壳之间 2.5 Å 是显式界面间隔，非延展空缺；非晶壳也没有金刚石空洞半径 estimand。G-3/T-3/T-4 分别约束层间距、配位上界和源近对，但不冒充通用空洞门。",
+        "P-1": "构造器只发有限 data/meta/sidecar；生产 deck 的 boundary f f f 由冻结发射包另行强制。",
+        "P-2": "本工件三轴有限且无声明周期轴，不存在多材料晶格公度命题。",
+        "P-3": "本工件不做周期折叠；连续 ID、15 Å 盒边余量和全局近对由 U-2/T-1 约束。",
+        "P-4": "本工件不做周期折叠，不存在跨周期缺层；共形壳连续性由 G-4/T-3/T-4 直接检查。",
+        "P-5": "没有周期切面；有限梁和共形壳的外表面本来就是自由表面。",
+        "X-2": "梁有意施加 κt=0.03 的有限应变弯曲，写盘最短键不应等于未弯晶体键长；U-1 改以确定性的 T3 修正后长度锚抓单位/映射漂移。",
+        "O-1": "本地确定性构造不是长任务；后续 900 K 轨迹由独立远程 wrapper 提供 flush/heartbeat 与硬墙。"
+      }
+    },
+    {
+      "id": "p1-star5-dft-spacing-input",
+      "path": "benchmarks/p1/star5_dft_spacing.py",
+      "sha256": "b6f33205722110548e05906df86342be1d169a61cefbae361893ae2f9881bfd9",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/p1/star5_dft_inputs/r[2468]_gb.data",
+        "benchmarks/p1/star5_dft_inputs/r[2468]_bulk.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5",
+        "T-1",
+        "P-1",
+        "P-2",
+        "P-3",
+        "P-4",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-2",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4"
+      ],
+      "not_applicable": {
+        "T-2": "未弛豫晶界有意含界面自由体积，且最短 r2 不具备可分离的体相空洞内域；用共同周期、循环层间隙、密度差额和配对 bulk 约束构造，但不把空洞门冒充同一 estimand。",
+        "T-3": "r2 两晶界仅隔一个晶格常数，没有与界面影响可分离的保守配位内域；源晶格归属、近对和周期层门仍强制，SW 弛豫的数值收敛由响应门另验。",
+        "T-4": "GB 工件有意新建跨取向界面，源单晶不存在对应跨界近对；T-1 锁硬下限，X-2 恰证 tau=0 系列最小对距仍等于体相键长。",
+        "P-5": "全部工件是三向周期正交体，没有自由表面、共形雕刻或端盖。",
+        "O-1": "确定性输入生成是本地秒级任务；远端 SW/DFT 长任务由独立执行器的 60 秒 heartbeat 和发射清单约束。",
+        "X-4": "平直双晶或完美 bulk，无弯曲映射。",
+        "X-5": "平直双晶或完美 bulk，无弯曲中性面。",
+        "X-6": "平直三向周期晶界/体相，没有曲面或自由表面。"
+      }
+    },
+    {
+      "id": "p1-g52-intercalibration-input",
+      "path": "benchmarks/p1/g52_intercalibration.py",
+      "sha256": "9dca77a9dffce93eefe669f0a7e078271015fd1f71d474cdf1ed36d94c496fb3",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/p1/_g52_intercalibration/cases/*/input.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5",
+        "T-1",
+        "P-1",
+        "P-3",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4",
+        "X-4",
+        "X-5",
+        "X-6"
+      ],
+      "not_applicable": {
+        "T-2": "G52 输入同时包含自由表面弯梁和有意晶界；空洞半径无法统一区分物理表面/晶界与缺陷，数值响应另受收敛和过剩能门约束。",
+        "T-3": "互标对象是完整有限梁或最短 r2 周期双晶，部分案例没有与表面/界面可分离的统一保守配位内域；原生源侧车与终态数值门继续保留。",
+        "T-4": "弯曲有意改变源近对，双晶有意新建跨界近对；T-1 锁硬下限，逐坐标 SHA 锁定声明变换。",
+        "P-2": "梁为非周期 s s s；双晶公度性已由逐 SHA 绑定的 star5 原生输入侧车证明，格式适配器不再创建新晶格关系。",
+        "P-4": "梁没有周期轴；双晶周期层完整性已由 star5 原生源侧车证明，零电荷列适配不改变坐标。",
+        "P-5": "G52 不做共形雕刻或端盖；梁自由表面与双晶周期界面均是冻结输入的目标边界。",
+        "X-2": "弯梁有限应变后最短键不应等于未弯键长；双晶的 X-2 已在原生源侧车逐案证明，适配器以坐标 SHA 保持不变。",
+        "O-1": "构造/格式适配本身是本地秒级准备；后续 MPI 最小化的原始日志、终态与不可重试策略由 G52 响应执行器独立记录。"
+      }
+    },
+    {
+      "id": "s5-g1-strict-look2-input",
+      "path": "benchmarks/s5/g1_look2_prepare.py",
+      "sha256": "aa463e3c38d3df4c934ab37340cc09f1f84caef1275ee2564c601513556abf6d",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/s5/g1_look2_inputs/g1l2_beta.data"
+      ],
+      "required_checks": [
+        "G-1",
+        "G-2",
+        "G-3",
+        "G-4",
+        "G-5",
+        "T-1",
+        "T-2",
+        "T-3",
+        "P-1",
+        "P-2",
+        "P-3",
+        "P-4",
+        "C-1",
+        "C-2",
+        "C-3",
+        "X-1",
+        "X-2",
+        "X-3",
+        "U-1",
+        "U-2",
+        "U-3",
+        "V-1",
+        "V-2",
+        "V-3",
+        "V-4",
+        "O-1"
+      ],
+      "not_applicable": {
+        "T-4": "本构造器直接定义解析 beta-cristobalite 源晶格，不从另一个原子源做平铺/雕刻变换；源结构不存在的近对没有独立 estimand，T-1/P-3/X-2 直接锁写盘近对与理论键长。",
+        "P-5": "三向周期均匀体相，不做共形雕刻、自由表面处理或端盖生成。",
+        "X-4": "平直周期体相起点，无弯曲映射。",
+        "X-5": "平直周期体相起点，无弯曲中性面。",
+        "X-6": "平直三向周期体相，无曲面或自由表面。"
+      }
+    },
+    {
+      "id": "www-construction-v2",
+      "path": "benchmarks/mlip/www_construction_v2.py",
+      "sha256": "eb6c2cacd3c75b7f824482ed0fa28200533cc5e69f4acb329e039a03b51785e9",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_construction_v2/response/www-v2-seed101.data"
+      ],
+      "required_checks": [
+        "G-1", "G-2", "G-3", "G-4", "T-1", "T-3", "T-4",
+        "P-2", "P-3", "C-1", "C-2", "C-3", "U-1", "U-2", "U-3",
+        "V-1", "V-2", "V-3", "V-4", "O-1"
+      ],
+      "not_applicable": {
+        "G-5": "本工件是新的非晶源几何，不查询或插值 certified_tables；后续材料响应另由 MLIP/DFT 门约束。",
+        "T-2": "1.4 Å 源碰撞、精确配位与二元环门只验证构造安全；玻璃内禀空隙没有已冻结可分离的延展空缺阈值，故不冒充 void estimand。",
+        "P-1": "构造器只写 LAMMPS data/receipt/sidecar，不写执行 deck；未来消费者的 boundary 命令由发射门另验。",
+        "P-4": "三向周期非晶网络没有晶体层序或可定义的周期层间隙；P-2/P-3 仍约束盒公度与回绕。",
+        "P-5": "均匀三向周期体相，不做自由表面、共形雕刻或端盖。",
+        "X-1": "不施加旋转矩阵或坐标系映射；从 cubic WWW 盒直接输出同一笛卡尔坐标。",
+        "X-2": "目标是非晶连续随机网络，不存在应等于晶体理论键长的晶格锚；Si-O/配位/最短距由直接几何门约束。",
+        "X-3": "非晶体相没有晶向声明或 orientation 元数据；不得向后续晶体/器件传播取向信用。",
+        "X-4": "平直周期体相，无弯曲映射。",
+        "X-5": "平直周期体相，无弯曲中性面。",
+        "X-6": "平直三向周期体相，无曲面或自由表面。"
+      }
+    },
+    {
+      "id": "www-construction-v3",
+      "path": "benchmarks/mlip/www_construction_v3.py",
+      "sha256": "3694a265275756dbe6e425e200ba258a2443f50cdfcb01764dda31628d7049a3",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": [
+        "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_construction_v3/response/www-v3-seed103.data"
+      ],
+      "required_checks": [
+        "G-1", "G-2", "G-3", "G-4", "T-1", "T-3", "T-4",
+        "P-2", "P-3", "C-1", "C-2", "C-3", "U-1", "U-2", "U-3",
+        "V-1", "V-2", "V-3", "V-4", "O-1"
+      ],
+      "not_applicable": {
+        "G-5": "本工件是新的非晶源几何，不查询或插值 certified_tables；后续材料响应另由 MLIP/DFT 门约束。",
+        "T-2": "1.4 Å 碰撞、成键域、精确配位与二元环只验证构造安全；不冒充玻璃延展空缺 estimand。",
+        "P-1": "构造器只写 data/checkpoint/receipt/sidecar，不写执行 deck；未来消费者的 boundary 由发射门另验。",
+        "P-4": "三向周期非晶网络没有晶体层序或可定义的周期层间隙。",
+        "P-5": "均匀三向周期体相，不做自由表面、共形雕刻或端盖。",
+        "X-1": "不施加旋转矩阵或坐标系映射。",
+        "X-2": "非晶连续随机网络没有晶体理论键长锚；直接几何门约束成键、非键、Si-O 与配位。",
+        "X-3": "非晶体相没有晶向声明或 orientation 元数据。",
+        "X-4": "平直周期体相，无弯曲映射。",
+        "X-5": "平直周期体相，无弯曲中性面。",
+        "X-6": "平直三向周期体相，无曲面或自由表面。"
+      }
+    },
+    {
+      "id": "www-construction-v4",
+      "path": "benchmarks/mlip/www_construction_v4.py",
+      "sha256": "5f5b15bad81f83b4993228b3501446843784fbf51b9fb98b88a0827cc02c07e1",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": ["benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_construction_v4/response/www-v4-seed107.data"],
+      "required_checks": ["G-1", "G-2", "G-3", "G-4", "T-1", "T-3", "T-4", "P-2", "P-3", "C-1", "C-2", "C-3", "U-1", "U-2", "U-3", "V-1", "V-2", "V-3", "V-4", "O-1"],
+      "not_applicable": {
+        "G-5": "新非晶源几何不查询 certified_tables；材料响应另由 MLIP/DFT 门约束。",
+        "T-2": "碰撞、成键域、精确配位与二元环只验证构造安全，不冒充玻璃延展空缺 estimand。",
+        "P-1": "只写 data/checkpoint/receipt/sidecar，不写执行 deck。",
+        "P-4": "三向周期非晶网络没有晶体层序或周期层间隙。",
+        "P-5": "均匀周期体相，不做自由表面、雕刻或端盖。",
+        "X-1": "不施加旋转或坐标映射。",
+        "X-2": "非晶网络没有晶体理论键长锚；直接几何门约束全部近对。",
+        "X-3": "非晶体相没有晶向声明。",
+        "X-4": "平直周期体相，无弯曲映射。",
+        "X-5": "平直周期体相，无弯曲中性面。",
+        "X-6": "平直周期体相，无曲面或自由表面。"
+      }
+    },
+    {
+      "id": "www-construction-v5",
+      "path": "benchmarks/mlip/www_construction_v5.py",
+      "sha256": "51ebd88a9ee1b851aca2cd1b00db26b3dc2ef3eb29aff29381719fd4c6ac29a0",
+      "status": "ADMITTED_NATIVE",
+      "output_globs": ["benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_construction_v5/response/www-v5-seed127.data"],
+      "required_checks": ["G-1","G-2","G-3","G-4","T-1","T-3","T-4","P-2","P-3","C-1","C-2","C-3","U-1","U-2","U-3","V-1","V-2","V-3","V-4","O-1"],
+      "not_applicable": {
+        "G-5":"新非晶源几何不查询 certified_tables；材料响应另由 MLIP/DFT 门约束。",
+        "T-2":"成键/非键/碰撞/配位门只验证构造安全，不冒充延展空缺 estimand。",
+        "P-1":"只写 data/checkpoint/receipt/sidecar，不写执行 deck。",
+        "P-4":"三向周期非晶网络没有晶体层序或周期层间隙。",
+        "P-5":"均匀周期体相，不做自由表面、雕刻或端盖。",
+        "X-1":"不施加旋转或坐标映射。",
+        "X-2":"非晶网络没有晶体理论键长锚；直接几何门约束近对。",
+        "X-3":"非晶体相没有晶向声明。",
+        "X-4":"平直周期体相，无弯曲映射。",
+        "X-5":"平直周期体相，无弯曲中性面。",
+        "X-6":"平直周期体相，无曲面或自由表面。"
+      }
+    }
+  ],
+  "legacy_only": [
+    {
+      "id": "legacy-e2e-e2e-pilot",
+      "path": "benchmarks/e2e/e2e_pilot.py",
+      "sha256": "667a70d224b9e47a1aad156129cab45f0f6aff8c4c8c85b8ca38e1d59d91a0bc",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-e2e-e2e-v3-build",
+      "path": "benchmarks/e2e/e2e_v3_build.py",
+      "sha256": "6dc5b28cd3608b7d57793c7007b290ef784ae6fada8e3645a53b27300d93a51a",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-p1-csl-bicrystal",
+      "path": "benchmarks/p1/csl_bicrystal.py",
+      "sha256": "4987c23a897594b0966b7c9d595fee690fb391419cdd7d5d6aa95cbeebcb1fad",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-p1-poly-gen",
+      "path": "benchmarks/p1/poly_gen.py",
+      "sha256": "e5b9fbd5834ee22d25e587bab0c4ea591cb9e8acdfbd976d25015d21db1c0896",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-p1-sigma3-twin-sw",
+      "path": "benchmarks/p1/sigma3_twin_sw.py",
+      "sha256": "f2c68a1b87d162bc8f4ee3e24b7c568a3a003d3851b3bc40f2d789a2f1552b7c",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-p1-sigma5-sw-vs-lit",
+      "path": "benchmarks/p1/sigma5_sw_vs_lit.py",
+      "sha256": "af70cb76bb865c0faac20188c964043916da89fc5de06f74af0c5df405da2df2",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b4-b4-t3-basin-v2",
+      "path": "benchmarks/s2/b4/b4_t3_basin_v2.py",
+      "sha256": "ffbce45d6d6369510969534a2fe261ecd5b43a0de9d995fe46f972f7a0fb9817",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b4-calibrate-potential",
+      "path": "benchmarks/s2/b4/calibrate_potential.py",
+      "sha256": "63dc9804c60f6abf250614da5b2ad4c3610adfd03f539dfeb262a5e86fbe4452",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b4-reaxff-cost-pilot",
+      "path": "benchmarks/s2/b4/reaxff_cost_pilot.py",
+      "sha256": "daa3997da4160f5425b3f9d52e0de7a888a88326c7ad38245c124a9b20b3c08c",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b4-run-pilot",
+      "path": "benchmarks/s2/b4/run_pilot.py",
+      "sha256": "085622625a786aa931da77da0c9e78f7205429e089d2b8324a592bcee6828369",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b4-surface-stress-check",
+      "path": "benchmarks/s2/b4/surface_stress_check.py",
+      "sha256": "d818a267219b5dbda61951c5fe5c28f22de0475792a77fb69d388fbb22f94b6e",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b6-b4lite-fill",
+      "path": "benchmarks/s2/b6/b4lite_fill.py",
+      "sha256": "d7690413809e7210f28c5b4d7126aa32703977322f88ff6cb527d80e8b1a8313",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b6-b6-3d-basin",
+      "path": "benchmarks/s2/b6/b6_3d_basin.py",
+      "sha256": "569e506fe5c43bf04f1c130e921b87725256ce0a53147c029f443d460a22a0bd",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b6-b6-decay",
+      "path": "benchmarks/s2/b6/b6_decay.py",
+      "sha256": "1481090f50ac839fcf11c0ad9bc7ce0f25d0d1d36ee8de369542eaabf9e7b6fe",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b6-b6-gamma",
+      "path": "benchmarks/s2/b6/b6_gamma.py",
+      "sha256": "14f6010d8af8167dd5e5208fcd55566e3022407cb1cadd4aeb71ca89ddfd644e",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b6-b6-junction-seed",
+      "path": "benchmarks/s2/b6/b6_junction_seed.py",
+      "sha256": "7f6f0d0b3bf3b778d366cbfd8c3d56376ee26d43645f6346e2dc97fdd25306c1",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b6-b6-pilot",
+      "path": "benchmarks/s2/b6/b6_pilot.py",
+      "sha256": "7bbde71980acf96f89a198fa6cf46315144f965be9dc25e1cf32d37e94a83a9e",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b6-b6-pilot-v2",
+      "path": "benchmarks/s2/b6/b6_pilot_v2.py",
+      "sha256": "33bc3afe22b1cf5ed92e33c7cdee5e721b35d7ef4c14486e76b4a973e1e2b2d1",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b7-b7-thermal",
+      "path": "benchmarks/s2/b7/b7_thermal.py",
+      "sha256": "969247f29863828d8c3fa53b0caea90fae4c61bf87460ccfae4b23e8f527b4c0",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b7-b-clamp",
+      "path": "benchmarks/s2/b7/b_clamp.py",
+      "sha256": "ddaaaba658f08aee9ef557911bf8ad26c35d52060258d07e4907e6680007c83f",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-b8-b8-bend-gen",
+      "path": "benchmarks/s2/b8/b8_bend_gen.py",
+      "sha256": "72c67a92d7e4a10ec790fc21626480d8c52867649ad1d2c0e776bc0a941c0681",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-m1-m1-tnode",
+      "path": "benchmarks/s2/m1/m1_tnode.py",
+      "sha256": "066ff496e721974570dc0b21213dce639ed1d2599060eae083a39b71d9781c95",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-m1-m2-bentnode",
+      "path": "benchmarks/s2/m1/m2_bentnode.py",
+      "sha256": "86f002a84e552dfb70d214e19af20a6515e72295e1ab102d6e6eabe6902b3c13",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s2-m3-g62-dft-quartz-anchor-v1",
+      "path": "benchmarks/s2/m3/g62_dft_quartz_anchor_v1.py",
+      "sha256": "02cb7097fe4101577bad88caaa73d60bd6da2d5d66e38cb88403bda60c5c321a",
+      "status": "LEGACY_ONLY",
+      "reason": "保守扫描命中其系统临时目录内的五份 LAMMPS 零步输入 writer；这些 .data 在响应结束前销毁，不进入仓库、不作独立证据，也不得发布或供其它作业消费。唯一可入库工件是受预注册 plan/实现/输入 SHA 约束的响应 JSON；本登记不把临时 writer 倒签为 V-4 原生构造器。"
+    },
+    {
+      "id": "legacy-s2-m3-m3-shell",
+      "path": "benchmarks/s2/m3/m3_shell.py",
+      "sha256": "6ff6d8de96d36ef206dea733f98258adb194f71956dd9b41fc9ca2c17fba0704",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s5-g1-pilot",
+      "path": "benchmarks/s5/g1_pilot.py",
+      "sha256": "897e050528377177113df48e49151614e540d8d02411eabd94fef9a266a69b0d",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s5-g1-production",
+      "path": "benchmarks/s5/g1_production.py",
+      "sha256": "32732ffba670fb50191d55d3d4ec4a75eb3e677c953cfe8b3f4b2fcad70efb23",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s5-g1-production-v2",
+      "path": "benchmarks/s5/g1_production_v2.py",
+      "sha256": "39f673ebbff7e625a8fc86534c9bc8c039d3e212fcbd389c939b8d7333bb144f",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s5-g1v3-seed",
+      "path": "benchmarks/s5/g1v3_seed.py",
+      "sha256": "0369b29de8aeda8bf5d73a96a02d45d75e21370fdf997edd292a735a835bc6e5",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；G39 只补 INVALID_MELT 的 melt SHA 留证，不恢复发射资格。只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s5-g3-passivate-pipeline",
+      "path": "benchmarks/s5/g3_passivate_pipeline.py",
+      "sha256": "a8f3b7c757ed57e8b2c4e27c26d74dbc1f53dc9a4500c20036ec837fdaa454e1",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s5-interface-assembler",
+      "path": "benchmarks/s5/interface_assembler.py",
+      "sha256": "e6c8ce7781ed41c03e972899d9fc579129acf3d92ebd8ac5ede96c30cb679107",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-s5-www-production",
+      "path": "benchmarks/s5/www_production.py",
+      "sha256": "2acd70d5a1ea0e1d007aa68c779cafdab94f1b67c7cf955211f211d22f784bf7",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    },
+    {
+      "id": "legacy-gaa-interface-capability-v1-probe",
+      "path": "benchmarks/nanosheet/csg_grace_capability_v1/prepare_interface_probe.py",
+      "sha256": "75c35ded58d80c398cdf79376f82286e7bb49a244311982301f5a4aade196915",
+      "status": "LEGACY_ONLY",
+      "reason": "该脚本只生成本轮已终止的 401 原子界面并集能力探针；输入在远端执行前已由 plan 精确哈希冻结，但未原生签发 G18 as-built 侧车，因此不得倒签为 ADMITTED_NATIVE。保留它只为复核本次数据谱系；禁止新发射，未来探针须用新版本命名空间并在执行前完成原生准入。"
+    },
+    {
+      "id": "legacy-s5-www-route",
+      "path": "benchmarks/s5/www_route.py",
+      "sha256": "d7f8ee501e0f8e4e5b78ef601e02789803bba3798251a7b2c3c92af662e0adb0",
+      "status": "LEGACY_ONLY",
+      "reason": "未原生发 as-built；只保留历史复现，新发射禁止，完成准入迁移后方可使用。"
+    }
+  ],
+  "retired_never_executed_sidecars": [
+    {
+      "job_id": "g1-strict-look2-20260803",
+      "path": "benchmarks/s5/g1_look2_inputs/g1l2_beta.data.asbuilt.json",
+      "sha256": "038af433402c5e51110f163c57e89db449e3b4d28594bc0eeebabf23678ba90f",
+      "artifact_sha256": "0b1e6a1288a424e39b79ba9fad51db54293174e9cd7c2d3697752cda281cdb73",
+      "retirement": {
+        "path": "benchmarks/s5/g1-strict-v3-look2-retirement.json",
+        "sha256": "2bf550394296999ae89d17d682d97702fc508cf6391b3bd5501edf03a7bb6956"
+      },
+      "reason": "G23 在零 token/smoke/stage/新响应时退役低功效 n=10 计划；保留冻结时侧车，不按退役后的活动源重签。",
+      "scope_limit": "只证明未执行输入在原冻结时的构造身份；不得发射、复活 plan 或取得当前生产准入。"
+    }
+  ],
+  "grandfathered_jobs": [
+    {
+      "job_id": "b4_t3_basin_v2_prod",
+      "launch_time": "2026-08-03 20:16:39 CST",
+      "input_sha256": {
+        "benchmarks/s2/b4/b4_t3_basin_v2.py": "ffbce45d6d6369510969534a2fe261ecd5b43a0de9d995fe46f972f7a0fb9817",
+        "benchmarks/s2/b4/t3_basin_v2_smoke_conda/summary.json": "9c8acb3c71c5c8e2c22fc37fea47b9be1312ec80e0509e74d6a39c223fdc27bc"
+      },
+      "reason": "G18 执行门生效前已发射且已完成。",
+      "scope_limit": "只承认列出的执行前输入哈希；没有 as-built 侧车，不得追认其已受 G18 保护。"
+    },
+    {
+      "job_id": "m3b-t3-prod-20260803",
+      "launch_time": "2026-08-03T19:34:00+08:00",
+      "input_sha256": {
+        "m3b_t3.data": "9d606a9a74829e9ec7f90520823c0e944ff1041921161e58f2a27b6500b4ebab",
+        "in_m3b_t3.lmp": "ea7165bd26e204f7eaaaa19c074f35ad6c596289175327a07cb05a2a93a54486"
+      },
+      "reason": "G18 执行门生效前已发射，当前仍在运行。",
+      "scope_limit": "只承认列出的执行前输入哈希；没有 as-built 侧车，不得追认其已受 G18 保护。"
+    },
+    {
+      "job_id": "e2e-v3c-relax-prod-20260803",
+      "launch_time": "2026-08-03T19:34:00+08:00",
+      "input_sha256": {
+        "e2e_v3c.data": "e93330e35a224effb422e1839febe78b3694cb0edf46667ef8d79e13525d920e",
+        "e2e_v3c_final.dump": "c6fcb0c74f4658c3e6ee527df96ced00ac71b720c331249a319dea73b48fedd8",
+        "in_e2e_v3c_relax.lmp": "ca00c0f06fd69f3923203b02242cb591d2477997388ed850cceb6b59b537332c"
+      },
+      "reason": "G18 执行门生效前已发射，当前仍在运行。",
+      "scope_limit": "只承认列出的执行前输入哈希；没有 as-built 侧车，不得追认其已受 G18 保护。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "bravais-bridge/full-device-construction-priority-amendment@1",
+  "status": "FULL_DEVICE_FIRST_ATTEMPT_001_CLOSED_FRESH_SUCCESSOR_REQUIRES_AUTHORITY",
+  "user_direction": "Construct the device directly; Si/SiNx is only one small part of the whole plan.",
+  "supersedes_priority_only": {
+    "path": "benchmarks/nanosheet/device-shape-material-coverage-audit-v2.json",
+    "sha256": "8ebe02136f94d509af07d18b364340dc3c11862f3f2f471f762da0b2df0c294c",
+    "rule": "Do not mutate the frozen v2 bytes because they were staged as an input to remote attempt-001. This amendment supersedes only the action ordering, not any historical evidence or credit."
+  },
+  "attempt_001": {
+    "outcome": {
+      "path": "benchmarks/nanosheet/full_device_remote_construction_v1/attempt-001-outcome.json",
+      "sha256": "f3e72e62dae36e1cfde5d5acd1407a77a7ff3911d14b8db9008a6be4e50ddb1d"
+    },
+    "status": "FAIL_REMOTE_CONSTRUCTION_HEADER_VALIDATOR",
+    "remote_construction_attempts": 1,
+    "products": 0,
+    "builder_calls": 1,
+    "auditor_calls": 0,
+    "model_or_engine_calls": 0,
+    "retries": 0
+  },
+  "current_priority_queue": [
+    {
+      "rank": 1,
+      "uncertainty": "Can the already frozen whole-device-first provisional RegionGraph and byte-preserved 3822-atom core be emitted and independently audited after correcting the exact nine-value Lattice parser defect?",
+      "next_action": "After separate explicit authority, execute exactly one fresh-root construction-only successor whose only semantic change is a nine-float 3x3 Lattice parser plus the matching independent audit gate. Do not reuse attempt-001 roots or authority.",
+      "evidence_gain": "Would produce the first unified whole-device scheduling/ownership package while keeping all regions and interfaces engine-ineligible."
+    },
+    {
+      "rank": 2,
+      "uncertainty": "What single global CAD/scale registration should replace the incompatible 3822-atom finite CSG scale and 46372-atom four-layer gate-stack scale?",
+      "next_action": "Use real CAD if available; otherwise freeze one explicitly provisional global scale family before instantiating SiO2 and HfO2 in the finite device.",
+      "evidence_gain": "Would permit a genuine single-coordinate material stack rather than an illegal cross-scale merge."
+    },
+    {
+      "rank": 3,
+      "uncertainty": "Which local material/interface facts most strongly limit the unified device after global construction exists?",
+      "next_action": "Resolve local patches in decision order across all seven interfaces. Treat Si/SiNx as one of the seven, not as the global blocker.",
+      "evidence_gain": "Would allocate source requests and remote labels to the interfaces that control the next device decision instead of over-focusing on one pair."
+    }
+  ],
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "observed_evidence": "Whole-device RegionGraph semantics and source bindings passed three static audits; the only remote product attempt failed on an exact header-validator typo before emission.",
+      "status": "WHOLE_DEVICE_FIRST_SCOPE_FROZEN_REMOTE_PRODUCT_NOT_EMITTED",
+      "largest_uncertainty": "No completed unified remote product exists, and the two component scales remain unregistered.",
+      "next_action": "One separately authorized fresh-root parser-corrected construction-only successor."
+    },
+    "L2_numerical_executability": {
+      "observed_evidence": "Remote staging, Python, CPU affinity, 360.5 GiB available memory and 937.5 GiB available disk passed; builder validation failed before product/auditor and before any scientific engine.",
+      "status": "REMOTE_CONSTRUCTION_CONTROL_REACHED_NO_SCIENTIFIC_ENGINE_TEST",
+      "largest_uncertainty": "Corrected remote builder/auditor completion is unobserved.",
+      "next_action": "Keep engine calls at zero in the corrected successor."
+    },
+    "L3_physical_credibility": {
+      "observed_evidence": "No new physical evidence or coordinate modification was produced.",
+      "status": "NONE_UNCHANGED",
+      "largest_uncertainty": "All device-wide interface/material physics remain unvalidated.",
+      "next_action": "After construction, select local discriminators across the seven-interface portfolio."
+    },
+    "L4_decision_usability": {
+      "observed_evidence": "The priority is now explicitly whole-device-first, while Si/SiNx is demoted from global blocker to one local patch.",
+      "status": "USABLE_FOR_PORTFOLIO_ORDERING_AND_FRESH_SUCCESSOR_REQUEST",
+      "largest_uncertainty": "There is not yet a completed unified device artifact for downstream scheduling tools.",
+      "next_action": "Obtain exact fresh successor authority; preserve attempt-001 failure without retry."
+    }
+  }
+}

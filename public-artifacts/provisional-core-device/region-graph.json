@@ -1,0 +1,352 @@
+{
+  "atom_map": {
+    "observed": {
+      "atom_ids_contiguous": true,
+      "atom_uids_unique": true,
+      "region_counts": {
+        "channel": 393,
+        "contacts": 1310,
+        "gate": 1941,
+        "spacers": 178
+      },
+      "rows": 3822
+    },
+    "output_path": "atom-map.jsonl",
+    "output_sha256": "b8ee469dbaf9053347e671922272f41eeba605bca0e91635133db836041d36ae"
+  },
+  "boundary_intent": {
+    "current_global_boundary": "FINITE_FFF_CONSTRUCTION_BOX",
+    "drain_port": "GEOMETRIC_CONTACT_ROLE_ONLY_ELECTRONIC_RESERVOIR_UNKNOWN",
+    "electrostatic_boundary": "UNKNOWN",
+    "free_surfaces_and_termination": "UNKNOWN",
+    "gate_port": "GEOMETRIC_CONTACT_ROLE_ONLY_ELECTRONIC_RESERVOIR_UNKNOWN",
+    "mechanical_anchors": "UNKNOWN",
+    "net_charge_and_doping": "UNKNOWN",
+    "outer_environment": "UNKNOWN_OMITTED_MEDIA",
+    "source_port": "GEOMETRIC_CONTACT_ROLE_ONLY_ELECTRONIC_RESERVOIR_UNKNOWN"
+  },
+  "coordinate_authority": {
+    "cell_A": [
+      240.0,
+      160.0,
+      120.0
+    ],
+    "expected_atom_count": 3822,
+    "expected_region_counts": {
+      "channel": 393,
+      "contacts": 1310,
+      "gate": 1941,
+      "spacers": 178
+    },
+    "observed": {
+      "atom_count": 3822,
+      "atom_ids_contiguous": true,
+      "atom_uids_unique": true,
+      "coordinate_rows_sha256": "0748edfdd6c33e2525eaa60f94c864afb4de3a7eecc26217fc9c69865b91a3e2",
+      "element_counts": {
+        "N": 1069,
+        "Si": 468,
+        "Ti": 975,
+        "W": 1310
+      },
+      "header": "Lattice=\"240.0000000000 0.0000000000 0.0000000000 0.0000000000 160.0000000000 0.0000000000 0.0000000000 0.0000000000 120.0000000000\" Properties=species:S:1:pos:R:3:atom_id:I:1:atom_uid:S:1:region:S:1:interfaces:S:1:source_site:S:1 pbc=\"F F F\" credit=\"CONSTRUCTION_MEMBERSHIP_ONLY\"",
+      "region_counts": {
+        "channel": 393,
+        "contacts": 1310,
+        "gate": 1941,
+        "spacers": 178
+      }
+    },
+    "output_path": "device.extxyz",
+    "output_sha256": "084ef8f422f4c3b8c0893109622a24e05c7b284f57bbea64751eb97670633a93",
+    "pbc": [
+      false,
+      false,
+      false
+    ],
+    "policy": "BYTE_PRESERVE_NO_ROTATE_SCALE_TRANSLATE_RELAX_OR_REFILL",
+    "source": "csg_atoms"
+  },
+  "credit": {
+    "construction": "PROVISIONAL_GLOBAL_REGIONGRAPH_AND_BYTE_PRESERVED_CSG_ATOMS",
+    "decision": "SOURCE_REQUEST_AND_CONSTRUCTION_SCHEDULING_ONLY",
+    "numerical": "NONE_NO_ENGINE_CALLED",
+    "physical": "NONE"
+  },
+  "device_id": "provisional-core-gaa-device-v1",
+  "nonclaims": [
+    "This is not measured-device CAD or an as-built process reconstruction.",
+    "The unregistered four-layer component is not spatially merged with the finite CSG atoms.",
+    "Si/SiNx remains a declared gap with unknown target patch and chemistry.",
+    "No required interface is promoted to device-wide physical credit.",
+    "No model, relaxation, DFT, MD, stress, transport, reliability, or bending response is executed."
+  ],
+  "observed_region_relations": [
+    {
+      "engine_eligible": false,
+      "id": "channel__contacts",
+      "interpretation": "SYNTHETIC_SI_W_FIXTURE_ADJACENCY_NOT_REAL_CONTACT; REPLACE_AFTER_NISI_OR_CONTACT_FACTS",
+      "kind": "CONSTRUCTION_NEIGHBOR_ADJACENCY_ONLY",
+      "material_pair": "Si/W",
+      "minimum_distance_A": 1.828340988864,
+      "physical_credit": "NONE",
+      "required_interface_program_member": false
+    },
+    {
+      "engine_eligible": false,
+      "id": "channel__gate",
+      "kind": "DECLARED_GAP",
+      "material_pair": "Si/TiN",
+      "minimum_distance_A": 4.685323202215,
+      "physical_credit": "NONE",
+      "required_interface_program_member": false
+    },
+    {
+      "engine_eligible": false,
+      "id": "channel__spacers",
+      "kind": "DECLARED_GAP",
+      "material_pair": "Si/SiNx",
+      "minimum_distance_A": 8.110049761205,
+      "physical_credit": "NONE",
+      "required_interface_program_member": true
+    },
+    {
+      "engine_eligible": false,
+      "id": "contacts__gate",
+      "kind": "CONSTRUCTION_NEIGHBOR_ADJACENCY_ONLY",
+      "material_pair": "W/TiN",
+      "minimum_distance_A": 1.826062260595,
+      "physical_credit": "NONE",
+      "required_interface_program_member": true
+    },
+    {
+      "engine_eligible": false,
+      "id": "contacts__spacers",
+      "kind": "DISCONNECTED",
+      "material_pair": "W/SiNx",
+      "minimum_distance_A": 14.633104276804,
+      "physical_credit": "NONE",
+      "required_interface_program_member": false
+    },
+    {
+      "engine_eligible": false,
+      "id": "gate__spacers",
+      "interpretation": "SYNTHETIC_TIN_SINX_MAPPING_ADJACENCY_NO_PHYSICAL_INTERFACE_CREDIT",
+      "kind": "CONSTRUCTION_NEIGHBOR_ADJACENCY_ONLY",
+      "material_pair": "TiN/SiNx",
+      "minimum_distance_A": 4.989246436086,
+      "physical_credit": "NONE",
+      "required_interface_program_member": false
+    }
+  ],
+  "regions": {
+    "instantiated_regions": [
+      {
+        "engine_eligible": false,
+        "id": "channel",
+        "material": "Si",
+        "orientation": "UNSPECIFIED_FRONTEND_FIXTURE",
+        "physical_credit": "NONE",
+        "representation": "SYNTHETIC_CONSTRUCTION_FIXTURE",
+        "role": "CHANNEL_SEMICONDUCTOR",
+        "source": "csg_atoms"
+      },
+      {
+        "engine_eligible": false,
+        "id": "contacts",
+        "material": "W",
+        "orientation": "AXIS_ALIGNED_TEMPLATE_NOT_DEVICE_ORIENTATION",
+        "physical_credit": "NONE",
+        "representation": "BCC_LITERATURE_PARAMETER_CONSTRUCTION_FIXTURE",
+        "role": "SOURCE_DRAIN_AND_GATE_CONTACTS",
+        "source": "csg_atoms"
+      },
+      {
+        "engine_eligible": false,
+        "id": "gate",
+        "material": "TiN",
+        "orientation": "AXIS_ALIGNED_TEMPLATE_NOT_DEVICE_ORIENTATION",
+        "physical_credit": "NONE",
+        "representation": "ROCKSALT_CONSTRUCTION_FIXTURE",
+        "role": "WRAP_GATE_WITH_RISER",
+        "source": "csg_atoms"
+      },
+      {
+        "composition": "SYNTHETIC_N4_SI3_MAPPING_NOT_TARGET_CHEMISTRY",
+        "engine_eligible": false,
+        "id": "spacers",
+        "material": "SiNx",
+        "physical_credit": "NONE",
+        "representation": "SYNTHETIC_MAPPING_FIXTURE_NOT_PUBLISHED_COMPONENT",
+        "role": "INNER_SPACERS",
+        "source": "csg_atoms"
+      }
+    ],
+    "planned_uninstantiated_regions": [
+      {
+        "engine_eligible": false,
+        "id": "interfacial_oxide",
+        "material": "SiO2",
+        "physical_credit": "NONE",
+        "representation": "PLANNED_UNINSTANTIATED_PLACEHOLDER",
+        "status": "PLANNED_UNINSTANTIATED_REQUIRES_GLOBAL_GEOMETRY_REGISTRATION"
+      },
+      {
+        "engine_eligible": false,
+        "id": "high_k",
+        "material": "HfO2",
+        "physical_credit": "NONE",
+        "representation": "PLANNED_UNINSTANTIATED_PLACEHOLDER",
+        "status": "PLANNED_UNINSTANTIATED_PHASE_AND_GLOBAL_GEOMETRY_UNKNOWN"
+      },
+      {
+        "engine_eligible": false,
+        "id": "sige_process_or_source_drain",
+        "material": "SiGe",
+        "physical_credit": "NONE",
+        "representation": "CONDITIONAL_UNINSTANTIATED",
+        "status": "CONDITIONAL_PROCESS_STATE_NOT_FORCED_INTO_FINAL_DEVICE"
+      },
+      {
+        "engine_eligible": false,
+        "id": "nisi_contact_interlayer",
+        "material": "NiSi",
+        "physical_credit": "NONE",
+        "representation": "CONDITIONAL_UNINSTANTIATED",
+        "status": "CONDITIONAL_COMPONENT_BULK_PHASE_ADMITTED_INTERFACE_GEOMETRY_UNKNOWN"
+      }
+    ],
+    "registered_unmerged_components": [
+      {
+        "atom_count": 46372,
+        "engine_eligible": false,
+        "id": "gate_stack_four_layer_component",
+        "materials": [
+          "Si",
+          "SiO2",
+          "HfO2",
+          "TiN"
+        ],
+        "physical_credit": "NONE",
+        "reason": "The component uses a 120 x 40.732 A Si-core cross-section and a z extrusion, while the finite CSG channel uses a 12-17 x 7-9 A tapered cross-section and x axis. Rotation or scale merge would destroy atomistic distances.",
+        "registration_status": "NOT_REGISTERED_TO_GLOBAL_CSG_COORDINATES",
+        "source": "gate_stack_component"
+      }
+    ]
+  },
+  "required_interface_program": [
+    {
+      "device_physical_credit": "NONE",
+      "device_status": "PLANNED_UNINSTANTIATED",
+      "edge_status": "PLANNED_UNINSTANTIATED_NO_CURRENT_GEOMETRIC_EDGE",
+      "engine_eligible": false,
+      "evidence_status": "ROBUST_LOCAL_NEGATIVE_DO_NOT_RELAX",
+      "interface": "Si/SiO2",
+      "observed_relation_ref": null,
+      "region_a_id": "channel",
+      "region_b_id": "interfacial_oxide"
+    },
+    {
+      "device_physical_credit": "NONE",
+      "device_status": "CONDITIONAL_PROCESS_STATE",
+      "edge_status": "CONDITIONAL_PROCESS_STATE_NO_CURRENT_GEOMETRIC_EDGE",
+      "engine_eligible": false,
+      "evidence_status": "BOUNDED_POSITIVE_PLANAR_FIXED_CELL_SCREENING_ONLY",
+      "interface": "Si/SiGe",
+      "observed_relation_ref": null,
+      "region_a_id": "channel",
+      "region_b_id": "sige_process_or_source_drain"
+    },
+    {
+      "device_physical_credit": "NONE",
+      "device_status": "PLANNED_UNINSTANTIATED",
+      "edge_status": "PLANNED_UNINSTANTIATED_NO_CURRENT_GEOMETRIC_EDGE",
+      "engine_eligible": false,
+      "evidence_status": "MIXED_SOURCE_METRIC_CONTROL_ONLY",
+      "interface": "SiO2/HfO2",
+      "observed_relation_ref": null,
+      "region_a_id": "interfacial_oxide",
+      "region_b_id": "high_k"
+    },
+    {
+      "device_physical_credit": "NONE",
+      "device_status": "PLANNED_UNINSTANTIATED",
+      "edge_status": "PLANNED_UNINSTANTIATED_NO_CURRENT_GEOMETRIC_EDGE",
+      "engine_eligible": false,
+      "evidence_status": "METHOD_INSPIRED_LIBRARY_ONLY",
+      "interface": "HfO2/TiN",
+      "observed_relation_ref": null,
+      "region_a_id": "high_k",
+      "region_b_id": "gate"
+    },
+    {
+      "device_physical_credit": "NONE",
+      "device_status": "CURRENT_CSG_DECLARED_GAP_TARGET_PATCH_UNKNOWN",
+      "edge_status": "CURRENT_DECLARED_GAP_TARGET_PATCH_UNKNOWN",
+      "engine_eligible": false,
+      "evidence_source_interface": "Si/Si3N4",
+      "evidence_status": "BULK_COMPONENT_AND_PROCESS_CONTEXT_ONLY",
+      "interface": "Si/SiNx",
+      "observed_relation_ref": "channel__spacers",
+      "region_a_id": "channel",
+      "region_b_id": "spacers",
+      "target_chemistry_status": "UNKNOWN_SI_N_H_O"
+    },
+    {
+      "device_physical_credit": "NONE",
+      "device_status": "CURRENT_CSG_CONSTRUCTION_NEIGHBOR_ADJACENCY",
+      "edge_status": "CURRENT_CONSTRUCTION_NEIGHBOR_ADJACENCY_ONLY",
+      "engine_eligible": false,
+      "evidence_status": "ONE_PLANAR_METHOD_CONTROL_SPARSE_LABEL_NO_DEVICE_CREDIT",
+      "interface": "TiN/W",
+      "observed_relation_ref": "contacts__gate",
+      "region_a_id": "gate",
+      "region_b_id": "contacts"
+    },
+    {
+      "device_physical_credit": "NONE",
+      "device_status": "CONDITIONAL_UNINSTANTIATED",
+      "edge_status": "CONDITIONAL_UNINSTANTIATED_NO_CURRENT_GEOMETRIC_EDGE",
+      "engine_eligible": false,
+      "evidence_status": "ONE_SYNTHETIC_FIXED_COORDINATE_FORMAL_FAIL",
+      "interface": "NiSi/Si",
+      "observed_relation_ref": null,
+      "region_a_id": "nisi_contact_interlayer",
+      "region_b_id": "channel"
+    }
+  ],
+  "schema": "bravais-bridge/provisional-full-device-regiongraph@1",
+  "scope": {
+    "construction_credit": "GEOMETRY_REGION_OWNERSHIP_PROVENANCE_AND_BOUNDARY_ACCOUNTING_ONLY",
+    "cross_scene_coordinate_merge_authorized": false,
+    "decision_credit": "SOURCE_REQUEST_AND_CONSTRUCTION_SCHEDULING_ONLY",
+    "device_scope": "PROVISIONAL_CORE_FEOL_GAA_DEVICE_NOT_PERIPHERAL_BEOL",
+    "engine_eligible": false,
+    "local_coordinate_generation_authorized": false,
+    "physical_credit": "NONE",
+    "remote_construction_attempt_maximum": 1,
+    "remote_model_or_scientific_engine_calls": 0,
+    "retry_authorized": false
+  },
+  "source_semantics": {
+    "coverage_status": "BROAD_CONSTRUCTION_COVERAGE_SPARSE_PHYSICAL_CREDIT",
+    "gate_stack_component_status": "PASS_CONSTRUCTION_SCENE_AUDIT",
+    "lineage_coverage": {
+      "all_atom_ids_contiguous": true,
+      "atom_rows_reverse_maps_match": true,
+      "interface_reverse_maps_match": true,
+      "missing_atom_ids": [],
+      "region_coverage_complete": true,
+      "region_overlap_atom_ids": []
+    },
+    "lineage_status": "VALID_CONSTRUCTION_ATOM_MAPPING",
+    "recipe_id": "threejs-gaa-contact-spacer-atomization-v2-bcc-w",
+    "scene_pbc": [
+      false,
+      false,
+      false
+    ],
+    "scene_source_status": "PROGRAMMATIC_DEMONSTRATION_NOT_MEASURED_DEVICE"
+  },
+  "status": "PROVISIONAL_CORE_GAA_DEVICE_CONSTRUCTED_ENGINE_INELIGIBLE"
+}

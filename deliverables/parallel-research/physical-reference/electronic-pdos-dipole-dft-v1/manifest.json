@@ -1,0 +1,455 @@
+{
+  "cases": [
+    {
+      "atom_count": 19,
+      "case_id": "case_c3_r1_spacer_h_passivated_v1",
+      "cell_rows_A": [
+        [
+          13.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          14.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          15.5
+        ]
+      ],
+      "cell_volume_A3": 2921.75,
+      "description": "Literal R1 right_spacer pocket (case_c2) passivated with explicit -H functional groups (+2 Si-H, +1 N-H -> 19 atoms).",
+      "files": {
+        "INCAR_relax": {
+          "bytes": 330,
+          "path": "cases/case_c3_r1_spacer_h_passivated_v1/INCAR_relax",
+          "sha256": "1fc957fdfde3cda0d092885cbf0fbbd18aec3c13b543002dc429b00ebef0048c"
+        },
+        "KPOINTS_relax": {
+          "bytes": 40,
+          "path": "cases/case_c3_r1_spacer_h_passivated_v1/KPOINTS_relax",
+          "sha256": "bd6ad7205db17da4303440151181e4bc02adff700a5a9ce7250292d5c32ed3fd"
+        },
+        "POSCAR": {
+          "bytes": 1563,
+          "path": "cases/case_c3_r1_spacer_h_passivated_v1/POSCAR",
+          "sha256": "35bf26563b090faf2bba3612c5f53c8293d2649fab0212c6cf7b720aa7fd3e34"
+        },
+        "atoms.json": {
+          "bytes": 4153,
+          "path": "cases/case_c3_r1_spacer_h_passivated_v1/atoms.json",
+          "sha256": "71c188b1c78f842caf50bd6c2098926d7626924eb3522af7e5da3bf9bd3b07a0"
+        },
+        "in_grace.lmp": {
+          "bytes": 1064,
+          "path": "cases/case_c3_r1_spacer_h_passivated_v1/in_grace.lmp",
+          "sha256": "8dff14b0295930cebf211608951142529e8db47ee8ae832e2aeb7b21c6108685"
+        },
+        "passivation_summary.json": {
+          "bytes": 838,
+          "path": "cases/case_c3_r1_spacer_h_passivated_v1/passivation_summary.json",
+          "sha256": "35b099494d7e18884405c0b324acaf191d7e00876ef7be64ea23aba14cced2db"
+        },
+        "structure.atomic.data": {
+          "bytes": 1211,
+          "path": "cases/case_c3_r1_spacer_h_passivated_v1/structure.atomic.data",
+          "sha256": "069b647f44305e9339390ea4ed25c11bfa0ce98362ce35e92a424a4321b7c24e"
+        }
+      },
+      "has_locpot": false,
+      "has_vasp_relax": true,
+      "has_vasp_static_elec": false,
+      "run_grace": true,
+      "species_counts": {
+        "H": 3,
+        "N": 9,
+        "Si": 7
+      },
+      "species_order": [
+        "Si",
+        "N",
+        "H"
+      ],
+      "vasp_relax_binary": "vasp_gam",
+      "vasp_static_elec_binary": null
+    },
+    {
+      "atom_count": 14,
+      "case_id": "bulk_s0_beta_si3n4",
+      "cell_rows_A": [
+        [
+          7.608,
+          0.0,
+          0.0
+        ],
+        [
+          -3.804,
+          6.588721271992009,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.911
+        ]
+      ],
+      "cell_volume_A3": 145.9196720740246,
+      "description": "Bulk 3D periodic beta-Si3N4 (P6_3/m, 14 atoms) reference crystal for Kohn-Sham PBE band gap & PDOS.",
+      "files": {
+        "INCAR_elec": {
+          "bytes": 343,
+          "path": "cases/bulk_s0_beta_si3n4/INCAR_elec",
+          "sha256": "809e3716fe1c72f63c7ae4c7eb2bf6299c26ceaf699ca96579895411651d8316"
+        },
+        "INCAR_relax": {
+          "bytes": 336,
+          "path": "cases/bulk_s0_beta_si3n4/INCAR_relax",
+          "sha256": "8bdfa2fe212bb1e508c5dd3939d38b41e7f7888f4b3df7f22e8856108e74c762"
+        },
+        "KPOINTS_elec": {
+          "bytes": 41,
+          "path": "cases/bulk_s0_beta_si3n4/KPOINTS_elec",
+          "sha256": "d66bb81ee607529c856eb165a0c27068e7589c9841bdb56ca9dbad8a07d5b958"
+        },
+        "KPOINTS_relax": {
+          "bytes": 40,
+          "path": "cases/bulk_s0_beta_si3n4/KPOINTS_relax",
+          "sha256": "8deff7ab6de853f6cae5f4f0817c5b9218e2172b4005cbdd61d421ebc2c343ce"
+        },
+        "POSCAR": {
+          "bytes": 1202,
+          "path": "cases/bulk_s0_beta_si3n4/POSCAR",
+          "sha256": "be8080db76b03438ba4d5fab7b4531641a348e419b922230187e72259dda71f0"
+        },
+        "atoms.json": {
+          "bytes": 2149,
+          "path": "cases/bulk_s0_beta_si3n4/atoms.json",
+          "sha256": "d0f8af940df9cf603f01fc60807da6725cccc7006289362bea9d53399bd64027"
+        }
+      },
+      "has_locpot": false,
+      "has_vasp_relax": true,
+      "has_vasp_static_elec": true,
+      "run_grace": false,
+      "species_counts": {
+        "N": 8,
+        "Si": 6
+      },
+      "species_order": [
+        "Si",
+        "N"
+      ],
+      "vasp_relax_binary": "vasp_std",
+      "vasp_static_elec_binary": "vasp_std"
+    },
+    {
+      "atom_count": 16,
+      "case_id": "slab_s1_si3n4_unconditioned",
+      "cell_rows_A": [
+        [
+          7.608,
+          0.0,
+          0.0
+        ],
+        [
+          -3.804,
+          6.588721271992009,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          20.0
+        ]
+      ],
+      "cell_volume_A3": 1002.5398287463033,
+      "description": "Laterally periodic beta-Si3N4(0001) unconditioned cleaved slab retaining 2 inversion-symmetric 1-coordinated N(CN=1) surface radicals (16 atoms: Si6 N10).",
+      "files": {
+        "INCAR_elec": {
+          "bytes": 400,
+          "path": "cases/slab_s1_si3n4_unconditioned/INCAR_elec",
+          "sha256": "039c6fd469d175804c1528c7cfd2df8f5690ff21784921b6138e2157945b0b36"
+        },
+        "INCAR_relax": {
+          "bytes": 351,
+          "path": "cases/slab_s1_si3n4_unconditioned/INCAR_relax",
+          "sha256": "255636b37417d347924981699b945fec310ab7ef7f22b1843f48329dee9087be"
+        },
+        "KPOINTS_elec": {
+          "bytes": 40,
+          "path": "cases/slab_s1_si3n4_unconditioned/KPOINTS_elec",
+          "sha256": "5ec53b1531065c2e539aea69ed1451bec542a9296dbe77df7e7c9a7692f20f22"
+        },
+        "KPOINTS_relax": {
+          "bytes": 40,
+          "path": "cases/slab_s1_si3n4_unconditioned/KPOINTS_relax",
+          "sha256": "a4d6d00aacf8b3d8e9fc808ac4c62f4b767bdbe17c4debecf92c8db2728b6d33"
+        },
+        "POSCAR": {
+          "bytes": 1348,
+          "path": "cases/slab_s1_si3n4_unconditioned/POSCAR",
+          "sha256": "d78a313578400700a4e48d73c2620d5fa589ca23c0579362201faf909f817e2c"
+        },
+        "atoms.json": {
+          "bytes": 2460,
+          "path": "cases/slab_s1_si3n4_unconditioned/atoms.json",
+          "sha256": "8126287979f967b44984a2a8d4c59477eddb00d416352e4d27adfdfb706c60de"
+        },
+        "in_grace.lmp": {
+          "bytes": 1049,
+          "path": "cases/slab_s1_si3n4_unconditioned/in_grace.lmp",
+          "sha256": "b7bed15869a82e5a90d685e6db778b95de97dcc2ba7d6c9c5bd3752f60d410d6"
+        },
+        "structure.atomic.data": {
+          "bytes": 1094,
+          "path": "cases/slab_s1_si3n4_unconditioned/structure.atomic.data",
+          "sha256": "475dda9efee3bc1cfb51cc4942bd77c86be155313cd8ef91ae1381893e23a676"
+        }
+      },
+      "has_locpot": true,
+      "has_vasp_relax": true,
+      "has_vasp_static_elec": true,
+      "run_grace": true,
+      "species_counts": {
+        "N": 10,
+        "Si": 6
+      },
+      "species_order": [
+        "Si",
+        "N"
+      ],
+      "vasp_relax_binary": "vasp_std",
+      "vasp_static_elec_binary": "vasp_std"
+    },
+    {
+      "atom_count": 14,
+      "case_id": "slab_s2_si3n4_pruned",
+      "cell_rows_A": [
+        [
+          7.608,
+          0.0,
+          0.0
+        ],
+        [
+          -3.804,
+          6.588721271992009,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          20.0
+        ]
+      ],
+      "cell_volume_A3": 1002.5398287463033,
+      "description": "Laterally periodic beta-Si3N4(0001) slab after min_coord>=2 (2-core) pruning removes N(CN=1) radicals (14 atoms: Si6 N8).",
+      "files": {
+        "INCAR_elec": {
+          "bytes": 387,
+          "path": "cases/slab_s2_si3n4_pruned/INCAR_elec",
+          "sha256": "bd755d82840548970d9edda5a1f33d885ca3f4876ad3abd8fd4903f7f712c170"
+        },
+        "INCAR_relax": {
+          "bytes": 338,
+          "path": "cases/slab_s2_si3n4_pruned/INCAR_relax",
+          "sha256": "2ee2c254be0d89afd4533fb1aad7f3f8a42f1522167dbdc661f8e4d4bfe9a179"
+        },
+        "KPOINTS_elec": {
+          "bytes": 40,
+          "path": "cases/slab_s2_si3n4_pruned/KPOINTS_elec",
+          "sha256": "5ec53b1531065c2e539aea69ed1451bec542a9296dbe77df7e7c9a7692f20f22"
+        },
+        "KPOINTS_relax": {
+          "bytes": 40,
+          "path": "cases/slab_s2_si3n4_pruned/KPOINTS_relax",
+          "sha256": "a4d6d00aacf8b3d8e9fc808ac4c62f4b767bdbe17c4debecf92c8db2728b6d33"
+        },
+        "POSCAR": {
+          "bytes": 1204,
+          "path": "cases/slab_s2_si3n4_pruned/POSCAR",
+          "sha256": "f9fa00262dc4452bd0870cfcb8fa4383c627d9ca4390a53001feebb2198667e1"
+        },
+        "atoms.json": {
+          "bytes": 2128,
+          "path": "cases/slab_s2_si3n4_pruned/atoms.json",
+          "sha256": "8ea651162521e95e18f84cfc3ce606afab05fafb7a0dc5783176b27977f2c914"
+        },
+        "in_grace.lmp": {
+          "bytes": 1049,
+          "path": "cases/slab_s2_si3n4_pruned/in_grace.lmp",
+          "sha256": "b7bed15869a82e5a90d685e6db778b95de97dcc2ba7d6c9c5bd3752f60d410d6"
+        },
+        "structure.atomic.data": {
+          "bytes": 986,
+          "path": "cases/slab_s2_si3n4_pruned/structure.atomic.data",
+          "sha256": "7f35d057b680d8e4bee15b1213956e90c0b864d17b54b72985ab1dcadcb61f67"
+        }
+      },
+      "has_locpot": true,
+      "has_vasp_relax": true,
+      "has_vasp_static_elec": true,
+      "run_grace": true,
+      "species_counts": {
+        "N": 8,
+        "Si": 6
+      },
+      "species_order": [
+        "Si",
+        "N"
+      ],
+      "vasp_relax_binary": "vasp_std",
+      "vasp_static_elec_binary": "vasp_std"
+    },
+    {
+      "atom_count": 26,
+      "case_id": "slab_s3_si3n4_h_passivated",
+      "cell_rows_A": [
+        [
+          7.608,
+          0.0,
+          0.0
+        ],
+        [
+          -3.804,
+          6.588721271992009,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          20.0
+        ]
+      ],
+      "cell_volume_A3": 1002.5398287463033,
+      "description": "Laterally periodic beta-Si3N4(0001) slab chemically passivated with outward -H groups (6 Si-H + 6 N-H -> 26 atoms: Si6 N8 H12).",
+      "files": {
+        "INCAR_elec": {
+          "bytes": 400,
+          "path": "cases/slab_s3_si3n4_h_passivated/INCAR_elec",
+          "sha256": "5d1b3c4415506c54e1b3e93b98d98d6196595231fd18ff2e96f55178fcb81212"
+        },
+        "INCAR_relax": {
+          "bytes": 351,
+          "path": "cases/slab_s3_si3n4_h_passivated/INCAR_relax",
+          "sha256": "8b4228054d6a36b5b0903cc14d890b57fe9b70a8d09841c2d5b1f2ec70d21532"
+        },
+        "KPOINTS_elec": {
+          "bytes": 40,
+          "path": "cases/slab_s3_si3n4_h_passivated/KPOINTS_elec",
+          "sha256": "5ec53b1531065c2e539aea69ed1451bec542a9296dbe77df7e7c9a7692f20f22"
+        },
+        "KPOINTS_relax": {
+          "bytes": 40,
+          "path": "cases/slab_s3_si3n4_h_passivated/KPOINTS_relax",
+          "sha256": "a4d6d00aacf8b3d8e9fc808ac4c62f4b767bdbe17c4debecf92c8db2728b6d33"
+        },
+        "POSCAR": {
+          "bytes": 2033,
+          "path": "cases/slab_s3_si3n4_h_passivated/POSCAR",
+          "sha256": "1918662005063f84de463586c1b74a4f4eac6b4299cc21c38dd48ff2c2b66ca2"
+        },
+        "atoms.json": {
+          "bytes": 4437,
+          "path": "cases/slab_s3_si3n4_h_passivated/atoms.json",
+          "sha256": "8794ae597178aa68a4fff9d2258c0b5e859c5b6c36a03a16372c4e13b9e49148"
+        },
+        "in_grace.lmp": {
+          "bytes": 1051,
+          "path": "cases/slab_s3_si3n4_h_passivated/in_grace.lmp",
+          "sha256": "9f5cca8c7dad3340ce1e859054e291da434ce063524b15bb75906c32cbb46c26"
+        },
+        "passivation_summary.json": {
+          "bytes": 842,
+          "path": "cases/slab_s3_si3n4_h_passivated/passivation_summary.json",
+          "sha256": "7b10641c73291f34bbf9bf6501c1cf3328e397ace36177b040f452f6a9165ec7"
+        },
+        "structure.atomic.data": {
+          "bytes": 1617,
+          "path": "cases/slab_s3_si3n4_h_passivated/structure.atomic.data",
+          "sha256": "58cb2d0d98485d62f5e5f9f3d8e67053119ef1d843941f0c1a3064579d1b2387"
+        }
+      },
+      "has_locpot": true,
+      "has_vasp_relax": true,
+      "has_vasp_static_elec": true,
+      "run_grace": true,
+      "species_counts": {
+        "H": 12,
+        "N": 8,
+        "Si": 6
+      },
+      "species_order": [
+        "Si",
+        "N",
+        "H"
+      ],
+      "vasp_relax_binary": "vasp_std",
+      "vasp_static_elec_binary": "vasp_std"
+    },
+    {
+      "atom_count": 15,
+      "case_id": "elec_b2_tin001_w001",
+      "cell_rows_A": [
+        [
+          3.078702982052,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.078702982052,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          23.0
+        ]
+      ],
+      "cell_volume_A3": 218.00347718900522,
+      "description": "PBE-relaxed coherent TiN(001)/W(001) heterointerface (15 atoms: Ti5 N5 W5) evaluated for spin-polarized PDOS and planar Hartree electrostatic potential/work-function step.",
+      "files": {
+        "INCAR_elec": {
+          "bytes": 392,
+          "path": "cases/elec_b2_tin001_w001/INCAR_elec",
+          "sha256": "aab4551ccf9548b713215755e3e48861927ea62ba9da0071ca5115648a97f49d"
+        },
+        "KPOINTS_elec": {
+          "bytes": 42,
+          "path": "cases/elec_b2_tin001_w001/KPOINTS_elec",
+          "sha256": "8eb47288821ad9e73f2afe28291eb9314c441a60b8d0dce6c2b6803dbb3b0c68"
+        },
+        "POSCAR": {
+          "bytes": 1277,
+          "path": "cases/elec_b2_tin001_w001/POSCAR",
+          "sha256": "2fb640d1eb0467c1f411293cba5379877db2190ba3aea05159774c428ec31fa7"
+        },
+        "atoms.json": {
+          "bytes": 2489,
+          "path": "cases/elec_b2_tin001_w001/atoms.json",
+          "sha256": "35408a1ec03151250750a7b756471f08fd90813150f6a0823b758ff1fb781e26"
+        }
+      },
+      "has_locpot": true,
+      "has_vasp_relax": false,
+      "has_vasp_static_elec": true,
+      "run_grace": false,
+      "species_counts": {
+        "N": 5,
+        "Ti": 5,
+        "W": 5
+      },
+      "species_order": [
+        "Ti",
+        "N",
+        "W"
+      ],
+      "vasp_relax_binary": null,
+      "vasp_static_elec_binary": "vasp_std"
+    }
+  ],
+  "schema": "bravais-bridge/electronic-pdos-dipole-dft@1"
+}

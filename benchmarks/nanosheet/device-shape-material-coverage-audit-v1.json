@@ -1,0 +1,727 @@
+{
+  "schema": "bravais-bridge/device-shape-material-coverage-audit@1",
+  "status": "OPEN_NOT_EXHAUSTIVE",
+  "audited_at_utc": "2026-08-17T17:48:17Z",
+  "question": "Have all device shapes and material systems been exhaustively constructed and tested?",
+  "answer": "No.",
+  "exhaustiveness_limit": "Device geometry, interface registry, strain, disorder, defects, composition, phase, orientation, termination, and boundary conditions contain continuous or combinatorial dimensions. A finite repository can cover a declared frozen scope, but cannot literally enumerate every shape and material realization.",
+  "authoritative_scope": {
+    "device_spec": {
+      "path": "benchmarks/nanosheet/device-spec-ibm-nanosheet.json",
+      "sha256": "044b60c43cb8ecf7f22efb79eb5abb79386322ca264c4d8cd8e4df5b3f56023b"
+    },
+    "material_coverage": {
+      "path": "contracts/material-coverage.json",
+      "sha256": "1c1f529bdaadd6b80365607147ab918f19c385a3b5eb4764d53f4d36aa2d15ea",
+      "declared_material_group_count": 21,
+      "fully_consumable_material_group_count": 0,
+      "declared_material_group_ids": [
+        "Si",
+        "SiO2",
+        "SiGe",
+        "Si3N4",
+        "HfO2",
+        "TiN",
+        "W",
+        "NiSi",
+        "Cu",
+        "TaN",
+        "Co_Ru",
+        "low_k_SiCOH",
+        "HfZrO",
+        "Al2O3",
+        "La2O3",
+        "Ge",
+        "InGaAs",
+        "MoS2_WS2",
+        "SiC",
+        "GaN",
+        "dopants_B_P_As"
+      ],
+      "required_interface_pairs": [
+        "Si/SiO2",
+        "SiO2/HfO2",
+        "HfO2/TiN",
+        "Si/SiGe",
+        "Si/Si3N4",
+        "TiN/W",
+        "NiSi/Si"
+      ]
+    }
+  },
+  "observed_shape_and_material_evidence": [
+    {
+      "scope_id": "four-layer-curved-capsule",
+      "shape": "full curved four-layer capsule",
+      "materials": [
+        "Si",
+        "SiO2",
+        "HfO2",
+        "TiN"
+      ],
+      "atom_count": 46372,
+      "construction_status": "PASS_CONSTRUCTION_SCENE_AUDIT",
+      "grace_status": "NOT_EXECUTED_AS_FULL_SCENE",
+      "dft_status": "NONE",
+      "critical_limit": "HfO2 and TiN are geometric placeholders; W is absent; physical credit is none.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/four-layer-candidate-v2-audit-result.json",
+        "sha256": "21b6f4c5db9d7d784e769f10a5fc3ff95c958e9d1de6c3ff6a3d72cacae06d1b"
+      }
+    },
+    {
+      "scope_id": "finite-csg-gaa-contact-spacer",
+      "shape": "finite CSG GAA channel/contact/gate/spacer assembly",
+      "materials": [
+        "Si",
+        "W",
+        "TiN",
+        "Si3N4"
+      ],
+      "atom_count": 3822,
+      "construction_status": "VALID_CONSTRUCTION_ATOM_MAPPING",
+      "grace_status": "ONLY_A_401_ATOM_INTERFACE_UNION_SUBSET_EXECUTED",
+      "dft_status": "NONE",
+      "critical_limit": "Construction mapping and a synthetic subset capability response do not validate the full assembly or material phases.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-lineage-v2.json",
+        "sha256": "ca7c95cb266035067daa93506057afdce1f1ed4cd1cd443d015370823d8fd144"
+      },
+      "grace_subset_evidence": {
+        "path": "benchmarks/nanosheet/csg_grace_capability_v1/outcome.json",
+        "sha256": "1f7ad787fe2f0a7174f4b888d2d68508383fca1110719c9999eb4f0db17c7bda",
+        "atom_count": 401,
+        "elements": [
+          "Si",
+          "N",
+          "Ti",
+          "W"
+        ],
+        "terminal_status": "SUCCESS",
+        "credit": "NUMERICAL_CAPABILITY_ONLY"
+      }
+    },
+    {
+      "scope_id": "five-element-flat-slab",
+      "shape": "flat five-element slab probe",
+      "materials": [
+        "Si",
+        "SiO2",
+        "HfO2",
+        "TiN"
+      ],
+      "elements": [
+        "Si",
+        "O",
+        "Hf",
+        "Ti",
+        "N"
+      ],
+      "atom_count": 3350,
+      "construction_status": "SYNTHETIC_PROBE",
+      "grace_status": "FIXED_STATIC_SUCCESS",
+      "dft_status": "NONE",
+      "critical_limit": "The artificial slab is an engine and memory probe, not a device-shape or interface-accuracy validation.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/mlip_static_v1/full-scene-static-outcome.json",
+        "sha256": "0755c5ae103e83f8d61fd5b63ef6159ae2a3298c0142464bd5e02eb1a53841c4"
+      }
+    },
+    {
+      "scope_id": "five-element-memory-scaling-slabs",
+      "shape": "flat repeated memory-scaling slabs",
+      "materials": [
+        "Si",
+        "SiO2",
+        "HfO2",
+        "TiN"
+      ],
+      "atom_counts": [
+        6699,
+        9276
+      ],
+      "construction_status": "SYNTHETIC_PROBES",
+      "grace_status": "FIXED_STATIC_SUCCESS",
+      "dft_status": "NONE",
+      "critical_limit": "Memory observations do not establish construction or physical accuracy.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/mlip_memory_scaling_v1/memory-scaling-outcome.json",
+        "sha256": "f140c2fd5dbdc05753730098041596844a893299b0b1ff2d2ba08c4ea0508afe"
+      }
+    },
+    {
+      "scope_id": "planar-tin-w-boundary",
+      "shape": "periodic coherent planar TiN(001)/bcc-W(001) coupons",
+      "materials": [
+        "TiN",
+        "W"
+      ],
+      "case_count": 200,
+      "construction_status": "BYTE_REPLAYED_GEOMETRY_MATRIX_FAIL_CHEMICALLY_CLOSED_BONDED_INTERFACE_ADMISSION",
+      "grace_status": "200_OF_200_FIXED_STATIC_SUCCESS",
+      "dft_status": "ONE_EXACT_N_TOP_CASE_LABELED",
+      "critical_limit": "Only 1/200 cases has an independent DFT force label; the remaining 199 map GRACE behavior, not accuracy.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/tin_w_grace_boundary_v1/behavior-characterization.json",
+        "sha256": "9545096a2d47e43afbcea5410e22f28589572f995fbf04e17014f28b7da4028f"
+      }
+    },
+    {
+      "scope_id": "si-sio2-straight-curved-local-coupons",
+      "shape": "straight capsule sidewall and curved capsule cap local coupons",
+      "materials": [
+        "Si",
+        "SiO2",
+        "H_termination"
+      ],
+      "case_count": 32,
+      "construction_status": "BYTE_REPLAYED_FROZEN_MATRIX",
+      "grace_status": "32_OF_32_FIXED_STATIC_SUCCESS_AND_6_OF_6_RIGID_MOTION_DIAGNOSTICS_PASS",
+      "dft_status": "NO_CONVERGED_INTERFACE_LABEL; ONE_HOUR_NORMAL, FOUR_HOUR_FAST, AND FOUR_HOUR ALL_DIRECT_ORBITAL_STRAIGHT_ATTEMPTS_TIMED_OUT; CURVED_NOT_RUN",
+      "critical_limit": "The 32 exact cases retain GRACE numerical-behavior credit, but all have 80 nominal valence-slot deficits and zero cross-region Si-O contacts at the frozen 2.05 A diagnostic threshold; they are not admitted as chemically closed bonded interfaces. Three bounded straight DFT protocols also produced no final force block.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/si_il_grace_shape_boundary_v1/boundary-outcome.json",
+        "sha256": "13c2d207650e622ebc6e5784f639572ddd2cc67a6a165132bc35f9553bbfeb1d"
+      },
+      "prior_dft_failure": {
+        "path": "benchmarks/nanosheet/vasp-coupons-v1-attempt-002/attempt-002-observation.json",
+        "sha256": "2e15c8324a8b1a028f49f99c7b0c6e2541adeacc9faeea982a0634b0dc89b7c7"
+      },
+      "straight_base_dft_readiness": {
+        "path": "benchmarks/nanosheet/si_il_straight_base_dft_attempt_001/readiness-audit.json",
+        "sha256": "788d22b3b43fb4a43f7e29cd94ebc08de2b650ffaa0ba3a8f5c298ec8c9d1a46",
+        "status": "LOCAL_READY_NOT_AUTHORIZED_FOR_REMOTE_EXECUTION",
+        "atom_count": 248,
+        "interface_atom_count": 22,
+        "vacuum_x_y_A": [24.000000000000004, 23.999999999999996],
+        "preauthorization_payload_sha256": "d4485e54cf97ba860a141cedb7635447ca77a28be514392577501f114e8be3f0"
+      },
+      "straight_base_dft_attempt_001": {
+        "outcome_path": "benchmarks/nanosheet/si_il_straight_base_dft_attempt_001/failure-outcome-v2.json",
+        "outcome_sha256": "1bb258a34e27f26b57e4a2ecd9cb477f27ff1a0c9cafa7e7b21bd55a0fa96f88",
+        "superseded_outcome_v1_sha256": "e78297ce3a26ac5cd156d4004abe2cc4c95798b73e0ca4666987c93bd91c6b7e",
+        "response_manifest_sha256": "3a619b77a5692cccacdf24ae8e0be7b0bf83864ab98a41e751df88b519d893b7",
+        "status": "FAILED_FOUR_HOUR_TIMEOUT_NO_CONVERGED_FORCE_RESPONSE",
+        "electronic_iterations": 47,
+        "last_abs_dE_eV": 0.00086522,
+        "last_abs_dE_over_EDIFF": 86.52199999999999,
+        "partial_TOTEN_count": 45,
+        "last_partial_TOTEN_eV": -1101.77260279,
+        "final_converged_TOTEN_available": false,
+        "scf_diagnostic_audit_sha256": "ad3f5310392e2059b04987c4f7d771463e34826c84538d7edf68a03e54ada4dd",
+        "Broyden_mixing_block_count": 41,
+        "last_available_mixing_eigenvalue_range": [0.0797, 7.2561],
+        "NBANDS_adequacy_proven": false,
+        "final_force_blocks": 0,
+        "physical_accuracy_credit": "NONE",
+        "curved_or_boundary_case_started": false
+      },
+      "straight_base_dft_attempt_002": {
+        "protocol_path": "benchmarks/nanosheet/si_il_straight_base_dft_attempt_002/successor-protocol.json",
+        "protocol_sha256": "cd9aa4cdf0345cca9612480fdab2513fbc296b1012614602b5803de15748c652",
+        "outcome_path": "benchmarks/nanosheet/si_il_straight_base_dft_attempt_002/failure-outcome.json",
+        "outcome_sha256": "d15cb203bc4a62aea87fbf81d0e7f204680c8fa69c052c3114ffdab800d22f26",
+        "response_manifest_sha256": "0005fbe83e0c4cae6abf39f75361318ef812d4b707da35252efba64d9a9a1b04",
+        "post_terminal_process_audit_sha256": "24958d9cc8d213e5757145a07378c1ff6797f6d6d83645327a2517a74107f830",
+        "status": "FAILED_FOUR_HOUR_DIRECT_ORBITAL_TIMEOUT_NO_CONVERGED_FORCE_RESPONSE",
+        "focused_change": "ALGO=All, ISEARCH=1, TIME=0.05 direct-orbital optimization; all scientific inputs, force gates, and four-hour budget unchanged",
+        "preauthorization_payload_sha256": "21eca265d6f1f11096885c4f0f4e58622ff59520bf9daf077452e8faf19992dd",
+        "predecessor_evidence_amendment_sha256": "3cce40caeba314adbb43f5601037e3ecf22c465e49c7b7b407901d06fb787a9f",
+        "scf_diagnostic_binding_sha256": "0f5b482e41618abf21cf9ca23714b8cd4915071dbffd30532c71996ac16b7bc3",
+        "electronic_steps": 38,
+        "algorithm_step_counts": {"DAV": 5, "SDA": 7, "CGA": 16, "TRL": 10},
+        "minimum_abs_direct_dE_eV": 0.15327,
+        "minimum_abs_direct_dE_over_EDIFF": 15326.999999999998,
+        "partial_TOTEN_count": 35,
+        "last_partial_TOTEN_eV": -1079.94486845,
+        "maximum_complete_LOOP_real_seconds": 954.0266,
+        "final_force_blocks": 0,
+        "physical_accuracy_credit": "NONE",
+        "residual_owned_cpuset_vasp_ranks": 0,
+        "curved_or_boundary_case_started": false,
+        "remaining_numerical_risk": "No band-occupation table exists, so NBANDS adequacy and other unobserved convergence causes remain unproven; the timeout does not distinguish a difficult electronic target from an unsuitable numerical path."
+      },
+      "chemical_topology_audit": {
+        "path": "benchmarks/nanosheet/si_il_chemical_topology_audit_v1/chemical-topology-audit.json",
+        "sha256": "37054bdc58373bd9f6f4af193870cd2d1ae1ae4aaf04fdeb519f6bd886ec92ad",
+        "status": "FAIL_EXISTING_MATRIX_AS_CHEMICALLY_CLOSED_BONDED_SI_SIO2_INTERFACE",
+        "failed_cases": 32,
+        "nominal_valence_slot_deficit_per_case": 80,
+        "cross_region_Si_O_pairs_at_2p05A_cutoff_total": 0,
+        "credit_retained": "GRACE_NUMERICAL_BEHAVIOR_AND_METAMORPHIC_CONSISTENCY_ONLY"
+      },
+      "three_protocol_synthesis": {
+        "path": "benchmarks/nanosheet/si_il_chemical_topology_audit_v1/dft-trajectory-synthesis.json",
+        "sha256": "9298eba9286d21c62737bf5c2bfa84dae3c415156de21406afe61faa9c69329a",
+        "status": "REJECT_FURTHER_SCF_ONLY_ESCALATION_ON_CURRENT_CONSTRUCTION",
+        "best_partial_abs_dE_method": "fast_4h",
+        "best_partial_abs_dE_eV": 0.00056063,
+        "best_partial_abs_dE_over_EDIFF": 56.062999999999995
+      },
+      "bonded_interface_replacement": {
+        "source_audit_path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/source-selection-audit.json",
+        "source_audit_sha256": "35d56d9d8d2661dc9332995d07cd05fe51934a33d5326b61e379e8cbf29ac9c3",
+        "construction_plan_path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/construction-plan.json",
+        "construction_plan_sha256": "65ad1fdd6103c104c1e92aa8cf106d261b9cfb0e972ff952babe3f5809024396",
+        "status": "BYTE_REPLAYED_36_SWITCH_N2_CONSTRUCTION_AND_REFERENCE_CONSISTENCY_PASS_GRACE_BATCH_READY_TRANSPORT_BLOCKED_DFT_CLOSED",
+        "selected_route": "PERIODIC_TWO_INTERFACE_BOND_SWITCHING_PILOT",
+        "precursor_production": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/precursor-production-attempt-002/production-receipt.json",
+          "sha256": "d15c18fa9c41cf6c69dd4ab88bef7b3600230b67b77b9871926b4ca2378c9d73",
+          "status": "PRECURSOR_GEOMETRY_PASS_NOT_AMORPHIZED",
+          "atom_count": 396,
+          "coordination": {"Si:4": 216, "O:2": 180},
+          "cross_region_Si_O_bond_count": 144,
+          "transition_Si_oxidation_state_counts": {"2": 36},
+          "minimum_pair_distance_A": 1.6538033702028918,
+          "backbone_ring_state": {"6": 432}
+        },
+        "bond_switch_development": {
+          "attempt_001_failure_sha256": "812904ea0110a6975eb0e610561863c90ca6165cc2d1fc818c8010a75f79d1a4",
+          "smoke_observation_sha256": "0df0aad8b7c3649a97a37c85896ad7d621d38f47ddb47d42081f56fcef69fe75",
+          "attempt_002_failure_sha256": "159f93fcd46dc3f458f03f63c63c15cda840007505f84fa9893bb79159ca6ab2",
+          "full_schedule_status": "FAILED_900_SECOND_WALLTIME_BEFORE_9_OF_36_SCRAMBLE_ACCEPTS",
+          "smoke_non_six_edge_count": 54,
+          "smoke_credit": "PERFORMANCE_AND_TOPOLOGY_SIGNAL_ONLY_NOT_FULL_RESPONSE"
+        },
+        "large_precursor_production": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/precursor-large-production-attempt-001/production-receipt.json",
+          "sha256": "173a3007bd88106e0a5d3872221b559317e87a01fbe4f7e8b037d8ea98f3cf31",
+          "status": "PRECURSOR_GEOMETRY_PASS_NOT_AMORPHIZED",
+          "atom_count": 612,
+          "coordination": {"O:2": 324, "Si:4": 288},
+          "cross_region_Si_O_bond_count": 144,
+          "transition_Si_oxidation_state_counts": {"2": 36},
+          "minimum_pair_distance_A": 1.690095360002739,
+          "backbone_ring_state": {"6": 576},
+          "byte_replay": "PASS"
+        },
+        "large_bond_switch_development": {
+          "failure_path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-large-development-attempt-001-failure.json",
+          "failure_sha256": "8a9e36440a4f11cb719a45b9e39e05fb95335ac0fbe4e109e159b76db9b92f61",
+          "status": "FAILED_900_SECOND_WALLTIME_BEFORE_9_OF_36_SCRAMBLE_ACCEPTS_ZERO_OUTPUTS",
+          "topology_verdict": "SUPERSEDED_BY_COMPLETE_INITIAL_SWITCH_EXHAUSTION",
+          "resource_verdict": "NO_RESOURCE_CAPACITY_BLOCKER"
+        },
+        "initial_switch_exhaustion": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-large-initial-exhaustion-attempt-001.json",
+          "sha256": "0e878a06ac3e5f4940f1216a3e229e15b4ade716f8cf1a8e5a4169bc71886e7a",
+          "unique_switch_topologies": 1836,
+          "prefilter_failures": 1584,
+          "relaxed_graph_legal_candidates": 252,
+          "optimizer_successes": 252,
+          "old_3p24_parent_gate_passes": 0,
+          "old_decorator_3p32_parent_domain_passes": 0,
+          "maximum_parent_distance_A_range": [3.3357271358089227, 3.3613841791418135],
+          "decision": "ZERO_FIRST_MOVES_UNDER_OLD_DECORATOR_DOMAIN_NOT_AN_EVALUATOR_THROUGHPUT_FAILURE"
+        },
+        "extended_oxygen_first_switch": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-extended-oxygen-first-step-attempt-001/development-receipt.json",
+          "sha256": "e182e4445ed8927df50be6f7cebda2102d4e0114769b8d993d3cfe1365908c7c",
+          "status": "DEVELOPMENT_ALL_FIRST_SWITCH_CONSTRUCTION_DIAGNOSTICS_PASS",
+          "single_change": "Add 1.68 A only to oxygen initialization radii; formal Si-O target remains 1.62 A.",
+          "non_six_backbone_edge_count": 18,
+          "minimum_pair_distance_A": 1.6084992416406645,
+          "Si_O_bond_distance_range_A": [1.6084992416406645, 1.7491274848338059],
+          "actual_VFF_maximum_mobile_gradient": 0.0000182706873274457
+        },
+        "extended_oxygen_full_response": {
+          "observation_path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-extended-oxygen-full-attempt-001-observation.json",
+          "observation_sha256": "b05e9199cd2692758757827ffc452d24c00af76439671da9ab6cca5add24c4d0",
+          "failure_sha256": "dff649bd20da9127095184c7446f97b6cabf397e761c86ce88bdde6bd38bd53d",
+          "status": "TIMEOUT_900P018_SECONDS_AFTER_AT_LEAST_9_AND_BEFORE_18_OF_36_SCRAMBLE_ACCEPTS",
+          "structure_or_development_receipt_produced": false,
+          "interpretation": "The 1.68 A extension opens valid first moves but immediate enforcement of the final decorator domain still blocks multi-step forced scrambling."
+        },
+        "topology_first_scramble_proposal": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-topology-first-scramble-plan-attempt-001.json",
+          "sha256": "547b5e543a41bb62c1dee119c4311074d75d0ae5a57baeea353712e0065e484e",
+          "status": "FROZEN_PENDING_EXPLICIT_AUTHORITY",
+          "runner_self_test": "PASS",
+          "execution_guard": "PASS_REFUSES_UNAUTHORIZED_PLAN",
+          "scope": "36 forced topology-valid moves, no annealing, unchanged strict final 3.36 A decoration and full-atom construction gates, 120 s hard limit"
+        },
+        "topology_first_scramble_response": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-topology-first-scramble-attempt-001/development-receipt.json",
+          "sha256": "1df7c907e93e23a10a663b675ebdd089c01ec6547ac2eac6fe6feaf7462be3b6",
+          "status": "SCRAMBLE_COMPLETE_FINAL_DECORATION_FAIL",
+          "accepted_switches": 36,
+          "proposal_count": 4146,
+          "catastrophic_geometry_rejections": 0,
+          "final_parent_maximum_A": 3.469300281280077,
+          "old_final_domain_A_exclusive": 3.36,
+          "ring_state": {"5": 280, "6": 295, "7": 1}
+        },
+        "topology_first_final_atomistic_response": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-topology-first-final-decorator-attempt-001/development-receipt.json",
+          "sha256": "0730916f39947862b2eb1885cd3bf0151b91b1de5e9904d9ead3c7623a577b58",
+          "status": "SCRAMBLE_DEVELOPMENT_PASS_ALL_CONSTRUCTION_DIAGNOSTICS",
+          "final_initializer_maximum_A": 1.74,
+          "formal_Si_O_target_A": 1.62,
+          "minimum_pair_distance_A": 1.5780111806734625,
+          "Si_O_bond_distance_range_A": [1.5780111806734625, 1.7733603259036266],
+          "actual_VFF_maximum_mobile_gradient": 0.000019802858317855973,
+          "all_gates": "PASS"
+        },
+        "full_topology_schedule_response": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switch-topology-first-full-anneal-attempt-001/development-receipt.json",
+          "sha256": "669429356d51f9923b9691578f56fcfb90c514e07c59974adf1b47b7018b6462",
+          "status": "FULL_ANNEAL_DEVELOPMENT_PASS_ALL_CONSTRUCTION_DIAGNOSTICS",
+          "forced_switches_accepted": 36,
+          "annealing_attempts": 720,
+          "annealing_accepted_by_phase": [0, 0, 0, 0],
+          "annealing_rejection_accounting": {"initial_4A_prefilter": 716, "minimum_ring": 4},
+          "interpretation": "Full attempt schedule completed and final construction passed, but the annealing stages made zero topology changes and receive no improvement credit."
+        },
+        "bond_switched_production": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/bond-switched-production-attempt-002/production-receipt.json",
+          "sha256": "bd73b3cdeb8137721505eb0850bb20a92b7b29052f3e5487640235739cad44bc",
+          "status": "BOND_SWITCHED_CONSTRUCTION_IDENTITY_PASS_ANNEALING_ZERO_ACCEPTED",
+          "interface_data_sha256": "f4cf36cacac35fdca150e2d7eb0c6f8f1b9319592b0239de977e7e30ed9725d1",
+          "atom_map_rows": 612,
+          "bond_map_rows": 900,
+          "five_file_byte_replay": "PASS",
+          "attempt_001_receipt_nondeterminism_failure_preserved": true
+        },
+        "reference_consistency": {
+          "path": "benchmarks/nanosheet/si_il_bonded_interface_source_v2/reference-consistency-audit-attempt-003.json",
+          "sha256": "0f68f9bb594392e367ed1fded44b1aa615b76fb059ea97e7b7cf666a76c4c3bb",
+          "status": "REFERENCE_CONSISTENCY_SCREEN_PASS_WITH_ZERO_ANNEALING_LIMIT",
+          "gate_count": 17,
+          "gate_pass_count": 17,
+          "internal_oxide_ring_total_variation": 0.07473544973544974,
+          "partial_RDF_Wasserstein_A": {"Si-Si": 0.12189976740156144, "Si-O": 0.09773401088612643, "O-O": 0.07402834936766275},
+          "decision": "ADMIT_ONE_FIXED_CONSTRUCTION_TO_BOUNDED_GRACE_NUMERICAL_SCREEN"
+        },
+        "grace_batch": {
+          "path": "benchmarks/nanosheet/si_il_bonded_v2_grace_v1/execution-plan-attempt-002.json",
+          "sha256": "8f738423478d9f1b1dd55a99d571dcd2dc5ed9bbad7b6028b9110ba13aab5206",
+          "status": "FROZEN_AUTHORIZED_FOR_GRACE_ATTEMPT_001_TRANSPORT_PENDING",
+          "case_count": 7,
+          "cases": ["base", "repeat", "shift_xy", "shift_z_third", "rotate_z_180", "perturb_a0020_s01", "perturb_a0050_s01"],
+          "local_batch_byte_replay": "PASS",
+          "analyzer_self_test": "PASS",
+          "DFT_authorized": false,
+          "transport_failure_sha256": "2a31e32f9d24b86788eb650ed5704492c0434f215ffc80b0d754d598113a3ac9",
+          "transport_status": "BLOCKED_EXTERNAL_TRANSPORT_AFTER_THREE_CONSECUTIVE_GOAL_TURNS_SERVER_NOT_REACHED",
+          "transport_blocked_audit": "benchmarks/nanosheet/si_il_bonded_v2_grace_v1/transport-blocked-audit.json"
+        },
+        "dft_candidate": {
+          "path": "benchmarks/nanosheet/si_il_bonded_v2_dft_candidate_v1/construction-manifest.json",
+          "sha256": "dfd621b9d190b77d8d8019f2205b010a9a5afd003c6875ec5ee3aa17decbd250",
+          "status": "EXACT_GEOMETRY_CONSTRUCTED_DFT_EXECUTION_LOCKED_BY_GRACE_DEPENDENCY",
+          "POSCAR_sha256": "ec50d4428f1a93f73dce6c22b138f9b559ea35f30bd6c6b19b6a0dfd615835f0",
+          "atom_count": 612,
+          "composition": {"Si": 288, "O": 324},
+          "atom_map_rows": 612,
+          "nominal_valence_electron_count": 3096,
+          "byte_replay": "PASS",
+          "execution_authorized_now": false,
+          "hard_dependency": "GRACE_NUMERICAL_SCREEN_PASS_WITH_ALL_GATES_TRUE_AND_COMBINED_POTCAR_IDENTITY_FROZEN"
+        },
+        "next_discriminator": "External state change required: when pinned network transport is available, rerun the read-only remote binary/model/GPU/root-absence preflight, stage the byte-replayed seven-case batch, execute exactly once, retrieve the typed response, and run the frozen independent analyzer. Keep DFT closed until all GRACE numerical/metamorphic gates pass."
+      }
+    },
+    {
+      "scope_id": "ordered-si-sige-periodic-boundaries",
+      "shape": "fully periodic coherent Si(001)/ordered-Si0.5Ge0.5(001) superlattices with two coupled inequivalent interfaces",
+      "materials": [
+        "Si",
+        "ordered_Si0.5Ge0.5"
+      ],
+      "case_count": 26,
+      "atom_count_per_case": 32,
+      "construction_status": "BYTE_REPLAYED_SOURCE_LINEAGED_FROZEN_MATRIX",
+      "grace_status": "26_OF_26_FIXED_STATIC_SUCCESS_AND_6_OF_6_PERIODIC_COVARIANCE_DIAGNOSTICS_PASS",
+      "dft_status": "THREE_ORDERED_FIXED_STATIC_LABELS_ONE_MUTUAL_ORDERED_RELAXATION_BASIN_AND_ONE_SQS_LIKE_RANDOM_OCCUPANCY_LABEL_PASS_UNDER_GE_D_SPECIFIC_PROTOCOL; 12870_OCCUPANCIES_ENUMERATED_2102_ORBITS_24_GRACE_CASES; GE_VS_GE_D_POTENTIAL_P95_GATE_FAIL; FIRE_KK_FAIL_CG_KK_PASS; RANDOM_POPULATION_VALIDITY_ABSENT",
+      "critical_limit": "Three ordered fixed-static configurations, one ordered si-first mutual local relaxation basin, and one finite-composition SQS-like random occupancy pass under a Ge_d-specific protocol. The complete 16-site 8/8 occupancy space is enumerated and 24 representatives run, but only 1/2102 random-occupancy orbits has an independent label; potential-independent accuracy, thermodynamic randomness, defects, finite temperature, isolated-interface energy, and population validity remain absent.",
+      "evidence": {
+        "path": "benchmarks/nanosheet/si_sige_grace_boundary_v1/behavior-characterization.json",
+        "sha256": "71b66a63bac0d67ea57612429ecbd0e7ad12d60a95c6830b3ce7b86bffb5273d"
+      },
+      "grace_outcome": {
+        "path": "benchmarks/nanosheet/si_sige_grace_boundary_v1/boundary-outcome.json",
+        "sha256": "82c9537b8065373b27e6622fd60e93f718ef49d4b6b8bf4080cb84ae9ba00533",
+        "terminal_status": "SUCCESS_NUMERICAL_BEHAVIOR_ONLY_NO_ACCURACY_CREDIT",
+        "case_count_succeeded": 26,
+        "maximum_atom_force_range_eV_per_A": [
+          0.577345602000477,
+          8.70082068834345
+        ]
+      },
+      "dft_geometry_bundle": {
+        "path": "benchmarks/nanosheet/si_sige_dft_candidates_v1/construction-manifest.json",
+        "sha256": "097974a158b9dc08f5fbbc542aff6d7c197736fa892c124b603ad067590439ff",
+        "candidate_count": 6,
+        "atom_lineage_rows": 192,
+        "status": "CONSTRUCTED_6_EXACT_DFT_GEOMETRIES_NOT_EXECUTABLE_OR_EXECUTED"
+      },
+      "historical_dft_entry_proposal": {
+        "path": "benchmarks/nanosheet/si_sige_dft_candidates_v1/dft-entry-proposal.json",
+        "sha256": "2af855fe297f2996513b6a7e97eca292f626743a4b91c23587e55c7796bf83d8",
+        "authorized": false,
+        "next_gate": "Read-only Si/Ge POTCAR identity check under separate authority; no VASP launch."
+      },
+      "dft_force_label": {
+        "path": "benchmarks/nanosheet/si_sige_dft_attempt_001/force-comparison.json",
+        "sha256": "8399ce97c3a5450188418af8b9b63dfeac7d8d8ea06dd48d53646573b704f27d",
+        "case_id": "cr_sf_l5431_r000_000",
+        "terminal_status": "PASS_ALL_FROZEN_FORCE_GATES_EXPLORATORY_ONE_CONFIGURATION",
+        "full_cell_component_rmse_eV_per_A": 0.00569633626278605,
+        "interface_component_rmse_eV_per_A": 0.005373528161735618,
+        "full_cell_force_direction_cosine_median": 0.999999998973816,
+        "maximum_cross_engine_position_error_A": 3.552713678800501e-15,
+        "response_package_sha256": "8e310d8d2314894bee99cf66efb75c91d0be39ac173bc5f5f33332d3bf5dd7fb",
+        "sensitivity": {
+          "result_path": "benchmarks/nanosheet/si_sige_dft_sensitivity_v1/sensitivity-result.json",
+          "result_sha256": "06ac1b6ee670b07d285725160bc789c1dbe69be0f7c420733127c00e44907585",
+          "interpretation_amendment_path": "benchmarks/nanosheet/si_sige_dft_sensitivity_v1/interpretation-amendment.json",
+          "interpretation_amendment_sha256": "7184857ba221f5cbc209ebcf6e786e9e4175cc9efe6c93111f20723fc97c9649",
+          "higher_setting_full_cell_rmse_eV_per_A": 0.00026479532011969205,
+          "plain_Ge_vs_Ge_d_vector_p95_eV_per_A": 0.08573148333052878,
+          "plain_Ge_vs_Ge_d_vector_p95_gate_eV_per_A": 0.08,
+          "status": "PASS_NUMERICAL_BOUND_FAIL_GE_POTENTIAL_SENSITIVITY"
+        },
+        "ge_first_baseline": {
+          "path": "benchmarks/nanosheet/si_sige_ge_first_dft_attempt_001/ge-first-comparison.json",
+          "sha256": "ab2f09945d2126a8f8daace359bb5d0793191a54af457e659b8d20c68efec1b4",
+          "status": "PASS_GE_D_SPECIFIC_FORCE_GATES_AND_TERMINATION_ENERGY_SIGN",
+          "full_cell_component_rmse_eV_per_A": 0.07269911858341202,
+          "interface_component_rmse_eV_per_A": 0.02471384349149002,
+          "GRACE_ge_first_minus_si_first_eV": 13.12788701057434,
+          "DFT_ge_first_minus_si_first_eV": 13.322234399999985,
+          "relative_energy_sign_agreement": true,
+          "response_package_sha256": "bb846f8cf43c5c8efb6a739603b74ee00f307a6f35d3181c578838380f4f4b2c"
+        },
+        "maximum_force_registry_stress": {
+          "path": "benchmarks/nanosheet/si_sige_registry_stress_dft_attempt_001/registry-stress-comparison.json",
+          "sha256": "46a923c876166fca3bfdcfabee2b3a120b097c9df1759c86212c2b33b89b7d09",
+          "status": "PASS_GE_D_SPECIFIC_REGISTRY_STRESS_FORCE_AND_ENERGY_SIGN_GATES",
+          "full_cell_component_rmse_eV_per_A": 0.03942527093102545,
+          "interface_component_rmse_eV_per_A": 0.05279535266901487,
+          "registry_response_full_cell_rmse_eV_per_A": 0.07848219525011986,
+          "registry_response_interface_rmse_eV_per_A": 0.06531778325435836,
+          "GRACE_stress_minus_zero_eV": -0.6602394580841064,
+          "DFT_stress_minus_zero_eV": -0.8377124299999821,
+          "relative_energy_sign_agreement": true,
+          "response_package_sha256": "85118d165560fdddc116e906c05a67ff35683d72bd296338788b0c8cab970524"
+        }
+      },
+      "grace_relaxation_attempt": {
+        "path": "benchmarks/nanosheet/si_sige_grace_relaxation_v1/failure-outcome.json",
+        "sha256": "3fa5697d75e46f95665220d2452e0b438699aa0ef434596c774b27d9f283326a",
+        "status": "FAILED_FIRE_KK_RUNTIME_NONFINITE_COORDINATES_NO_DFT_ADMISSION",
+        "initial_energy_eV": -166.1562852859497,
+        "initial_force_2norm_eV_per_A": 2.26774522254818,
+        "observed_failure": "The exact binary emits Kokkos MINIMIZE compatibility warnings, then produces all-atom NaN coordinates after one fire/kk step; no final dump or data exists.",
+        "paired_DFT_admission": false,
+        "automatic_retry_or_method_change": false,
+        "response_package_sha256": "b4b07ebf31b2b6ec1f4f7085c5184546881386a14fbe5aab019f03b2f5a9c46e"
+      },
+      "grace_relaxation_cg_successor": {
+        "path": "benchmarks/nanosheet/si_sige_grace_relaxation_cg_v1/relaxation-outcome.json",
+        "sha256": "0ff6c828c29a84f79dcc4fdee0bb4df5f3c103471722c889b0b3b9bf01f54c5c",
+        "status": "PASS_GRACE_CG_RELAXATION_ADMISSION_FOR_PAIRED_DFT",
+        "terminal_steps": 12,
+        "energy_change_eV": -0.18811464309692383,
+        "final_force_2norm_eV_per_A": 0.016594876358860044,
+        "full_cell_RMSD_from_initial_A": 0.04552619332389162,
+        "minimum_pair_distance_A": 2.338617144420069,
+        "predecessor_fire_failure_preserved": true
+      },
+      "mutual_paired_relaxation": {
+        "DFT_side_path": "benchmarks/nanosheet/si_sige_paired_relaxation_dft_v1/paired-relaxation-dft-outcome.json",
+        "DFT_side_sha256": "b3bb166774307c1db9c6103ed316e1a2e8a18ff351885d94ba84050a31922a6f",
+        "mutual_path": "benchmarks/nanosheet/si_sige_paired_relaxation_grace_cross_v1/mutual-relaxation-outcome.json",
+        "mutual_sha256": "dea0279cdfbe9ace98507a8766731ffe3622c411b83c9aab587e253c68ad0167",
+        "status": "PASS_MUTUAL_GRACE_DFT_PAIRED_RELAXATION_GE_D_SPECIFIC",
+        "endpoint_full_cell_RMSD_A": 0.0043147838479608855,
+        "endpoint_interface_RMSD_A": 0.005518916719858501,
+        "DFT_force_at_GRACE_endpoint_max_eV_per_A": 0.015011214802626736,
+        "GRACE_force_at_DFT_endpoint_max_eV_per_A": 0.022111529954492615,
+        "GRACE_vs_DFT_force_RMSE_at_DFT_endpoint_eV_per_A": 0.0037570692269757837,
+        "GRACE_endpoint_energy_advantage_eV": 0.00058746337890625,
+        "DFT_response_package_sha256": "c63f8544e386a7647750e8b36dc325087edaf750151e0827351fc29d93d904d3",
+        "GRACE_cross_response_package_sha256": "2f6c248a7c548ef0a8f8e0f4acd252ff34358e5a09c4121eaa87fd0d0b676e33"
+      },
+      "random_alloy_extension": {
+        "construction_audit_path": "benchmarks/nanosheet/si_sige_random_alloy_v1/construction-audit.json",
+        "construction_audit_sha256": "49ddba0a15fb18f17b616e1ad6d36e0a2bd5302d461f811bbbb4e44b1da48fa3",
+        "assignment_count": 12870,
+        "symmetry_operation_count": 8,
+        "symmetry_orbit_count": 2102,
+        "selected_GRACE_case_count": 24,
+        "lineage_row_count": 768,
+        "GRACE_outcome_path": "benchmarks/nanosheet/si_sige_random_alloy_v1/random-alloy-outcome.json",
+        "GRACE_outcome_sha256": "926db1cf59d339b0412b3de98afeb676b12617775df1c4c72b02ce6bbdd9b2c1",
+        "GRACE_status": "PASS_24_RANDOM_OCCUPANCY_FIXED_STATIC_RESPONSES_NO_ACCURACY_CREDIT",
+        "GRACE_energy_range_eV": [-166.21645879745483, -166.04186630249023],
+        "GRACE_maximum_force_range_eV_per_A": [0.2984951398959932, 0.651296728829488],
+        "ordered_anchor_repeat_energy_error_eV": 0.000001430511474609375,
+        "ordered_anchor_repeat_force_RMSE_eV_per_A": 7.577104406580236e-8,
+        "DFT_candidate_count": 6,
+        "DFT_construction_manifest_path": "benchmarks/nanosheet/si_sige_random_alloy_dft_candidates_v1/construction-manifest.json",
+        "DFT_construction_manifest_sha256": "057426474d459c8d3211edfba430f326ecb5fbbf744c675c2488109fcc629165",
+        "SQS_like_DFT_path": "benchmarks/nanosheet/si_sige_random_alloy_sqs_dft_attempt_001/sqs-force-comparison.json",
+        "SQS_like_DFT_sha256": "22548c957f860bd101af5363eeb80a1a139b5aaf597da12731ae3a761b1ef6bf",
+        "SQS_like_status": "PASS_SQS_LIKE_GE_D_SPECIFIC_FORCE_GATES",
+        "SQS_like_full_cell_force_RMSE_eV_per_A": 0.004799177358751356,
+        "SQS_like_interface_force_RMSE_eV_per_A": 0.0029825188047777843,
+        "extreme_attempt_001_outcome_path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_v1/attempt-001-outcome.json",
+        "extreme_attempt_001_outcome_sha256": "2eb3cfaecc788be626fd3dd514cf35926b024b4e2e8e05d94bc8dc499e461c11",
+        "extreme_attempt_001_status": "FAILED_CONTROL_FLOW_AFTER_ONE_VALID_CASE",
+        "extreme_attempt_001_valid_case_id": "ra_14_cccc",
+        "extreme_attempt_001_full_cell_force_RMSE_eV_per_A": 0.003576867036221726,
+        "extreme_attempt_001_interface_force_RMSE_eV_per_A": 0.005258580236122142,
+        "extreme_attempt_001_GRACE_relative_to_source_eV": -0.06017303466796875,
+        "extreme_attempt_001_DFT_relative_to_source_eV": -0.07151998000000503,
+        "extreme_attempt_001_warning_audit_path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_v1/ra_14_cccc-numerical-warning-audit.json",
+        "extreme_attempt_001_warning_audit_sha256": "9cfeea16bbc85c7d3aa08eb2c80f3ab5464648859fbc63107ad251dc8b894424",
+        "extreme_attempt_001_warning_status": "ACCEPTED_UNDER_FROZEN_CONVERGENCE_GATES_WITH_RECOVERED_WARNINGS",
+        "DFT_labeled_random_occupancy_orbit_count": 6,
+        "remaining_extreme_DFT_case_count": 0,
+        "attempt_002_launch_failure_path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_attempt_002/launch-failure-outcome.json",
+        "attempt_002_launch_failure_sha256": "3c552487ede0635d2bc217a3e6a6756f7c3027b1557e499ca37af22e41e30cee",
+        "attempt_002_status": "FAILED_ADMISSION_SHELL_EMPTY_PROCESS_TABLE_NO_SCIENTIFIC_COMPUTE",
+        "attempt_002_DFT_cases_started": 0,
+        "attempt_003_population_validation_path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_attempt_003/population-validation.json",
+        "attempt_003_population_validation_sha256": "435cffee68705b6b3e6ebff1716a8981a379ce841e3a2fb93e6adcf0b629bd95",
+        "attempt_003_response_manifest_path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_attempt_003/response-manifest.json",
+        "attempt_003_response_manifest_sha256": "075b400b39c7ba66e78ab5a54a3fabaa6d480f8bdc9bdf4e687d1f2bf76c70b7",
+        "attempt_003_warning_audit_sha256": "c7bc688ae07743397d06116f3b41b3b01ac7d6c32c17bb36006363efdf24815e",
+        "attempt_003_status": "PASS_SIX_OCCUPANCY_FORCE_AND_RELATIVE_ENERGY_GATES_GE_D_SPECIFIC",
+        "six_case_force_gate_pass_count": 6,
+        "six_case_relative_energy_Pearson": 0.986699823254876,
+        "six_case_relative_energy_Spearman": 1.0,
+        "six_case_pairwise_order_agreement": 1.0,
+        "six_case_relative_energy_RMSE_eV": 0.0170887160026617,
+        "finite_screen_characterization_path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_attempt_003/finite-screen-characterization.json",
+        "finite_screen_characterization_sha256": "9d64a7db0681750569b472e77001588a7868ca5321c6d069130553fd361f3550",
+        "six_label_energy_residual_range_width_eV": 0.03219008388794009,
+        "twenty_four_case_pair_count": 276,
+        "twenty_four_case_robust_order_pair_count_under_observed_residual_range": 168,
+        "twenty_four_case_ambiguous_order_pair_count_under_observed_residual_range": 108,
+        "GRACE_maximum_case_robust_under_observed_residual_range": true,
+        "GRACE_minimum_case_robust_under_observed_residual_range": false,
+        "successor_remote_status": "ATTEMPT_003_SUCCESS_THREE_OF_THREE",
+        "GRACE_response_package_sha256": "bccd141464aedeb23ebd37b48c58e2714c3c8e49e95e2992223a51a9cda9f448",
+        "SQS_DFT_response_package_sha256": "4bf88217fb6253ae1c379abe65f29c5cac9e5587894d934f4a6f25bccb454eba"
+      }
+    }
+  ],
+  "independent_accuracy_coverage": {
+    "bulk_sio2_exact_configuration_labels": [
+      {
+        "path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_paired_dft_v0/paired-dft-evaluation.json",
+        "sha256": "55562f2826680fc253768680c9d7f586c2514dc2623ef257b4d276bbdcf07e0b",
+        "scope": "one 648-atom bulk SiO2 configuration"
+      },
+      {
+        "path": "benchmarks/mlip/hpc_candidate_v0/extended_validation_v0/www_v5_grace_boundary_dft_v0/boundary-dft-evaluation.json",
+        "sha256": "bffd8ac81489715021c67d962c9cb4584cbbbcf0d07b576619fe9ebe51879638",
+        "scope": "one 648-atom bulk SiO2 relaxation-boundary configuration"
+      }
+    ],
+    "ordered_si_sige_exact_configuration_labels": [
+      {
+        "path": "benchmarks/nanosheet/si_sige_dft_attempt_001/force-comparison.json",
+        "sha256": "8399ce97c3a5450188418af8b9b63dfeac7d8d8ea06dd48d53646573b704f27d",
+        "scope": "one exact 32-atom ordered coherent Si/Si0.5Ge0.5 si-first zero-registry fixed-coordinate configuration; numerically stable for Ge_d at 600 eV/6x6x1, but not potential-independent under the frozen Ge-vs-Ge_d p95 gate"
+      },
+      {
+        "path": "benchmarks/nanosheet/si_sige_ge_first_dft_attempt_001/ge-first-comparison.json",
+        "sha256": "ab2f09945d2126a8f8daace359bb5d0793191a54af457e659b8d20c68efec1b4",
+        "scope": "one exact 32-atom ordered coherent Si/Si0.5Ge0.5 ge-first zero-registry fixed-coordinate configuration under the same high-setting Ge_d-specific protocol"
+      },
+      {
+        "path": "benchmarks/nanosheet/si_sige_registry_stress_dft_attempt_001/registry-stress-comparison.json",
+        "sha256": "46a923c876166fca3bfdcfabee2b3a120b097c9df1759c86212c2b33b89b7d09",
+        "scope": "one response-selected maximum-interface-force ge-first coherent registry-stress configuration with absolute-force, differential-force, and registry relative-energy sign checks"
+      },
+      {
+        "path": "benchmarks/nanosheet/si_sige_paired_relaxation_grace_cross_v1/mutual-relaxation-outcome.json",
+        "sha256": "dea0279cdfbe9ace98507a8766731ffe3622c411b83c9aab587e253c68ad0167",
+        "scope": "one ordered si-first fixed-cell mutual GRACE-cg/DFT local relaxation basin with both cross-endpoint forces and same-engine endpoint energy ordering"
+      }
+    ],
+    "random_alloy_sige_exact_configuration_labels": [
+      {
+        "path": "benchmarks/nanosheet/si_sige_random_alloy_sqs_dft_attempt_001/sqs-force-comparison.json",
+        "sha256": "22548c957f860bd101af5363eeb80a1a139b5aaf597da12731ae3a761b1ef6bf",
+        "scope": "one deterministic finite-composition SQS-like descriptor-minimum occupancy with exact site-ID-aligned Ge_d-specific force comparison"
+      },
+      {
+        "path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_v1/attempt-001-outcome.json",
+        "sha256": "2eb3cfaecc788be626fd3dd514cf35926b024b4e2e8e05d94bc8dc499e461c11",
+        "scope": "one valid GRACE-energy-minimum occupancy DFT label retained from a four-case batch whose wrapper is rejected for premature case-order EOF and contradictory SUCCESS accounting"
+      },
+      {
+        "path": "benchmarks/nanosheet/si_sige_random_alloy_extremes_dft_attempt_003/population-validation.json",
+        "sha256": "435cffee68705b6b3e6ebff1716a8981a379ce841e3a2fb93e6adcf0b629bd95",
+        "scope": "six deterministic occupancies spanning source, SQS-like, GRACE energy extrema, and force extrema; all Ge_d-specific force gates pass and same-composition relative energies have Pearson 0.9867, Spearman 1.0, 15/15 pairwise order agreement, and 0.0171 eV RMSE"
+      }
+    ],
+    "warning": "Bulk SiO2 labels do not validate interfaces. The six deterministic Si/SiGe occupancy labels do not establish thermodynamic random-alloy or population validity; 2,096 random-occupancy orbits remain unlabeled, attempt-001 and the zero-compute attempt-002 failures remain preserved, EDDRMM warnings have no zero-effect or repeatability credit, fire/kk remains failed, and only cg/kk is admitted for the exact binary."
+  },
+  "largest_open_gaps_in_priority_order": [
+    {
+      "rank": 1,
+      "gap": "Chemically admitted bonded Si/SiO2 construction followed by GRACE and exact-configuration DFT labels",
+      "next_action": "The old 32-case matrix fails bonded-interface topology admission and its Normal/Fast/All DFT paths all timed out. The byte-replayed 612-atom replacement precursor has exact closed n=2 topology, and a formal first switch passes all construction diagnostics. Complete exhaustion disproves the prior throughput diagnosis for the old decorator domain; the source-aligned topology-first forced-scramble discriminator is frozen and awaits explicit authority. Require final strict construction admission before seeking GRACE."
+    },
+    {
+      "rank": 2,
+      "gap": "Random-alloy population labels, defects, and finite-temperature behavior for Si/SiGe",
+      "next_action": "The six source/SQS/energy/force-priority labels pass and the post-response 24-case descriptive envelope classifies 168/276 pair orders as robust and 108 as ambiguous under the observed residual range. Stop static occupancy DFT expansion unless a concrete decision requires one ambiguous pair; move to the higher-priority Si/SiO2 interface label."
+    },
+    {
+      "rank": 3,
+      "gap": "SiO2/HfO2 and HfO2/TiN interfaces in source-defensible phases and orientations",
+      "next_action": "Do not generate cases from current placeholders; supply attributable HfO2 and TiN structures satisfying the frozen source audit first.",
+      "reject_condition_evidence": {
+        "path": "benchmarks/nanosheet/gate-stack-interface-source-audit-v1.json",
+        "sha256": "cac56c3da4d310cd55e038b995843ab6572acfd3f35a73a867b1f601698d0341"
+      }
+    },
+    {
+      "rank": 4,
+      "gap": "Si/Si3N4 and NiSi/Si device interfaces",
+      "next_action": "Do not generate cases from the synthetic Si3N4 mapping fixture or an unspecified silicide phase; supply an attributable amorphous Si3N4 structure/protocol and an explicitly selected nickel-silicide phase first.",
+      "reject_condition_evidence": {
+        "path": "benchmarks/nanosheet/spacer-contact-interface-source-audit-v1.json",
+        "sha256": "d7417e3b33314c7318e36ec95eb2514ebb51fabb319ba215013921a585c52f2a"
+      }
+    },
+    {
+      "rank": 5,
+      "gap": "Defects, disorder, phase mixtures, grain boundaries, dopants, and process-conditioned morphologies across all declared materials",
+      "next_action": "Defer combinatorial broadening until the higher-priority interface gaps establish usable accuracy evidence."
+    }
+  ],
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "observed_evidence": "The legacy 32-case Si/SiO2 matrix fails bonded-interface topology admission. Its replacement is now a byte-replayed 612-atom periodic n=2 36-switch construction with Si288/O324, exact Si4/O2 coordination, 144 cross-interface Si-O bonds, zero deficits, 36 Si2+ transition atoms, 1.5780 A minimum pair distance, and internal oxide rings 183/68/1 for sizes 5/6/7. Production attempt-002 replays structure, 612-row atom map, 900-row bond map, receipt, and SHA inventory exactly. A 17-gate comparison against the DFT-GRACE-screened 648-atom a-SiO2 source passes, including three partial RDF Wasserstein distances <=0.1219 A and ring total variation 0.0747. The full 36+4x180 schedule completes but all 720 annealing proposals are rejected before Metropolis, so only the fixed 36-switch structure is admitted. The seven-case GRACE batch is locally byte-replayed and frozen; current sandbox transport prevents reaching the server. The 26-case ordered Si/SiGe matrix retains 832 source-lineage rows; six response-selected cases have byte-replayed VASP geometries. Other source audits still reject placeholder HfO2/TiN, synthetic Si3N4, and unspecified NiSi interfaces.",
+      "status": "PARTIAL_NOT_EXHAUSTIVE",
+      "largest_uncertainty": "The fixed 36-switch Si/SiO2 construction is exact and reference-consistent, but has zero accepted annealing moves and only one seed; four other required interfaces lack admissible sources, and the Si/SiGe matrix remains an ordered coherent hypothesis.",
+      "next_action": "Hold the exact fixed construction and execute only the already frozen GRACE numerical/metamorphic batch when transport is available; do not broaden construction or enter DFT before that response."
+    },
+    "L2_numerical_executability": {
+      "observed_evidence": "GRACE has run all 200 TiN/W cases, all 32 legacy straight/curved Si/SiO2 geometry cases, all 26 ordered Si/SiGe cases, and 24 audited random-occupancy representatives. Six deterministic Si/SiGe occupancies have valid Ge_d-specific VASP labels. The legacy Si/SiO2 straight baseline has three bounded numerical NO-GO paths: one-hour Normal, four-hour Fast with 47 finite steps, and four-hour All direct-orbital with 38 finite steps and no final force block; the replacement interface has not run any engine. cg/kk paired relaxation completes while fire/kk remains failed.",
+      "status": "PARTIAL_FAMILY_SPECIFIC_SI_SIO2_GRACE_EXTERNALLY_BLOCKED",
+      "largest_uncertainty": "Only cg/kk is admitted for Si/SiGe relaxation; the replacement Si/SiO2 construction has not yet returned any GRACE interface response because current transport is blocked before server contact.",
+      "next_action": "Run the frozen seven-case fixed-static GRACE batch when pinned transport is available; require finite outputs, exact repeatability, full-periodic covariance, and coordinate immutability before DFT."
+    },
+    "L3_physical_credibility": {
+      "observed_evidence": "Two exact bulk-SiO2 configurations, one exact TiN/W case, ordered Si/SiGe baselines/registry/paired relaxation, and six deterministic Si/SiGe occupancies have independent DFT comparisons. All six occupancy force gates pass; relative energies give Pearson 0.9867, Spearman 1.0, 15/15 pair ordering, and 0.0171 eV RMSE. A post-response descriptive envelope finds 168/276 robust and 108/276 ambiguous pair orders among 24 representatives. Recovered EDDRMM warnings retain no-zero-effect/no-repeatability limits, and plain Ge versus Ge_d still fails the potential-sensitivity p95 gate.",
+      "status": "SPARSE_NO_DEVICE_WIDE_CREDIT",
+      "largest_uncertainty": "No exact-configuration DFT label exists for the new chemically admitted Si/SiO2 construction; only 6/2102 Si/SiGe occupancy orbits have DFT labels, and defects, finite temperature, potential-independent, and population validity remain absent.",
+      "next_action": "Treat the Si/SiGe envelope as non-population evidence and legacy Si/SiO2 results as geometry/NO-GO evidence only; do not assign interface accuracy credit until a replacement construction and exact force state exist."
+    },
+    "L4_decision_usability": {
+      "observed_evidence": "Covered, enumerated, symmetry-reduced, numerically executed, exact-DFT-labeled, paired-relaxation, source-blocked, construction-rejected, and transport-blocked scopes are explicitly separated. Six Si/SiGe occupancy labels support bounded screening; the legacy Si/SiO2 matrix is blocked from bonded-interface use, while the replacement has exact construction/reference evidence and a frozen authorized GRACE batch whose server was not reached from the current sandbox.",
+      "status": "USABLE_FOR_BOUNDED_FIXED_CELL_SCREENING_AND_EXPERIMENT_PRIORITIZATION_ONLY",
+      "largest_uncertainty": "No current evidence supports a device-wide material, process, reliability, transport, or production decision.",
+      "next_action": "Use the Si/SiGe envelope only for fixed-screen prioritization; retain the new Si/SiO2 structure as one fixed GRACE candidate, run the prepared batch when transport returns, and make no material-stack/device decision before GRACE and exact DFT evidence."
+    }
+  }
+}

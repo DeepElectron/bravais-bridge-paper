@@ -1,0 +1,232 @@
+{
+  "NiSi": {
+    "basis": [
+      {
+        "basis_id": "nisi-0001",
+        "cartesian_position_A": [
+          0.04062532,
+          0.833025,
+          1.050696714
+        ],
+        "species": "Ni"
+      },
+      {
+        "basis_id": "nisi-0002",
+        "cartesian_position_A": [
+          2.54697468,
+          2.499075,
+          3.855396714
+        ],
+        "species": "Ni"
+      },
+      {
+        "basis_id": "nisi-0003",
+        "cartesian_position_A": [
+          2.62822532,
+          0.833025,
+          1.754003286
+        ],
+        "species": "Ni"
+      },
+      {
+        "basis_id": "nisi-0004",
+        "cartesian_position_A": [
+          5.13457468,
+          2.499075,
+          4.558703286
+        ],
+        "species": "Ni"
+      },
+      {
+        "basis_id": "nisi-0005",
+        "cartesian_position_A": [
+          0.923669696,
+          0.833025,
+          3.262763604
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "nisi-0006",
+        "cartesian_position_A": [
+          1.663930304,
+          2.499075,
+          0.458063604
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "nisi-0007",
+        "cartesian_position_A": [
+          3.511269696,
+          0.833025,
+          5.151336396
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "nisi-0008",
+        "cartesian_position_A": [
+          4.251530304,
+          2.499075,
+          2.346636396
+        ],
+        "species": "Si"
+      }
+    ],
+    "source_id": "cod-1532040-nisi-pnma",
+    "status": "NATIVE_MODERN_PNMA_BULK_SOURCE_ONLY",
+    "vectors": [
+      [
+        5.1752,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.3321,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.6094
+      ]
+    ]
+  },
+  "Si": {
+    "basis": [
+      {
+        "basis_id": "si-000",
+        "cartesian_position_A": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fractional": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "si-011",
+        "cartesian_position_A": [
+          0.0,
+          2.715475,
+          2.715475
+        ],
+        "fractional": [
+          0.0,
+          0.5,
+          0.5
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "si-111q",
+        "cartesian_position_A": [
+          1.3577375,
+          1.3577375,
+          1.3577375
+        ],
+        "fractional": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "si-133q",
+        "cartesian_position_A": [
+          1.3577375,
+          4.0732125,
+          4.0732125
+        ],
+        "fractional": [
+          0.25,
+          0.75,
+          0.75
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "si-101",
+        "cartesian_position_A": [
+          2.715475,
+          0.0,
+          2.715475
+        ],
+        "fractional": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "si-110",
+        "cartesian_position_A": [
+          2.715475,
+          2.715475,
+          0.0
+        ],
+        "fractional": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "si-313q",
+        "cartesian_position_A": [
+          4.0732125,
+          1.3577375,
+          4.0732125
+        ],
+        "fractional": [
+          0.75,
+          0.25,
+          0.75
+        ],
+        "species": "Si"
+      },
+      {
+        "basis_id": "si-331q",
+        "cartesian_position_A": [
+          4.0732125,
+          4.0732125,
+          1.3577375
+        ],
+        "fractional": [
+          0.75,
+          0.75,
+          0.25
+        ],
+        "species": "Si"
+      }
+    ],
+    "source_id": "si-diamond-construction",
+    "status": "CONSTRUCTION_TEMPLATE_ONLY",
+    "vectors": [
+      [
+        5.43095,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.43095,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.43095
+      ]
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "bravais-bridge/spacer-contact-interface-source-audit@1",
+  "status": "SI_SI3N4_AND_NISI_SI_NOT_ADMISSIBLE_FOR_NUMERICAL_CONSTRUCTION",
+  "audited_at_utc": "2026-08-16T17:58:00Z",
+  "question": "Can the current repository construct source-defensible Si/Si3N4 and NiSi/Si atomistic interfaces for GRACE or DFT?",
+  "answer": "No.",
+  "authoritative_material_scope": {
+    "path": "contracts/material-coverage.json",
+    "sha256": "1c1f529bdaadd6b80365607147ab918f19c385a3b5eb4764d53f4d36aa2d15ea",
+    "required_interfaces": [
+      "Si/Si3N4",
+      "NiSi/Si"
+    ],
+    "Si3N4_required_phase": "amorphous",
+    "Si3N4_gate_status": "PENDING",
+    "NiSi_required_phase": "crystalline but polymorph selection is unresolved among NiSi, Ni2Si, and NiSi2",
+    "NiSi_gate_status": "PENDING",
+    "both_consumable": false
+  },
+  "observed_repository_sources": {
+    "construction_site_registry": {
+      "path": "benchmarks/nanosheet/material-templates/gaa-construction-site-sources-v2.json",
+      "sha256": "522ff3a4940db6f39bbe75b9afb2e666afabda17c609ab16899633f458c09a1d",
+      "Si3N4_entry": {
+        "id": "si3n4-synthetic-mapping",
+        "declared_composition": {
+          "N": 4,
+          "Si": 3
+        },
+        "reference_cell_A": [
+          7.0,
+          7.0,
+          7.0
+        ],
+        "source_status": "SYNTHETIC_MAPPING_FIXTURE",
+        "physical_phase_evidence": false,
+        "relaxed": false,
+        "declared_limit": "not crystalline, amorphous, relaxed, or numerically admissible Si3N4"
+      },
+      "NiSi_entry_present": false
+    },
+    "frontend_numerical_bundle": {
+      "path": "benchmarks/nanosheet/frontend-scene-numerical-bundles-v1.json",
+      "sha256": "4c6a9169ca4bced43aa669bfdd45d3ea51e8d2978de1e43714eb109f14aa9213",
+      "full_scene_status": "BLOCKED_NO_ADMISSIBLE_FULL_SCENE_MATERIAL_MODEL",
+      "coupon_status": "BLOCKED_NO_TRACEABLE_INTERFACE_COUPON_DECK",
+      "declared_reason": "synthetic W/Si3N4 site sources and absent admitted four-material model coverage"
+    },
+    "atom_lineage_ledger": {
+      "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-lineage-v2.json",
+      "sha256": "ca7c95cb266035067daa93506057afdce1f1ed4cd1cd443d015370823d8fd144",
+      "Si3N4_site_source_id": "si3n4-synthetic-mapping",
+      "lineage_credit": "CONSTRUCTION_MEMBERSHIP_ONLY",
+      "physical_phase_evidence": false
+    },
+    "structure_file_inventory": {
+      "scope": "repository-local filenames representing POSCAR, CONTCAR, CIF, XYZ, structure, or structs artifacts",
+      "Si3N4_or_silicon_nitride_matches": 0,
+      "NiSi_or_nickel_silicide_matches": 0,
+      "limit": "A filename inventory cannot prove universal absence, but no candidate structure is bound by the authoritative coverage contract or current construction registries."
+    }
+  },
+  "admission_requirements_not_met": {
+    "Si3N4": [
+      "hash-bound amorphous atomistic structure or a frozen melt-quench preparation protocol",
+      "density and stoichiometry provenance",
+      "relaxed or independently labeled reference state",
+      "surface preparation and termination appropriate to Si"
+    ],
+    "NiSi": [
+      "explicit silicide phase selection",
+      "hash-bound crystallographic structure and lattice provenance",
+      "relaxed bulk reference or independent structural label",
+      "orientation and termination appropriate to Si contact"
+    ],
+    "interfaces": [
+      "registry or amorphous contact-generation policy",
+      "interfacial stoichiometry and termination",
+      "misfit, coherency, strain, or defect policy",
+      "construction uncertainty and reject conditions"
+    ]
+  },
+  "decision": {
+    "Si_Si3N4": "DO_NOT_BUILD_OR_RUN_GRACE_FROM_THE_SYNTHETIC_MAPPING_FIXTURE",
+    "NiSi_Si": "DO_NOT_BUILD_OR_RUN_GRACE_WITHOUT_PHASE_AND_STRUCTURE_SELECTION",
+    "reason": "Additional cases would characterize arbitrary site fixtures or an unspecified silicide phase and would not reduce the dominant construction uncertainty.",
+    "next_required_input": "A hash-bound amorphous Si3N4 structure or preparation protocol, plus an explicitly selected and sourced nickel-silicide phase structure, supplied locally or explicitly authorized for retrieval."
+  },
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "observed_evidence": "Si3N4 is explicitly a synthetic seven-site ownership fixture, and no NiSi phase structure is bound to the model.",
+      "status": "BLOCKED_FOR_THESE_TWO_INTERFACES_BY_MISSING_SOURCE_STRUCTURES",
+      "largest_uncertainty": "Amorphous Si3N4 state and nickel-silicide phase, orientation, termination, and registry are undefined.",
+      "next_action": "Acquire or supply attributable structures or preparation protocols before atomization."
+    },
+    "L2_numerical_executability": {
+      "observed_evidence": "No admissible interface construction exists for an engine test.",
+      "status": "NOT_TESTED",
+      "largest_uncertainty": "Engine behavior for the intended physical interfaces is unknown.",
+      "next_action": "Defer GRACE until L1 inputs exist."
+    },
+    "L3_physical_credibility": {
+      "observed_evidence": "No exact Si/Si3N4 or NiSi/Si interface label is bound to the model.",
+      "status": "NO_CREDIT",
+      "largest_uncertainty": "Both construction and interaction energetics are unknown.",
+      "next_action": "Plan independent bulk and interface labels only after source structures are frozen."
+    },
+    "L4_decision_usability": {
+      "observed_evidence": "The audit prevents synthetic atom ownership or an unspecified silicide phase from being reported as device evidence.",
+      "status": "USABLE_AS_A_REJECT_CONDITION_ONLY",
+      "largest_uncertainty": "No spacer or silicide-contact engineering decision is supportable.",
+      "next_action": "Limit current use to sourcing and experiment prioritization."
+    }
+  }
+}

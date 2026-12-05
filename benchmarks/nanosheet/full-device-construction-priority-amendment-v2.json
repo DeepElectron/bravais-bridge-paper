@@ -1,0 +1,74 @@
+{
+  "schema": "bravais-bridge/full-device-construction-priority-amendment@2",
+  "status": "PROVISIONAL_CORE_GAA_DEVICE_CONSTRUCTED_NEXT_GLOBAL_REGISTRATION",
+  "supersedes_priority_only": {
+    "path": "benchmarks/nanosheet/full-device-construction-priority-amendment-v1.json",
+    "sha256": "480f01987aff05b212f25b51065367b938fabe200291ff10697e3e4a4f823b35",
+    "rule": "Attempt-002 closes the parser-corrected construction action. Historical evidence and attempt-001 failure remain unchanged."
+  },
+  "construction_outcome": {
+    "path": "benchmarks/nanosheet/full_device_remote_construction_attempt_002/attempt-002-outcome.json",
+    "sha256": "61fa249100eec50d196264b9d90521ace1d6d07e0b5896e203056adfe705b022",
+    "status": "SUCCESS_PROVISIONAL_CORE_GAA_CONSTRUCTION_ENGINE_INELIGIBLE"
+  },
+  "counts": {
+    "remote_full_device_construction_attempts": 2,
+    "remote_full_device_construction_failures_before_product": 1,
+    "remote_full_device_construction_products": 1,
+    "current_device_atoms": 3822,
+    "instantiated_regions": 4,
+    "planned_uninstantiated_regions": 4,
+    "registered_unmerged_components": 1,
+    "registered_unmerged_component_atoms": 46372,
+    "observed_region_relations": 6,
+    "required_interface_program_edges": 7,
+    "model_or_scientific_engine_calls": 0,
+    "physical_credit": 0
+  },
+  "current_priority_queue": [
+    {
+      "rank": 1,
+      "uncertainty": "What one global CAD/scale authority should register the finite 3822-atom CSG skeleton and the 46372-atom four-layer gate-stack component without scaling atomic distances?",
+      "next_action": "Prefer real device CAD and process dimensions. If unavailable, separately freeze one explicitly provisional global geometry family and its uncertainty before producing any merged coordinate.",
+      "evidence_gain": "Would convert the current scheduling graph into one coherent single-coordinate material-stack construction."
+    },
+    {
+      "rank": 2,
+      "uncertainty": "Can SiO2 and HfO2 be instantiated in the selected finite-device geometry with source lineage and without importing the physically rejected Si/SiO2 relaxation path?",
+      "next_action": "After global registration, map the admitted component sources into explicit IL/high-k regions and run construction-only ownership, stoichiometry, separation and seam audits before any engine.",
+      "evidence_gain": "Would fill the two most important currently empty gate-stack regions while preserving the robust local Si/SiO2 negative."
+    },
+    {
+      "rank": 3,
+      "uncertainty": "Which local interface fact or independent label most reduces the next device-level decision uncertainty across the seven-edge portfolio?",
+      "next_action": "Rank all seven interfaces after global geometry is fixed. Si/SiNx remains one local gap with unknown chemistry, not the global blocker.",
+      "evidence_gain": "Would direct source requests and remote labels to the controlling interface rather than accumulating disconnected coupons."
+    }
+  ],
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "observed_evidence": "The first unified whole-device-first provisional product has byte-preserved 3822-atom coordinates, complete atom ownership, six observed relations, seven endpoint-bound interface-program edges, four explicit uninstantiated regions and one unmerged four-layer component. Independent audit passes 54/54 gates.",
+      "status": "PASS_PROVISIONAL_CORE_REGIONGRAPH_GLOBAL_CAD_REGISTRATION_MISSING",
+      "largest_uncertainty": "The current finite skeleton and four-layer component use incompatible scales and axes; no real CAD registration exists.",
+      "next_action": "Freeze one global CAD/scale authority before instantiating or merging additional layers."
+    },
+    "L2_numerical_executability": {
+      "observed_evidence": "Remote construction and independent audit execute successfully with one call each; all scientific engine calls remain zero by design.",
+      "status": "CONSTRUCTION_PIPELINE_EXECUTABLE_DEVICE_ENGINE_INELIGIBLE",
+      "largest_uncertainty": "The incomplete material stack and boundary intent prohibit a meaningful whole-device numerical run.",
+      "next_action": "Keep engine_eligible=false until global registration, material instantiation and boundary admission."
+    },
+    "L3_physical_credibility": {
+      "observed_evidence": "No model or physical response was generated; historical local interface evidence remains correctly bounded.",
+      "status": "NONE_DEVICE_WIDE",
+      "largest_uncertainty": "Device-wide phases, chemistry, process morphology, defects, charge, temperature and population variability remain unknown.",
+      "next_action": "After L1 registration, choose independent local discriminators across the seven interfaces."
+    },
+    "L4_decision_usability": {
+      "observed_evidence": "One global RegionGraph now organizes instantiated regions, missing regions, boundaries, component sources and all seven interfaces; Si/SiNx is one local edge rather than the portfolio bottleneck.",
+      "status": "USABLE_FOR_CONSTRUCTION_SCHEDULING_AND_SOURCE_REQUESTS_ONLY",
+      "largest_uncertainty": "No performance, transport, bending, reliability or production decision is supported.",
+      "next_action": "Use the RegionGraph to obtain the global CAD/scale facts and then schedule local material/interface admission."
+    }
+  }
+}

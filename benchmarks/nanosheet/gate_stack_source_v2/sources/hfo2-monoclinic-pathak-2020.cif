@@ -1,0 +1,1467 @@
+##############################################################################
+#                                                                            #
+# This CIF contains the data in a paper accepted for publication in          #
+# Acta Crystallographica Section C. It conforms to the requirements of       #
+# Notes for Authors for Acta Crystallographica Section C, and has been       #
+# peer reviewed under the auspices of the IUCr Commission on Journals.       #
+#                                                                            #
+# Full details of the Crystallographic Information File format               #
+# are given in the paper "The Crystallographic Information File (CIF):       #
+# a New Standard Archive File for Crystallography" by S. R. Hall, F. H.      #
+# Allen and I. D. Brown [Acta Cryst. (1991), A47, 655-685].                  #
+#                                                                            #
+# The current version of the core CIF dictionary is obtainable from          #
+# ftp://ftp.iucr.org/pub/cif_core.dic.                                       #
+#                                                                            #
+# Software is freely available for graphical display of the structure(s)     #
+# in this CIF. For information consult the CIF software page                 #
+# http://www.iucr.org/resources/cif/software.                                #
+#                                                                            #
+# This file may be used for bona fide research purposes within the           #
+# scientific community so long as proper attribution is given to the journal # 
+# article from which it was obtained.                                        #
+#                                                                            #
+##############################################################################
+data_global
+loop_
+    _audit_conform_dict_name
+    _audit_conform_dict_version
+    cif_core.dic .
+    cif_pd.dic .
+_journal_data_validation_number     ?
+_journal_date_recd_electronic     2020-05-27
+_journal_date_accepted     2020-10-19
+_journal_name_full     'Acta Crystallographica, Section C'
+_journal_year     2020
+_journal_volume     76
+_journal_issue      1
+_journal_page_first               1034
+_journal_page_last                1042
+_journal_paper_category     FA
+_journal_paper_doi     10.1107/S2053229620013960
+_journal_coeditor_code     OV3141
+loop_
+    _publ_contact_author_name
+    _publ_contact_author_address
+    _publ_contact_author_email
+    _publ_contact_author_fax
+    _publ_contact_author_phone
+    'Das, Parnika'
+;
+Variable Energy Cyclotron Centre
+1/AF Bidhannagar
+Kolkata 700 064
+India
+Homi Bhabha National Institute
+Training School Hostel
+Anushaktinagar
+Mumbai 400 094
+India
+;
+ 'parnika@vecc.gov.in' . 9433066901
+    'Das, Tilak'
+;
+Dipartimento di Scienza dei Material
+Universit\`a degli Studi di Milano-Bicocca
+Via R. Cozzi 55
+Milano 20125
+Italy
+;
+ 'tilak.iitm@ymail.com' . .
+_publ_section_title
+;
+Crystal structure of monoclinic hafnia (HfO~2~) revisited with synchrotron
+X-ray, neutron diffraction and first-principles calculations
+;
+loop_
+    _publ_author_name
+    _publ_author_footnote
+    _publ_author_address
+    'Pathak, Santanu' .
+;
+Variable Energy Cyclotron Centre
+1/AF Bidhannagar
+Kolkata 700 064
+India
+Homi Bhabha National Institute
+Training School Hostel
+Anushaktinagar
+Mumbai 400 094
+India
+;
+    'Das, Parnika' .
+;
+Variable Energy Cyclotron Centre
+1/AF Bidhannagar
+Kolkata 700 064
+India
+Homi Bhabha National Institute
+Training School Hostel
+Anushaktinagar
+Mumbai 400 094
+India
+;
+    'Das, Tilak' .
+;
+Dipartimento di Scienza dei Material
+Universit\`a degli Studi di Milano-Bicocca
+Via R. Cozzi 55
+Milano 20125
+Italy
+;
+    'Mandal, Guruprasad' .
+;
+Centre for Rural and Cryogenic Technologies
+Jadavpur University
+Kolkata 700 032
+India
+;
+    'Joseph, Boby' .
+;
+Elettra-Sincrotrone Trieste
+S.S. 14
+Km 163.5 in Area Science Park
+Basovizza
+34149 Trieste
+Italy
+;
+    'Sahu, Manjulata' .
+;
+Radioanalytical Chemistry Division
+Bhabha Atomic Research Centre
+Trombay
+Mumbai 400 085
+India
+;
+    'Kaushik, S.D.' .
+;
+UGC--DAE Consortium for Scientific Research
+246C
+CFB
+Bhabha Atomic Research Centre
+Mumbai 400 085
+India
+;
+    'Siruguri, Vasudeva' .
+;
+UGC--DAE Consortium for Scientific Research
+246C
+CFB
+Bhabha Atomic Research Centre
+Mumbai 400 085
+India
+;
+_publ_section_synopsis
+;
+This work reports the precise crystal structure parameters of monoclinic hafnia
+(HfO~2~) and its validation from first-principles calculations. Complementary
+synchrotron X-ray and neutron diffraction experiments were performed and it is
+observed that the high-resolution neutron diffraction data significantly
+improves the precision of constituent oxygen atom positions in bulk HfO~2~
+relative to that obtained from earlier X-ray diffraction studies.
+;
+data_I_synchrotron
+loop_
+    _audit_conform_dict_name
+    _audit_conform_dict_version
+    cif_core.dic .
+    cif_pd.dic .
+_pd_block_diffractogram_id     2020|HfO2_synchrotron_diff|VECC
+_chemical_name_systematic
+;
+Hafnium oxide
+;
+_chemical_name_common     Hafnia
+_chemical_formula_moiety     'Hf O2'
+_chemical_formula_sum     'Hf O2'
+_chemical_formula_structural     HfO2
+_chemical_formula_analytical     ?
+_chemical_formula_weight     210.49
+_chemical_melting_point     ?
+_chemical_compound_source     ?
+_space_group_crystal_system     monoclinic
+_space_group_name_H-M_alt     'P 21/c'
+_space_group_name_Hall     '-P 2ybc'
+loop_
+    _symmetry_equiv_pos_site_id
+    _symmetry_equiv_pos_as_xyz
+    1 x,y,z
+    2 -x,1/2+y,1/2-z
+    3 -x,-y,-z
+    4 X,1/2-y,1/2+z
+_cell_length_a     5.1145(2)
+_cell_length_b     5.1682(2)
+_cell_length_c     5.2900(2)
+_cell_angle_alpha     90.0000
+_cell_angle_beta     99.211(3)
+_cell_angle_gamma     90.0000
+_cell_volume     138.025(8)
+_cell_formula_units_Z     4
+_cell_measurement_temperature     295
+_cell_special_details     ?
+_exptl_crystal_description     sphere
+_exptl_crystal_size_rad     0.000025
+_exptl_crystal_density_diffrn     10.129
+_pd_char_colour     white
+_pd_char_particle_morphology     sphere
+_exptl_absorpt_coefficient_mu     ?
+_exptl_absorpt_correction_type     cylinder
+_exptl_absorpt_process_details
+;
+GSAS Absorption/surface roughness correction: function number 0
+(Lobanov & alte da Veiga, 1998).6th European Powder
+Diffraction
+Conference, 22-25 August 1998, Budapest, Hungary, Abstract P12-16.)
+Debye-Scherrer absorption correction Term (= MU.r/wave) =     0.20573E-01
+Correction is not refined.
+;
+_exptl_absorpt_correction_T_min     0.98267
+_exptl_absorpt_correction_T_max     0.98267
+_exptl_special_details     ?
+_diffrn_ambient_temperature     295
+_diffrn_source     'synchrotron'
+_diffrn_radiation_type     'synchrotron'
+_diffrn_radiation_wavelength     0.5007
+_diffrn_radiation_monochromator     Si-crystal
+_diffrn_measurement_device_type     'Measurement at synchrotron beamline'
+_diffrn_detector     'Image plate'
+_pd_instr_dist_src/spec     ?
+_pd_instr_dist_spec/detc     ?
+_pd_instr_location     ?
+loop_
+    _refln_index_h
+    _refln_index_k
+    _refln_index_l
+    _refln_observed_status
+    _refln_F_squared_meas
+    _refln_F_squared_calc
+    _refln_phase_calc
+    _refln_d_spacing
+    1 0 0 o 3100.107 1933.510 180.00 5.04852
+    0 1 1 o 4930.323 5118.459 0.00 3.67327
+    1 1 0 o 4063.518 4216.834 180.00 3.61141
+    -1 1 1 o 49607.74 50257.38 0.00 3.14341
+    1 1 1 o 49798.59 51489.98 180.00 2.82288
+    0 0 2 o 35117.90 37926.13 180.00 2.61089
+    0 2 0 o 29094.924 31070.404 0.00 2.58410
+    2 0 0 o 35928.63 37784.09 180.00 2.52426
+    -1 0 2 o 11271.970 13095.377 0.00 2.48725
+    0 1 2 o 227.860 283.073 180.00 2.33040
+    0 2 1 o 8234.262 8773.151 180.00 2.31602
+    1 2 0 o 467.359 532.802 180.00 2.30028
+    2 1 0 o -4.785 39.560 180.00 2.26817
+    -1 1 2 o 991.144 1218.091 0.00 2.24121
+    -2 1 1 o 15762.307 15980.443 180.00 2.19918
+    1 0 2 o 10156.249 10727.512 180.00 2.18104
+    -1 2 1 o 3563.490 3717.441 180.00 2.16411
+    1 2 1 o 9.180 17.909 180.00 2.05063
+    1 1 2 o 5817.204 5653.396 0.00 2.00943
+    -2 0 2 o 22166.580 21477.293 0.00 1.98006
+    2 1 1 o 314.799 306.556 0.00 1.97898
+    -2 1 2 o 2395.437 2573.815 180.00 1.84900
+    0 2 2 o 31276.645 31038.045 180.00 1.83663
+    2 2 0 o 40298.80 40058.97 180.00 1.80571
+    -1 2 2 o 20716.412 20843.545 0.00 1.79201
+    -2 2 1 o 9301.968 9332.769 180.00 1.77031
+    2 0 2 o 51045.37 49019.46 0.00 1.68499
+    3 0 0 o 8266.767 7963.809 0.00 1.68284
+    1 2 2 o 3003.152 2852.105 180.00 1.66672
+    0 1 3 o 24407.367 23083.668 180.00 1.64956
+    2 2 1 o 10870.643 10321.085 0.00 1.64922
+    -1 1 3 o 14887.523 14395.683 180.00 1.64330
+    0 3 1 o 1268.975 1199.815 0.00 1.63600
+    1 3 0 o 20588.645 20039.043 180.00 1.63042
+    2 1 2 o 174.527 159.315 0.00 1.60200
+    3 1 0 o 2050.730 1937.719 0.00 1.60015
+    -3 1 1 o 23602.176 22371.205 180.00 1.59965
+    -1 3 1 o 18902.996 17421.346 0.00 1.57973
+    -2 2 2 o 13663.588 12395.550 0.00 1.57170
+    1 3 1 o 27996.842 25126.607 180.00 1.53392
+    -3 0 2 o 40376.64 37443.74 180.00 1.53043
+    1 1 3 o 25535.744 22100.984 0.00 1.50215
+    -2 1 3 o 30935.248 27998.932 0.00 1.48810
+    3 1 1 o 40397.59 36738.94 0.00 1.46859
+    -3 1 2 o 263.264 245.183 180.00 1.46744
+_pd_meas_2theta_fixed     ?
+_pd_meas_2theta_range_min     4.0089
+_pd_meas_2theta_range_max     19.9601
+_pd_meas_2theta_range_inc     0.0114
+_pd_meas_number_of_points     1399
+_pd_meas_scan_method     fixed
+_pd_meas_special_details     ?
+_refine_special_details     ?
+_reflns_number_total     45
+_refine_ls_matrix_type     full
+_refine_ls_R_factor_all     ?
+_refine_ls_goodness_of_fit_all     1.219
+_refine_ls_restrained_S_all     ?
+_refine_ls_number_parameters     41
+_refine_ls_number_restraints     0
+_refine_ls_number_constraints     ?
+_refine_ls_hydrogen_treatment     ?
+_refine_ls_weighting_scheme     ?
+_refine_ls_weighting_details     ?
+_refine_ls_shift/su_max     0.00
+_refine_ls_shift/su_mean     0.00
+_refine_ls_extinction_method     ?
+_refine_ls_extinction_coef     ?
+loop_
+    _atom_type_symbol
+    _atom_type_description
+    _atom_type_scat_dispersion_real
+    _atom_type_scat_dispersion_imag
+    _atom_type_scat_source
+    Hf Hf 0 0
+;
+Cromer, D. T. (1974) International Tables for X-ray Crystallography, Vol IV,
+Table 2.2A, Birmingham: Kynoch Press. (Present distributor D. Reidel,
+Dordrecht.)
+;
+    O O 0 0
+;
+Cromer, D. T. (1974) International Tables for X-ray Crystallography, Vol IV,
+Table 2.2A, Birmingham: Kynoch Press. (Present distributor D. Reidel,
+Dordrecht.)
+;
+_computing_data_collection     ?
+_computing_cell_refinement     ?
+_computing_data_reduction     ?
+_computing_structure_solution
+;
+GSAS (Larson & Von Dreele, 2004)
+;
+_computing_structure_refinement
+;
+GSAS (Larson & Von Dreele, 2004)
+;
+_computing_molecular_graphics     ?
+_computing_publication_material     ?
+_pd_calibration_special_details     'Standard LaB~6~ was used for calibration'
+_pd_prep_cool_rate     ?
+_pd_prep_pressure     101.3
+_pd_prep_temperature     295
+_pd_proc_2theta_range_min     4.0089
+_pd_proc_2theta_range_max     19.9601
+_pd_proc_2theta_range_inc     0.0114
+_pd_proc_info_data_reduction     ?
+_pd_proc_info_excluded_regions     ?
+_pd_proc_ls_background_function
+;
+GSAS Background function number 1 with 2 terms. Shifted Chebyshev
+function of 1st kind.
+;
+_pd_proc_ls_pref_orient_corr
+;
+General Simple Harmonic (GSH) description
+using Orientation Distribution Function (ODF)
+Von Dreele, R. B. (1997). <i>J. Appl. Cryst.</i> <b>30</b>, 517--525.
+;
+_pd_proc_ls_prof_R_factor     0.0805
+_pd_proc_ls_prof_wR_factor     0.1110
+_pd_proc_ls_prof_wR_expected     0.09105
+_pd_proc_ls_profile_function
+;
+CW Profile function number 2 Profile coefficients for Simpson's rule
+integration of pseudovoigt function Howard, C. J.  (1982). <i>J. Appl.
+Cryst.</i>, <b>15</b>, 615--620.
+Thompson, P., Cox, D. E. & Hastings, J. B. (1987). <i>J. Appl.
+Cryst.</i>,
+<b>20</b>, 79--83.
+Peak tails are ignored  where the intensity is below 0.0010 times the peak.
+;
+_pd_proc_ls_special_details     ?
+_pd_proc_wavelength     0.5007
+_pd_spec_mount_mode     transmission
+_pd_spec_mounting     'Capillary'
+_pd_spec_shape     cylinder
+_pd_spec_size_axial     25
+_pd_spec_size_equat     0.1
+_pd_spec_size_thick     ?
+loop_
+    _atom_site_type_symbol
+    _atom_site_label
+    _atom_site_fract_x
+    _atom_site_fract_y
+    _atom_site_fract_z
+    _atom_site_U_iso_or_equiv
+    _atom_site_occupancy
+    _atom_site_symmetry_multiplicity
+    Hf Hf 0.2751(3)   0.0396(3)   0.2073(3)   0.0049(7) 0.9962(16) 4
+    O O1 0.066(4)   0.326(4)   0.339(4)   0.016(6) 1.0 4
+    O O2 0.456(4)   0.757(3)   0.487(5)   0.007(5) 1.0 4
+loop_
+    _atom_site_aniso_label
+    _atom_site_aniso_U_11
+    _atom_site_aniso_U_22
+    _atom_site_aniso_U_33
+    _atom_site_aniso_U_12
+    _atom_site_aniso_U_13
+    _atom_site_aniso_U_23
+    _atom_site_aniso_type_symbol
+    ? ? ? ? ? ? ? ?
+_geom_special_details     ?
+loop_
+    _geom_bond_atom_site_label_1
+    _geom_bond_atom_site_label_2
+    _geom_bond_site_symmetry_1
+    _geom_bond_site_symmetry_2
+    _geom_bond_distance
+    _geom_bond_publ_flag
+    Hf Hf . 2_645 3.441(3) n
+    Hf Hf . 2_655 3.441(3) n
+    Hf Hf . -1_555 3.305(4) n
+    Hf Hf . -1_655 3.447(4) n
+    Hf Hf . -2_554 3.424(2) n
+    Hf Hf . -2_555 3.424(2) n
+    Hf O1 . 1_555 2.01(3) n
+    Hf O1 . 2_545 2.05(3) n
+    Hf O1 . -2_554 2.18(2) n
+    Hf O2 . 1_545 2.18(3) n
+    Hf O2 . 2_645 2.16(3) n
+    Hf O2 . -1_666 2.21(3) n
+    Hf O2 . -2_554 2.21(3) n
+    O1 Hf . 1_555 2.01(3) n
+    O1 Hf . 2_555 2.05(3) n
+    O1 Hf . -2_555 2.18(2) n
+    O2 Hf . 1_565 2.18(3) n
+    O2 Hf . 2_655 2.16(3) n
+    O2 Hf . -1_666 2.21(3) n
+    O2 Hf . -2_555 2.21(3) n
+loop_
+    _geom_angle_atom_site_label_1
+    _geom_angle_atom_site_label_2
+    _geom_angle_atom_site_label_3
+    _geom_angle_site_symmetry_1
+    _geom_angle_site_symmetry_2
+    _geom_angle_site_symmetry_3
+    _geom_angle
+    _geom_angle_publ_flag
+    O1 Hf O1 1_555 . 2_545 87.0(4) n
+    O1 Hf O1 1_555 . -2_565 82.1(6) n
+    O1 Hf O2 1_555 . 1_545 116.7(9) n
+    O1 Hf O2 1_555 . 2_645 101.3(8) n
+    O1 Hf O2 1_555 . -1_666 72.6(8) n
+    O1 Hf O2 1_555 . -2_565 168.4(8) n
+    O1 Hf O1 2_545 . -2_565 77.2(9) n
+    O1 Hf O2 2_545 . 1_545 88.9(8) n
+    O1 Hf O2 2_545 . 2_645 145.0(9) n
+    O1 Hf O2 2_545 . -1_666 139.6(9) n
+    O1 Hf O2 2_545 . -2_565 89.1(8) n
+    O1 Hf O2 -2_565 . 1_545 156.2(8) n
+    O1 Hf O2 -2_565 . 2_645 70.6(8) n
+    O1 Hf O2 -2_565 . -1_666 131.3(8) n
+    O1 Hf O2 -2_565 . -2_565 86.4(9) n
+    O2 Hf O2 1_545 . 2_645 116.0(6) n
+    O2 Hf O2 1_545 . -1_666 71.1(7) n
+    O2 Hf O2 1_545 . -2_565 74.1(4) n
+    O2 Hf O2 2_645 . -1_666 74.5(5) n
+    O2 Hf O2 2_645 . -2_565 76.0(7) n
+    O2 Hf O2 -1_666 . -2_565 116.8(6) n
+    Hf O1 Hf 1_555 . 2_555 147.7(10) n
+    Hf O1 Hf 1_555 . -2_555 109.3(9) n
+    Hf O1 Hf 2_555 . -2_555 102.8(9) n
+    Hf O2 Hf 1_565 . 2_655 105.0(12) n
+    Hf O2 Hf 1_565 . -1_666 108.9(7) n
+    Hf O2 Hf 1_565 . -2_555 130.8(10) n
+    Hf O2 Hf 2_655 . -1_666 103.1(9) n
+    Hf O2 Hf 2_655 . -2_555 104.0(7) n
+    Hf O2 Hf -1_666 . -2_555 102.0(11) n
+data_I_Neutron
+loop_
+    _audit_conform_dict_name
+    _audit_conform_dict_version
+    cif_core.dic .
+    cif_pd.dic .
+_pd_block_diffractogram_id     2020|HfO2_neutron_diff|VECC
+_chemical_name_systematic
+;
+Hafnium oxide
+;
+_chemical_name_common     Hafnia
+_chemical_formula_moiety     'Hf O2'
+_chemical_formula_sum     'Hf O2'
+_chemical_formula_structural     HfO2
+_chemical_formula_analytical     ?
+_chemical_formula_weight     210.49
+_chemical_melting_point     ?
+_chemical_compound_source     ?
+_space_group_crystal_system     monoclinic
+_space_group_name_H-M_alt     'P 21/c'
+_space_group_name_Hall     '-P 2ybc'
+loop_
+    _symmetry_equiv_pos_site_id
+    _symmetry_equiv_pos_as_xyz
+    1 x,y,z
+    2 -x,1/2+y,1/2-z
+    3 -x,-y,-z
+    4 X,1/2-y,1/2+z
+_cell_length_a     5.1145(2)
+_cell_length_b     5.1682(2)
+_cell_length_c     5.2900(2)
+_cell_angle_alpha     90.0000
+_cell_angle_beta     99.211(3)
+_cell_angle_gamma     90.0000
+_cell_volume     138.025(8)
+_cell_formula_units_Z     4
+_cell_measurement_temperature     295
+_cell_special_details     ?
+_exptl_crystal_description     sphere
+_exptl_crystal_size_rad     0.000025
+_exptl_crystal_density_diffrn     10.129
+_pd_char_colour     white
+_pd_char_particle_morphology     sphere
+_exptl_absorpt_coefficient_mu     ?
+_exptl_absorpt_correction_type     cylinder
+_exptl_absorpt_process_details
+;
+GSAS Absorption/surface roughness correction: function number 0
+(Lobanov & alte da Veiga, 1998).6th European Powder
+Diffraction
+Conference, 22-25 August 1998, Budapest, Hungary, Abstract P12-16.)
+Debye-Scherrer absorption correction
+Term (= MU.r/wave) =     0.78900
+Correction is not refined.
+;
+_exptl_absorpt_correction_T_min     0.15386
+_exptl_absorpt_correction_T_max     0.21946
+_exptl_special_details     ?
+_diffrn_ambient_temperature     295
+_diffrn_source     'nuclear reactor'
+_diffrn_radiation_type     'neutron'
+_diffrn_radiation_wavelength     1.48
+_diffrn_radiation_monochromator     Si-crystal
+_diffrn_measurement_device_type     'Powder diffractometer-3 (PD-3)'
+_diffrn_detector     '3He Position sensitive detector'
+_pd_instr_dist_src/spec     ?
+_pd_instr_dist_spec/detc     ?
+_pd_instr_location     ?
+loop_
+    _refln_index_h
+    _refln_index_k
+    _refln_index_l
+    _refln_observed_status
+    _refln_F_squared_meas
+    _refln_F_squared_calc
+    _refln_phase_calc
+    _refln_d_spacing
+    1 0 0 o 0.331 0.333 180.00 5.04852
+    0 1 1 o 1.499 1.656 0.00 3.67327
+    1 1 0 o 0.792 0.817 180.00 3.61141
+    -1 1 1 o 9.605 8.715 0.00 3.14341
+    1 1 1 o 3.693 3.974 180.00 2.82288
+    0 0 2 o 1.618 1.727 180.00 2.61089
+    0 2 0 o 0.854 0.789 180.00 2.58410
+    2 0 0 o 0.191 0.226 0.00 2.52426
+    -1 0 2 o 3.336 3.998 180.00 2.48725
+    0 1 2 o 1.208 0.997 0.00 2.33040
+    0 2 1 o 0.022 0.020 0.00 2.31602
+    1 2 0 o 0.335 0.328 0.00 2.30028
+    2 1 0 o 6.894 6.396 180.00 2.26817
+    -1 1 2 o 0.275 0.258 180.00 2.24121
+    -2 1 1 o 3.156 3.716 180.00 2.19918
+    1 0 2 o 8.713 9.459 180.00 2.18104
+    -1 2 1 o 6.276 5.950 180.00 2.16411
+    1 2 1 o 0.615 0.601 0.00 2.05063
+    1 1 2 o 15.287 13.985 0.00 2.00943
+    -2 0 2 o 4.000 3.825 0.00 1.98006
+    2 1 1 o 1.245 1.198 0.00 1.97898
+    -2 1 2 o 4.252 4.205 180.00 1.84900
+    0 2 2 o 15.973 15.483 180.00 1.83663
+    2 2 0 o 26.966 26.586 180.00 1.80571
+    -1 2 2 o 21.746 22.926 0.00 1.79201
+    -2 2 1 o 7.068 8.315 180.00 1.77031
+    2 0 2 o 28.927 28.518 0.00 1.68499
+    3 0 0 o 0.423 0.415 0.00 1.68284
+    1 2 2 o 1.026 0.955 0.00 1.66672
+    0 1 3 o 10.497 9.694 180.00 1.64956
+    2 2 1 o 3.504 3.241 0.00 1.64922
+    -1 1 3 o 6.978 6.630 180.00 1.64330
+    0 3 1 o 0.169 0.162 180.00 1.63600
+    1 3 0 o 6.858 6.527 180.00 1.63042
+    2 1 2 o 0.112 0.112 0.00 1.60200
+    3 1 0 o 0.313 0.317 0.00 1.60015
+    -3 1 1 o 7.259 7.379 180.00 1.59965
+    -1 3 1 o 1.921 2.001 0.00 1.57973
+    -2 2 2 o 0.823 0.789 0.00 1.57170
+    1 3 1 o 18.128 16.951 180.00 1.53392
+    -3 0 2 o 39.762 39.323 180.00 1.53043
+    1 1 3 o 2.188 2.291 0.00 1.50215
+    -2 1 3 o 2.710 2.892 0.00 1.48810
+    3 1 1 o 13.196 14.262 0.00 1.46859
+    -3 1 2 o 1.375 1.468 0.00 1.46744
+    0 2 3 o 1.578 1.737 0.00 1.44364
+    -1 2 3 o 2.315 2.541 0.00 1.43944
+    0 3 2 o 0.642 0.706 180.00 1.43792
+    2 3 0 o 3.784 4.146 0.00 1.42294
+    -1 3 2 o 2.209 2.265 0.00 1.41621
+    2 2 2 o 0.252 0.242 0.00 1.41144
+    3 2 0 o 4.716 4.439 0.00 1.41017
+    -3 2 1 o 0.281 0.263 180.00 1.40983
+    -2 3 1 o 0.220 0.183 180.00 1.40542
+    1 3 2 o 0.430 0.327 0.00 1.35188
+    2 3 1 o 3.677 3.267 180.00 1.34249
+    1 2 3 o 3.316 2.926 0.00 1.34172
+    -2 2 3 o 3.630 3.062 0.00 1.33168
+    3 0 2 o 0.639 0.614 0.00 1.32144
+    3 2 1 o 0.733 0.720 180.00 1.31765
+    -3 2 2 o 0.475 0.468 0.00 1.31681
+    -1 0 4 o 30.738 30.308 180.00 1.31596
+    0 0 4 o 4.118 3.903 0.00 1.30545
+    -2 3 2 o 0.320 0.306 180.00 1.29968
+    2 1 3 o 0.555 0.542 0.00 1.29390
+    0 4 0 o 8.756 8.531 0.00 1.29205
+    3 1 2 o 5.613 5.795 0.00 1.28025
+    -3 1 3 o 0.208 0.216 0.00 1.27898
+    -1 1 4 o 1.636 1.711 0.00 1.27527
+    0 1 4 o 2.262 2.379 180.00 1.26569
+    4 0 0 o 7.460 8.223 0.00 1.26213
+    0 4 1 o 15.004 16.011 180.00 1.25422
+    1 4 0 o 8.097 8.439 180.00 1.25171
+    -2 0 4 o 2.682 2.894 0.00 1.24363
+    -4 1 1 o 1.540 1.601 0.00 1.23722
+    -1 4 1 o 0.967 0.952 0.00 1.22832
+    4 1 0 o 18.199 17.713 180.00 1.22610
+    0 3 3 o 0.545 0.535 0.00 1.22442
+    -1 3 3 o 0.314 0.320 0.00 1.22186
+    1 0 4 o 1.465 1.602 180.00 1.21752
+    -4 0 2 o 3.051 3.349 180.00 1.21509
+    -2 1 4 o 4.213 4.278 0.00 1.20911
+    1 4 1 o 1.509 1.447 180.00 1.20642
+    2 3 2 o 3.150 2.875 0.00 1.20459
+    3 3 0 o 0.134 0.119 0.00 1.20380
+    -3 3 1 o 0.182 0.161 180.00 1.20359
+    2 2 3 o 0.335 0.092 0.00 1.18709
+    1 1 4 o 0.119 0.033 0.00 1.18508
+    -4 1 2 o 0.179 0.051 180.00 1.18284
+    3 2 2 o 0.153 0.054 0.00 1.17653
+    -3 2 3 o 0.029 0.011 0.00 1.17554
+    -1 2 4 o 0.033 0.015 0.00 1.17266
+    0 2 4 o 0.005 0.005 0.00 1.16520
+    1 3 3 o 9.573 10.047 0.00 1.16037
+    0 4 2 o 1.046 1.038 0.00 1.15801
+    4 1 1 o 0.064 0.060 180.00 1.15436
+    -2 3 3 o 13.844 12.976 0.00 1.15386
+    2 4 0 o 0.043 0.041 180.00 1.15014
+    -1 4 2 o 0.350 0.338 180.00 1.14658
+    3 3 1 o 0.001 0.001 180.00 1.14469
+    -3 3 2 o 6.319 5.927 180.00 1.14415
+    -4 2 1 o 0.058 0.053 0.00 1.14287
+    -2 4 1 o 0.107 0.092 180.00 1.14083
+    4 2 0 o 2.862 1.944 0.00 1.13409
+    -3 0 4 o 3.653 4.007 0.00 1.12213
+    -2 2 4 o 6.325 6.898 180.00 1.12061
+    1 4 2 o 5.422 5.540 180.00 1.11163
+    2 4 1 o 3.332 3.669 0.00 1.10639
+    1 2 4 o 18.200 20.824 0.00 1.10140
+    -4 2 2 o 1.081 1.210 180.00 1.09959
+    3 1 3 o 6.693 7.193 180.00 1.09770
+    -3 1 4 o 6.437 6.705 0.00 1.09658
+    2 0 4 o 9.480 8.579 180.00 1.09052
+    -4 1 3 o 8.450 7.658 180.00 1.08495
+    -2 4 2 o 13.918 12.426 0.00 1.08206
+    4 2 1 o 5.463 4.723 180.00 1.07660
+    4 0 2 o 0.331 0.292 180.00 1.07113
+    2 1 4 o 5.239 4.738 180.00 1.06702
+    2 3 3 o 4.146 4.491 0.00 1.05596
+    4 1 2 o 1.918 2.015 180.00 1.04884
+    3 3 2 o 14.386 15.059 180.00 1.04850
+    -3 3 3 o 1.756 1.825 0.00 1.04780
+    -1 3 4 o 0.502 0.513 180.00 1.04576
+    0 3 4 o 7.043 6.847 0.00 1.04046
+    0 4 3 o 1.686 1.604 0.00 1.03746
+    -1 4 3 o 2.182 2.079 0.00 1.03590
+    -1 1 5 o 0.800 0.765 0.00 1.03539
+    3 2 3 o 1.032 1.085 0.00 1.03020
+    -3 2 4 o 12.323 13.157 0.00 1.02927
+    2 4 2 o 6.095 6.518 0.00 1.02531
+    3 4 0 o 0.590 0.627 180.00 1.02483
+    -3 4 1 o 9.522 10.097 0.00 1.02470
+    -4 3 1 o 10.772 11.381 0.00 1.02447
+    0 1 5 o 7.306 7.612 0.00 1.02367
+    -4 2 3 o 2.374 2.258 0.00 1.01964
+    4 3 0 o 1.145 1.052 0.00 1.01813
+    0 5 1 o 0.418 0.371 0.00 1.01396
+    1 5 0 o 2.200 1.977 180.00 1.01263
+    5 0 0 o 9.804 9.187 180.00 1.00970
+    -2 3 4 o 4.341 4.132 0.00 1.00834
+    -2 1 5 o 3.874 3.684 180.00 1.00514
+    2 2 4 o 3.218 3.046 180.00 1.00472
+    -5 1 1 o 0.221 0.204 0.00 1.00288
+    -1 5 1 o 1.833 1.642 0.00 1.00013
+    1 4 3 o 0.306 0.280 0.00 0.99763
+    -5 0 2 o 1.066 0.986 0.00 0.99695
+    1 3 4 o 5.661 5.519 180.00 0.99428
+    -2 4 3 o 0.031 0.030 180.00 0.99348
+    -4 3 2 o 10.910 10.867 0.00 0.99295
+    5 1 0 o 0.001 0.001 0.00 0.99097
+    -4 0 4 o 6.842 6.946 0.00 0.99003
+    4 2 2 o 14.028 14.215 180.00 0.98949
+    1 5 1 o 0.313 0.314 0.00 0.98820
+    3 4 1 o 0.054 0.054 0.00 0.98761
+    -3 4 2 o 4.270 4.239 180.00 0.98726
+    -5 1 2 o 11.816 12.227 0.00 0.97890
+    -1 2 5 o 0.002 0.003 180.00 0.97817
+    4 3 1 o 4.394 4.498 180.00 0.97592
+    1 1 5 o 1.294 1.292 180.00 0.97393
+    -4 1 4 o 1.291 1.260 180.00 0.97235
+    0 2 5 o 3.301 3.200 180.00 0.96827
+    0 5 2 o 8.541 8.963 180.00 0.96106
+    3 0 4 o 13.872 14.399 180.00 0.95975
+    2 5 0 o 0.539 0.536 0.00 0.95655
+    -1 5 2 o 10.433 10.000 0.00 0.95450
+    -2 2 5 o 0.721 0.679 0.00 0.95255
+    -2 5 1 o 1.175 1.113 180.00 0.95117
+    -5 2 1 o 1.879 1.790 180.00 0.95062
+    5 1 1 o 3.538 3.568 180.00 0.94673
+    3 1 4 o 10.047 10.040 0.00 0.94362
+    -3 1 5 o 2.292 2.273 0.00 0.94270
+    3 3 3 o 2.746 2.711 180.00 0.94096
+    5 2 0 o 0.995 0.984 180.00 0.94046
+    -3 3 4 o 1.202 1.192 180.00 0.94025
+_pd_meas_2theta_fixed     ?
+_pd_meas_2theta_range_min     15.0003
+_pd_meas_2theta_range_max     104.2983
+_pd_meas_2theta_range_inc     0.0369
+_pd_meas_number_of_points     2421
+_pd_meas_scan_method     fixed
+_pd_meas_special_details     ?
+_refine_special_details     ?
+_reflns_number_total     174
+_refine_ls_matrix_type     full
+_refine_ls_R_factor_all     ?
+_refine_ls_goodness_of_fit_all     1.79
+_refine_ls_restrained_S_all     ?
+_refine_ls_number_parameters     48
+_refine_ls_number_restraints     0
+_refine_ls_number_constraints     ?
+_refine_ls_hydrogen_treatment     ?
+_refine_ls_weighting_scheme     ?
+_refine_ls_weighting_details     ?
+_refine_ls_shift/su_max     0.05
+_refine_ls_shift/su_mean     0.05
+_refine_ls_extinction_method     ?
+_refine_ls_extinction_coef     ?
+loop_
+    _atom_type_symbol
+    _atom_type_description
+    _atom_type_scat_length_neutron
+    _atom_type_scat_source
+    Hf Hf 7.77 'Sears,V.F. (1992) Neutron News 3(3), 26-37'
+    O O 5.803 'Sears,V.F. (1992) Neutron News 3(3), 26-37'
+_computing_data_collection     ?
+_computing_cell_refinement     ?
+_computing_data_reduction     ?
+_computing_structure_solution
+;
+GSAS (Larson & Von Dreele, 2004)
+;
+_computing_structure_refinement
+;
+GSAS (Larson & Von Dreele, 2004)
+;
+_computing_molecular_graphics     ?
+_computing_publication_material     ?
+_pd_calibration_special_details     ?
+_pd_prep_cool_rate     ?
+_pd_prep_pressure     101.3
+_pd_prep_temperature     295
+_pd_proc_2theta_range_min     15.0003
+_pd_proc_2theta_range_max     104.2983
+_pd_proc_2theta_range_inc     0.0369
+_pd_proc_info_data_reduction     ?
+_pd_proc_info_excluded_regions     ?
+_pd_proc_ls_background_function
+;
+GSAS Background function number 1 with 14 terms. Shifted Chebyshev
+function of 1st kind.
+;
+_pd_proc_ls_pref_orient_corr
+;
+General Simple Harmonic (GSH) description using Orientation Distribution
+Function (ODF). Von Dreele, R. B. (1997). <i>J. Appl. Cryst.</i>,
+<b>30</b>,
+517--525.
+;
+_pd_proc_ls_prof_R_factor     0.0240
+_pd_proc_ls_prof_wR_factor     0.0309
+_pd_proc_ls_prof_wR_expected     0.01727
+_pd_proc_ls_profile_function
+;
+CW Profile function number 2 Profile coefficients for Simpson's rule
+integration of pseudovoigt function Howard, C.J.  (1982). <i>J. Appl.
+Cryst.</i>, <b>15</b>, 615--620.
+Thompson, P., Cox, D. E. & Hastings, J. B. (1987). <i>J. Appl.
+Cryst.</i>,
+<b>20</b>, 79--83.
+Peak tails are ignored  where the intensity is below 0.0010 times the peak.
+;
+_pd_proc_ls_special_details     ?
+_pd_proc_wavelength     1.48
+_pd_spec_mount_mode     transmission
+_pd_spec_mounting     'vanadium can'
+_pd_spec_shape     cylinder
+_pd_spec_size_axial     50
+_pd_spec_size_equat     5
+_pd_spec_size_thick     ?
+loop_
+    _atom_site_type_symbol
+    _atom_site_label
+    _atom_site_fract_x
+    _atom_site_fract_y
+    _atom_site_fract_z
+    _atom_site_U_iso_or_equiv
+    _atom_site_occupancy
+    _atom_site_symmetry_multiplicity
+    Hf Hf 0.2747(4)   0.0402(4)   0.2078(4)   0.006(2)   1.0 4
+    O O1 0.0668(5) 0.3267(4) 0.3420(4) 0.0090(5) 1.0 4
+    O O2 0.4519(5) 0.7551(5) 0.4844(5) 0.0073(4) 1.0 4
+loop_
+    _atom_site_aniso_label
+    _atom_site_aniso_U_11
+    _atom_site_aniso_U_22
+    _atom_site_aniso_U_33
+    _atom_site_aniso_U_12
+    _atom_site_aniso_U_13
+    _atom_site_aniso_U_23
+    _atom_site_aniso_type_symbol
+    ? ? ? ? ? ? ? ?
+_geom_special_details     ?
+loop_
+    _geom_bond_atom_site_label_1
+    _geom_bond_atom_site_label_2
+    _geom_bond_site_symmetry_1
+    _geom_bond_site_symmetry_2
+    _geom_bond_distance
+    _geom_bond_publ_flag
+    Hf Hf . 2_645 3.444(3) n
+    Hf Hf . 2_655 3.444(3) n
+    Hf Hf . -1_555 3.305(4) n
+    Hf Hf . -1_655 3.455(5) n
+    Hf Hf . -2_554 3.420(3) n
+    Hf Hf . -2_555 3.420(3) n
+    Hf O1 . 1_555 2.017(4) n
+    Hf O1 . 2_545 2.047(4) n
+    Hf O1 . -2_554 2.166(3) n
+    Hf O2 . 1_545 2.170(4) n
+    Hf O2 . 2_645 2.163(4) n
+    Hf O2 . -1_666 2.235(4) n
+    Hf O2 . -2_554 2.211(4) n
+    O1 Hf . 1_555 2.017(4) n
+    O1 Hf . 2_555 2.047(4) n
+    O1 Hf . -2_555 2.166(3) n
+    O2 Hf . 1_565 2.170(4) n
+    O2 Hf . 2_655 2.163(4) n
+    O2 Hf . -1_666 2.235(4) n
+    O2 Hf . -2_555 2.211(4) n
+loop_
+    _geom_angle_atom_site_label_1
+    _geom_angle_atom_site_label_2
+    _geom_angle_atom_site_label_3
+    _geom_angle_site_symmetry_1
+    _geom_angle_site_symmetry_2
+    _geom_angle_site_symmetry_3
+    _geom_angle
+    _geom_angle_publ_flag
+    O1 Hf O1 1_555 . 2_545 87.36(9) n
+    O1 Hf O1 1_555 . -2_565 82.54(10) n
+    O1 Hf O2 1_555 . 1_545 116.61(14) n
+    O1 Hf O2 1_555 . 2_645 101.85(13) n
+    O1 Hf O2 1_555 . -1_666 72.53(12) n
+    O1 Hf O2 1_555 . -2_565 168.22(14) n
+    O1 Hf O1 2_545 . -2_565 76.67(12) n
+    O1 Hf O2 2_545 . 1_545 88.65(12) n
+    O1 Hf O2 2_545 . 2_645 144.97(14) n
+    O1 Hf O2 2_545 . -1_666 140.37(15) n
+    O1 Hf O2 2_545 . -2_565 88.48(12) n
+    O1 Hf O2 -2_565 . 1_545 155.58(13) n
+    O1 Hf O2 -2_565 . 2_645 71.26(12) n
+    O1 Hf O2 -2_565 . -1_666 131.37(13) n
+    O1 Hf O2 -2_565 . -2_565 85.77(12) n
+    O2 Hf O2 1_545 . 2_645 115.72(11) n
+    O2 Hf O2 1_545 . -1_666 71.65(13) n
+    O2 Hf O2 1_545 . -2_565 74.28(8) n
+    O2 Hf O2 2_645 . -1_666 73.94(9) n
+    O2 Hf O2 2_645 . -2_565 75.64(13) n
+    O2 Hf O2 -1_666 . -2_565 116.99(11) n
+    Hf O1 Hf 1_555 . 2_555 146.87(12) n
+    Hf O1 Hf 1_555 . -2_555 109.67(14) n
+    Hf O1 Hf 2_555 . -2_555 103.33(12) n
+    Hf O2 Hf 1_565 . 2_655 105.27(13) n
+    Hf O2 Hf 1_565 . -1_666 108.35(13) n
+    Hf O2 Hf 1_565 . -2_555 131.78(16) n
+    Hf O2 Hf 2_655 . -1_666 102.08(14) n
+    Hf O2 Hf 2_655 . -2_555 104.36(13) n
+    Hf O2 Hf -1_666 . -2_555 101.50(12) n
+data_Neutron
+loop_
+    _audit_conform_dict_name
+    _audit_conform_dict_version
+    cif_core.dic .
+    cif_pd.dic .
+_pd_block_diffractogram_id     2020|HfO2_neutron_diff_comb|VECC
+_exptl_crystal_density_diffrn     10.129
+_exptl_absorpt_coefficient_mu     ?
+_exptl_absorpt_correction_type     cylinder
+_exptl_absorpt_process_details
+;
+GSAS Absorption/surface roughness correction: function number 0
+(Lobanov & alte da Veiga, 1998).6th European Powder
+Diffraction
+Conference, 22-25 August 1998, Budapest, Hungary, Abstract P12-16.)
+Debye-Scherrer absorption correction
+Term (= MU.r/wave) =     0.78900
+Correction is not refined.
+;
+_exptl_absorpt_correction_T_min     0.15386
+_exptl_absorpt_correction_T_max     0.22272
+_exptl_special_details     ?
+_diffrn_ambient_temperature     295
+_diffrn_source     'nuclear reactor'
+_diffrn_radiation_type     'neutron'
+_diffrn_radiation_wavelength     1.48
+_diffrn_radiation_monochromator     Si-crystal
+_diffrn_measurement_device_type     'Powder diffractometer-3 (PD-3)'
+_diffrn_detector     '3He Position sensitive detector'
+_pd_instr_dist_src/spec     ?
+_pd_instr_dist_spec/detc     ?
+_pd_instr_location     ?
+loop_
+    _refln_index_h
+    _refln_index_k
+    _refln_index_l
+    _refln_observed_status
+    _refln_F_squared_meas
+    _refln_F_squared_calc
+    _refln_phase_calc
+    _refln_d_spacing
+    1 0 0 o 0.361 0.333 180.00 5.04852
+    0 1 1 o 1.571 1.623 0.00 3.67327
+    1 1 0 o 0.875 0.796 180.00 3.61141
+    -1 1 1 o 9.070 8.777 0.00 3.14341
+    1 1 1 o 3.613 3.870 180.00 2.82288
+    0 0 2 o 1.554 1.689 180.00 2.61089
+    0 2 0 o 0.861 0.773 180.00 2.58410
+    2 0 0 o 0.217 0.219 0.00 2.52426
+    -1 0 2 o 3.826 4.013 180.00 2.48725
+    0 1 2 o 1.253 0.993 0.00 2.33040
+    0 2 1 o 0.025 0.022 0.00 2.31602
+    1 2 0 o 0.350 0.334 0.00 2.30028
+    2 1 0 o 7.040 6.475 180.00 2.26817
+    -1 1 2 o 0.289 0.271 180.00 2.24121
+    -2 1 1 o 3.023 3.713 180.00 2.19918
+    1 0 2 o 7.918 9.069 180.00 2.18104
+    -1 2 1 o 5.892 5.985 180.00 2.16411
+    1 2 1 o 0.586 0.591 0.00 2.05063
+    1 1 2 o 15.059 14.089 0.00 2.00943
+    -2 0 2 o 3.855 3.833 0.00 1.98006
+    2 1 1 o 1.232 1.235 0.00 1.97898
+    -2 1 2 o 4.388 4.266 180.00 1.84900
+    0 2 2 o 16.555 15.558 180.00 1.83663
+    2 2 0 o 27.676 26.185 180.00 1.80571
+    -1 2 2 o 21.575 22.542 0.00 1.79201
+    -2 2 1 o 6.943 8.287 180.00 1.77031
+    2 0 2 o 28.792 28.418 0.00 1.68499
+    3 0 0 o 0.453 0.445 0.00 1.68284
+    1 2 2 o 1.014 0.941 0.00 1.66672
+    0 1 3 o 10.504 9.596 180.00 1.64956
+    2 2 1 o 3.524 3.223 0.00 1.64922
+    -1 1 3 o 7.246 6.702 180.00 1.64330
+    0 3 1 o 0.170 0.155 180.00 1.63600
+    1 3 0 o 7.360 6.565 180.00 1.63042
+    2 1 2 o 0.087 0.087 0.00 1.60200
+    3 1 0 o 0.326 0.331 0.00 1.60015
+    -3 1 1 o 7.186 7.314 180.00 1.59965
+    -1 3 1 o 1.890 1.880 0.00 1.57973
+    -2 2 2 o 0.857 0.779 0.00 1.57170
+    1 3 1 o 18.298 17.170 180.00 1.53392
+    -3 0 2 o 39.052 38.916 180.00 1.53043
+    1 1 3 o 2.354 2.346 0.00 1.50215
+    -2 1 3 o 2.838 2.741 0.00 1.48810
+    3 1 1 o 12.794 14.192 0.00 1.46859
+    -3 1 2 o 1.334 1.463 0.00 1.46744
+    0 2 3 o 1.879 1.842 0.00 1.44364
+    -1 2 3 o 2.513 2.431 0.00 1.43944
+    0 3 2 o 0.649 0.627 180.00 1.43792
+    2 3 0 o 4.153 4.127 0.00 1.42294
+    -1 3 2 o 2.325 2.226 0.00 1.41621
+    2 2 2 o 0.280 0.254 0.00 1.41144
+    3 2 0 o 4.905 4.357 0.00 1.41017
+    -3 2 1 o 0.332 0.293 180.00 1.40983
+    -2 3 1 o 0.205 0.161 180.00 1.40542
+    1 3 2 o 0.434 0.331 0.00 1.35188
+    2 3 1 o 3.732 3.176 180.00 1.34249
+    1 2 3 o 3.446 2.922 0.00 1.34172
+    -2 2 3 o 3.686 3.062 0.00 1.33168
+    3 0 2 o 0.692 0.664 0.00 1.32144
+    3 2 1 o 0.803 0.791 180.00 1.31765
+    -3 2 2 o 0.454 0.450 0.00 1.31681
+    -1 0 4 o 30.516 30.325 180.00 1.31596
+    0 0 4 o 3.804 3.820 0.00 1.30545
+    -2 3 2 o 0.294 0.291 180.00 1.29968
+    2 1 3 o 0.514 0.497 0.00 1.29390
+    0 4 0 o 8.573 8.246 0.00 1.29205
+    3 1 2 o 5.333 5.770 0.00 1.28025
+    -3 1 3 o 0.204 0.223 0.00 1.27898
+    -1 1 4 o 1.466 1.621 0.00 1.27527
+    0 1 4 o 2.179 2.378 180.00 1.26569
+    4 0 0 o 6.994 7.818 0.00 1.26213
+    0 4 1 o 15.312 15.827 180.00 1.25422
+    1 4 0 o 8.477 8.505 180.00 1.25171
+    -2 0 4 o 2.530 2.659 0.00 1.24363
+    -4 1 1 o 1.481 1.549 0.00 1.23722
+    -1 4 1 o 0.960 0.967 0.00 1.22832
+    4 1 0 o 17.769 17.725 180.00 1.22610
+    0 3 3 o 0.599 0.605 0.00 1.22442
+    -1 3 3 o 0.276 0.292 0.00 1.22186
+    1 0 4 o 1.460 1.677 180.00 1.21752
+    -4 0 2 o 3.027 3.468 180.00 1.21509
+    -2 1 4 o 4.142 4.269 0.00 1.20911
+    1 4 1 o 1.371 1.341 180.00 1.20642
+    2 3 2 o 3.090 2.932 0.00 1.20459
+    3 3 0 o 0.096 0.090 0.00 1.20380
+    -3 3 1 o 0.179 0.167 180.00 1.20359
+    2 2 3 o 0.283 0.118 0.00 1.18709
+    1 1 4 o 0.133 0.054 0.00 1.18508
+    -4 1 2 o 0.152 0.062 180.00 1.18284
+    3 2 2 o 0.061 0.027 0.00 1.17653
+    -3 2 3 o 0.023 0.011 0.00 1.17554
+    -1 2 4 o 0.044 0.024 0.00 1.17266
+    0 2 4 o 0.013 0.014 0.00 1.16520
+    1 3 3 o 9.301 9.830 0.00 1.16037
+    0 4 2 o 1.013 1.023 0.00 1.15801
+    4 1 1 o 0.069 0.068 180.00 1.15436
+    -2 3 3 o 13.506 13.149 0.00 1.15386
+    2 4 0 o 0.054 0.054 180.00 1.15014
+    -1 4 2 o 0.317 0.318 180.00 1.14658
+    3 3 1 o 0.004 0.004 180.00 1.14469
+    -3 3 2 o 6.114 5.929 180.00 1.14415
+    -4 2 1 o 0.059 0.056 0.00 1.14287
+    -2 4 1 o 0.115 0.101 180.00 1.14083
+    4 2 0 o 2.969 2.014 0.00 1.13409
+    -3 0 4 o 3.843 3.849 0.00 1.12213
+    -2 2 4 o 6.886 6.861 180.00 1.12061
+    1 4 2 o 5.687 5.408 180.00 1.11163
+    2 4 1 o 3.447 3.560 0.00 1.10639
+    1 2 4 o 18.536 20.219 0.00 1.10140
+    -4 2 2 o 1.078 1.161 180.00 1.09959
+    3 1 3 o 6.755 7.056 180.00 1.09770
+    -3 1 4 o 6.669 6.802 0.00 1.09658
+    2 0 4 o 9.568 8.894 180.00 1.09052
+    -4 1 3 o 7.982 7.615 180.00 1.08495
+    -2 4 2 o 13.266 12.471 0.00 1.08206
+    4 2 1 o 5.199 4.664 180.00 1.07660
+    4 0 2 o 0.348 0.313 180.00 1.07113
+    2 1 4 o 5.008 4.579 180.00 1.06702
+    2 3 3 o 3.991 4.309 0.00 1.05596
+    4 1 2 o 1.908 2.063 180.00 1.04884
+    3 3 2 o 13.816 14.867 180.00 1.04850
+    -3 3 3 o 1.735 1.849 0.00 1.04780
+    -1 3 4 o 0.472 0.488 180.00 1.04576
+    0 3 4 o 7.100 6.694 0.00 1.04046
+    0 4 3 o 1.643 1.516 0.00 1.03746
+    -1 4 3 o 2.237 2.075 0.00 1.03590
+    -1 1 5 o 0.886 0.826 0.00 1.03539
+    3 2 3 o 1.083 1.116 0.00 1.03020
+    -3 2 4 o 12.493 13.074 0.00 1.02927
+    2 4 2 o 5.915 6.216 0.00 1.02531
+    3 4 0 o 0.563 0.588 180.00 1.02483
+    -3 4 1 o 9.726 10.142 0.00 1.02470
+    -4 3 1 o 10.943 11.374 0.00 1.02447
+    0 1 5 o 7.101 7.284 0.00 1.02367
+    -4 2 3 o 2.473 2.305 0.00 1.01964
+    4 3 0 o 1.136 1.016 0.00 1.01813
+    0 5 1 o 0.362 0.306 0.00 1.01396
+    1 5 0 o 2.201 1.874 180.00 1.01263
+    5 0 0 o 10.084 8.920 180.00 1.00970
+    -2 1 5 o 4.071 3.657 180.00 1.00514
+    2 2 4 o 3.332 2.981 180.00 1.00472
+    -2 3 4 o 4.577 4.111 0.00 1.00834
+    -5 1 1 o 0.211 0.185 0.00 1.00288
+    -1 5 1 o 2.022 1.739 0.00 1.00013
+    1 4 3 o 0.281 0.250 0.00 0.99763
+    -5 0 2 o 1.111 1.003 0.00 0.99695
+    1 3 4 o 5.918 5.704 180.00 0.99428
+    -2 4 3 o 0.024 0.023 180.00 0.99348
+    -4 3 2 o 10.958 10.849 0.00 0.99295
+    5 1 0 o 0.002 0.002 0.00 0.99097
+    -4 0 4 o 6.794 6.895 0.00 0.99003
+    4 2 2 o 13.444 13.619 180.00 0.98949
+    1 5 1 o 0.342 0.343 0.00 0.98820
+    3 4 1 o 0.070 0.070 0.00 0.98761
+    -3 4 2 o 4.024 3.984 180.00 0.98726
+    -5 1 2 o 11.821 12.158 0.00 0.97890
+    -1 2 5 o 0.000 0.000 180.00 0.97817
+    4 3 1 o 4.432 4.479 180.00 0.97592
+    1 1 5 o 1.451 1.414 180.00 0.97393
+    -4 1 4 o 1.283 1.211 180.00 0.97235
+    0 2 5 o 3.571 3.291 180.00 0.96827
+    0 5 2 o 8.850 9.009 180.00 0.96106
+    3 0 4 o 13.282 13.488 180.00 0.95975
+    2 5 0 o 0.558 0.556 0.00 0.95655
+    -1 5 2 o 10.361 10.077 0.00 0.95450
+    -2 2 5 o 0.734 0.707 0.00 0.95255
+    -2 5 1 o 1.194 1.157 180.00 0.95117
+    -5 2 1 o 1.853 1.807 180.00 0.95062
+    5 1 1 o 3.391 3.480 180.00 0.94673
+    3 1 4 o 10.179 10.273 0.00 0.94362
+    -3 1 5 o 2.196 2.192 0.00 0.94270
+    3 3 3 o 2.853 2.813 180.00 0.94096
+    5 2 0 o 1.083 1.068 180.00 0.94046
+    -3 3 4 o 1.129 1.114 180.00 0.94025
+_pd_meas_2theta_fixed     ?
+_pd_meas_2theta_range_min     15.0003
+_pd_meas_2theta_range_max     104.2983
+_pd_meas_2theta_range_inc     0.0369
+_pd_meas_number_of_points     2421
+_pd_meas_scan_method     fixed
+_pd_meas_special_details     ?
+_reflns_number_total     174
+loop_
+    _atom_type_symbol
+    _atom_type_description
+    _atom_type_scat_length_neutron
+    _atom_type_scat_source
+    Hf Hf 7.77 'Sears,V.F. (1992) Neutron News 3(3), 26-37'
+    O O 5.803 'Sears,V.F. (1992) Neutron News 3(3), 26-37'
+_computing_data_collection     ?
+_computing_cell_refinement     ?
+_computing_data_reduction     ?
+_computing_structure_solution
+;
+GSAS (Larson & Von Dreele, 2004)
+;
+_computing_structure_refinement
+;
+GSAS (Larson & Von Dreele, 2004)
+;
+_computing_molecular_graphics     ?
+_computing_publication_material     ?
+_pd_calibration_special_details     ?
+_pd_prep_cool_rate     ?
+_pd_prep_pressure     101.3
+_pd_prep_temperature     295
+_pd_proc_2theta_range_min     15.0003
+_pd_proc_2theta_range_max     104.2983
+_pd_proc_2theta_range_inc     0.0369
+_pd_proc_info_data_reduction     ?
+_pd_proc_info_excluded_regions     ?
+_pd_proc_wavelength     1.48
+_pd_spec_mount_mode     transmission
+_pd_spec_mounting     'vanadium can'
+_pd_spec_shape     cylinder
+_pd_spec_size_axial     50
+_pd_spec_size_equat     5
+_pd_spec_size_thick     ?
+data_I_combined_b
+loop_
+    _audit_conform_dict_name
+    _audit_conform_dict_version
+    cif_core.dic .
+    cif_pd.dic .
+_pd_block_diffractogram_id     2020|HfO2_synchrotron_diff_comb|VECC
+_cell_special_details     ?
+_exptl_crystal_description     sphere
+_exptl_crystal_size_rad     0.000025
+_exptl_crystal_density_diffrn     10.129
+_pd_char_colour     white
+_pd_char_particle_morphology     sphere
+_exptl_absorpt_coefficient_mu     ?
+_exptl_absorpt_correction_type     cylinder
+_exptl_absorpt_process_details
+;
+GSAS Absorption/surface roughness correction: function number 0
+(Lobanov & alte da Veiga, 1998).6th European Powder
+Diffraction
+Conference, 22-25 August 1998, Budapest, Hungary, Abstract P12-16.)
+Debye-Scherrer absorption correction
+Term (= MU.r/wave) =     0.20573E-01
+Correction is not refined.
+;
+_exptl_absorpt_correction_T_min     0.98267
+_exptl_absorpt_correction_T_max     0.98267
+_exptl_special_details     ?
+_diffrn_ambient_temperature     295
+_diffrn_source     'synchrotron'
+_diffrn_radiation_type     'synchrotron'
+_diffrn_radiation_wavelength     0.5007
+_diffrn_radiation_monochromator     Si-crystal
+_diffrn_measurement_device_type     'Measurement at synchrotron beamline'
+_diffrn_detector     'Image plate'
+_pd_instr_dist_src/spec     ?
+_pd_instr_dist_spec/detc     ?
+_pd_instr_location     ?
+loop_
+    _refln_index_h
+    _refln_index_k
+    _refln_index_l
+    _refln_observed_status
+    _refln_F_squared_meas
+    _refln_F_squared_calc
+    _refln_phase_calc
+    _refln_d_spacing
+    1 0 0 o 3342.500 1864.490 180.00 5.04852
+    0 1 1 o 5027.738 4959.474 0.00 3.67327
+    1 1 0 o 4015.866 4228.390 180.00 3.61141
+    -1 1 1 o 49096.60 50471.18 0.00 3.14341
+    1 1 1 o 49226.91 51027.57 180.00 2.82288
+    0 0 2 o 34077.375 38044.82 180.00 2.61089
+    0 2 0 o 31293.838 30603.443 0.00 2.58410
+    2 0 0 o 34633.539 37675.54 180.00 2.52426
+    -1 0 2 o 12313.570 12420.881 0.00 2.48725
+    0 1 2 o 205.606 267.740 180.00 2.33040
+    0 2 1 o 9081.868 8901.831 180.00 2.31602
+    1 2 0 o 459.116 509.711 180.00 2.30028
+    2 1 0 o 23.229 56.033 180.00 2.26817
+    -1 1 2 o 909.180 1210.713 0.00 2.24121
+    -2 1 1 o 15302.296 15268.568 180.00 2.19918
+    1 0 2 o 10714.284 9803.204 180.00 2.18104
+    -1 2 1 o 4227.973 3731.649 180.00 2.16411
+    1 2 1 o 0.657 12.818 180.00 2.05063
+    1 1 2 o 6574.942 5965.681 0.00 2.00943
+    -2 0 2 o 20883.332 21853.375 0.00 1.98006
+    2 1 1 o 337.210 356.609 0.00 1.97898
+    -2 1 2 o 2413.409 2668.249 180.00 1.84900
+    0 2 2 o 31646.791 30924.490 180.00 1.83663
+    2 2 0 o 39661.97 39075.26 180.00 1.80571
+    -1 2 2 o 21023.301 19718.389 0.00 1.79201
+    -2 2 1 o 9810.884 9681.430 180.00 1.77031
+    2 0 2 o 54458.80 48307.84 0.00 1.68499
+    3 0 0 o 8825.945 7882.179 0.00 1.68284
+    1 2 2 o 2868.068 2626.046 180.00 1.66672
+    0 1 3 o 22640.648 21827.402 180.00 1.64956
+    2 2 1 o 10668.981 10320.100 0.00 1.64922
+    -1 1 3 o 15865.393 15121.238 180.00 1.64330
+    0 3 1 o 1139.879 1011.177 0.00 1.63600
+    1 3 0 o 21926.518 20221.447 180.00 1.63042
+    2 1 2 o 142.928 132.041 0.00 1.60200
+    3 1 0 o 2056.163 1976.587 0.00 1.60015
+    -3 1 1 o 23167.219 22365.678 180.00 1.59965
+    -1 3 1 o 20735.537 16742.652 0.00 1.57973
+    -2 2 2 o 14143.588 12516.777 0.00 1.57170
+    1 3 1 o 27517.447 24337.361 180.00 1.53392
+    -3 0 2 o 38091.28 36040.45 180.00 1.53043
+    1 1 3 o 25517.066 22019.936 0.00 1.50215
+    -2 1 3 o 30989.068 26333.322 0.00 1.48810
+    3 1 1 o 35350.35 35815.76 0.00 1.46859
+    -3 1 2 o 262.726 269.658 180.00 1.46744
+_pd_meas_2theta_fixed     ?
+_pd_meas_2theta_range_min     4.0089
+_pd_meas_2theta_range_max     19.9601
+_pd_meas_2theta_range_inc     0.0114
+_pd_meas_number_of_points     1399
+_pd_meas_scan_method     fixed
+_pd_meas_special_details     ?
+_reflns_number_total     45
+loop_
+    _atom_type_symbol
+    _atom_type_description
+    _atom_type_scat_dispersion_real
+    _atom_type_scat_dispersion_imag
+    _atom_type_scat_source
+    Hf Hf 0 0
+;
+Cromer, D. T. (1974) International Tables for X-ray Crystallography, Vol IV,
+Table 2.2A, Birmingham: Kynoch Press. (Present distributor D. Reidel,
+Dordrecht.)
+;
+    O O 0 0
+;
+Cromer, D. T. (1974) International Tables for X-ray Crystallography, Vol IV,
+Table 2.2A, Birmingham: Kynoch Press. (Present distributor D. Reidel,
+Dordrecht.)
+;
+_computing_data_collection     ?
+_computing_cell_refinement     ?
+_computing_data_reduction     ?
+_computing_structure_solution     GSAS
+_computing_structure_refinement     GSAS
+_computing_molecular_graphics     ?
+_computing_publication_material     ?
+_pd_calibration_special_details     'Standard LaB6 was used for calibration'
+_pd_prep_cool_rate     ?
+_pd_prep_pressure     101.3
+_pd_prep_temperature     295
+_pd_proc_2theta_range_min     4.0089
+_pd_proc_2theta_range_max     19.9601
+_pd_proc_2theta_range_inc     0.0114
+_pd_proc_info_data_reduction     ?
+_pd_proc_info_excluded_regions     ?
+_pd_proc_wavelength     0.5007
+_pd_spec_mount_mode     transmission
+_pd_spec_mounting     'Capillary'
+_pd_spec_shape     cylinder
+_pd_spec_size_axial     25
+_pd_spec_size_equat     0.1
+_pd_spec_size_thick     ?
+data_combined
+_chemical_name_systematic
+;
+Hafnium oxide
+;
+_chemical_name_common     Hafnia
+_chemical_formula_moiety     'Hf O2'
+_chemical_formula_sum     'Hf O2'
+_chemical_formula_structural     HfO2
+_chemical_formula_analytical     ?
+_chemical_formula_weight     210.49
+_chemical_melting_point     ?
+_chemical_compound_source     ?
+_space_group_crystal_system     monoclinic
+_space_group_name_H-M_alt     'P 21/c'
+_space_group_name_Hall     '-P 2ybc'
+loop_
+    _symmetry_equiv_pos_site_id
+    _symmetry_equiv_pos_as_xyz
+    1 x,y,z
+    2 -x,1/2+y,1/2-z
+    3 -x,-y,-z
+    4 X,1/2-y,1/2+z
+_cell_length_a     5.1145(2)
+_cell_length_b     5.1682(2)
+_cell_length_c     5.2900(2)
+_cell_angle_alpha     90.0000
+_cell_angle_beta     99.211(3)
+_cell_angle_gamma     90.0000
+_cell_volume     138.025(8)
+_cell_formula_units_Z     4
+_cell_measurement_temperature     295
+_cell_special_details     ?
+_exptl_crystal_description     sphere
+_exptl_crystal_size_rad     0.000025
+_exptl_crystal_density_diffrn     10.129
+_pd_char_colour     white
+_pd_char_particle_morphology     sphere
+_diffrn_ambient_temperature     295
+_diffrn_source     'nuclear reactor/ synchrotron'
+_diffrn_radiation_type     'neutron/ synchrotron X-ray'
+_diffrn_measurement_device_type
+           'Powder diffractometer-3 (PD-3)/ Measurement at synchrotron beamline'
+_refine_special_details     ?
+_refine_ls_matrix_type     full
+_refine_ls_R_factor_all     ?
+_refine_ls_goodness_of_fit_all     1.646
+_refine_ls_restrained_S_all     ?
+_refine_ls_number_parameters     ?
+_refine_ls_number_restraints     0
+_refine_ls_number_constraints     ?
+_refine_ls_hydrogen_treatment     ?
+_refine_ls_weighting_scheme     ?
+_refine_ls_weighting_details     ?
+_refine_ls_shift/su_max     0.05
+_refine_ls_shift/su_mean     0.05
+_refine_ls_extinction_method     ?
+_refine_ls_extinction_coef     ?
+_pd_proc_ls_background_function
+;
+GSAS Background function number 1.
+Shifted Chebyshev function of 1st kind.
+;
+_pd_proc_ls_pref_orient_corr
+;
+General Simple Harmonic (GSH) description using Orientation Distribution
+Function (ODF). Von Dreele, R. B. (1997). J. Appl. Cryst. 30, 517-525.
+;
+_pd_proc_ls_prof_R_factor     0.0258
+_pd_proc_ls_prof_wR_factor     0.0354
+_pd_proc_ls_prof_wR_expected     0.0215
+_pd_proc_ls_profile_function
+;
+CW Profile function number 2 Profile coefficients for Simpson's rule
+integration of pseudovoigt function Howard, C. J.  (1982). <i>J. Appl.
+Cryst.</i>, <b>15</b>, 615--620.
+Thompson, P., Cox, D. E. & Hastings, J. B. (1987). <i>J. Appl.
+Cryst.</i>,
+<b>20</b>, 79--83.
+Peak tails are ignored  where the intensity is below 0.0010 times the peak.
+;
+_pd_proc_ls_special_details     ?
+loop_
+    _atom_site_type_symbol
+    _atom_site_label
+    _atom_site_fract_x
+    _atom_site_fract_y
+    _atom_site_fract_z
+    _atom_site_U_iso_or_equiv
+    _atom_site_occupancy
+    _atom_site_symmetry_multiplicity
+    Hf Hf 0.2749(3)   0.0402(2)   0.2084(3)   0.0066(2) 0.9979(17) 4
+    O O1 0.0670(5) 0.3273(4) 0.3428(4) 0.0099(4) 1.0 4
+    O O2 0.4512(4) 0.7558(4) 0.4840(4) 0.0074(3) 1.0 4
+loop_
+    _atom_site_aniso_label
+    _atom_site_aniso_U_11
+    _atom_site_aniso_U_22
+    _atom_site_aniso_U_33
+    _atom_site_aniso_U_12
+    _atom_site_aniso_U_13
+    _atom_site_aniso_U_23
+    _atom_site_aniso_type_symbol
+    ? ? ? ? ? ? ? ?
+_geom_special_details     ?
+loop_
+    _geom_bond_atom_site_label_1
+    _geom_bond_atom_site_label_2
+    _geom_bond_site_symmetry_1
+    _geom_bond_site_symmetry_2
+    _geom_bond_distance
+    _geom_bond_publ_flag
+    Hf Hf . 2_645 3.442(2) n
+    Hf Hf . 2_655 3.442(2) n
+    Hf Hf . -1_555 3.310(3) n
+    Hf Hf . -1_655 3.458(4) n
+    Hf Hf . -2_554 3.420(2) n
+    Hf Hf . -2_555 3.420(2) n
+    Hf O1 . 1_555 2.020(3) n
+    Hf O1 . 2_545 2.047(3) n
+    Hf O1 . -2_554 2.164(3) n
+    Hf O2 . 1_545 2.163(3) n
+    Hf O2 . 2_645 2.167(3) n
+    Hf O2 . -1_666 2.234(3) n
+    Hf O2 . -2_554 2.215(3) n
+    O1 Hf . 1_555 2.020(3) n
+    O1 Hf . 2_555 2.047(3) n
+    O1 Hf . -2_555 2.164(3) n
+    O2 Hf . 1_565 2.163(3) n
+    O2 Hf . 2_655 2.167(3) n
+    O2 Hf . -1_666 2.234(3) n
+    O2 Hf . -2_555 2.215(3) n
+loop_
+    _geom_angle_atom_site_label_1
+    _geom_angle_atom_site_label_2
+    _geom_angle_atom_site_label_3
+    _geom_angle_site_symmetry_1
+    _geom_angle_site_symmetry_2
+    _geom_angle_site_symmetry_3
+    _geom_angle
+    _geom_angle_publ_flag
+    O1 Hf O1 1_555 . 2_545 87.41(7) n
+    O1 Hf O1 1_555 . -2_565 82.59(9) n
+    O1 Hf O2 1_555 . 1_545 116.62(11) n
+    O1 Hf O2 1_555 . 2_645 101.76(11) n
+    O1 Hf O2 1_555 . -1_666 72.60(10) n
+    O1 Hf O2 1_555 . -2_565 168.10(11) n
+    O1 Hf O1 2_545 . -2_565 76.39(11) n
+    O1 Hf O2 2_545 . 1_545 88.80(10) n
+    O1 Hf O2 2_545 . 2_645 144.79(11) n
+    O1 Hf O2 2_545 . -1_666 140.60(12) n
+    O1 Hf O2 2_545 . -2_565 88.30(10) n
+    O1 Hf O2 -2_565 . 1_545 155.48(11) n
+    O1 Hf O2 -2_565 . 2_645 71.32(10) n
+    O1 Hf O2 -2_565 . -1_666 131.51(10) n
+    O1 Hf O2 -2_565 . -2_565 85.62(10) n
+    O2 Hf O2 1_545 . 2_645 115.78(8) n
+    O2 Hf O2 1_545 . -1_666 71.61(10) n
+    O2 Hf O2 1_545 . -2_565 74.36(6) n
+    O2 Hf O2 2_645 . -1_666 73.88(7) n
+    O2 Hf O2 2_645 . -2_565 75.77(10) n
+    O2 Hf O2 -1_666 . -2_565 117.05(8) n
+    Hf O1 Hf 1_555 . 2_555 146.61(12) n
+    Hf O1 Hf 1_555 . -2_555 109.64(12) n
+    Hf O1 Hf 2_555 . -2_555 103.61(11) n
+    Hf O2 Hf 1_565 . 2_655 105.30(10) n
+    Hf O2 Hf 1_565 . -1_666 108.39(10) n
+    Hf O2 Hf 1_565 . -2_555 132.00(12) n
+    Hf O2 Hf 2_655 . -1_666 101.98(11) n
+    Hf O2 Hf 2_655 . -2_555 104.23(10) n
+    Hf O2 Hf -1_666 . -2_555 101.37(9) n
+

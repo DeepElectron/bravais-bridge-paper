@@ -1,0 +1,110 @@
+{
+  "schema": "bravais-bridge/gate-stack-interface-source-audit@1",
+  "status": "HFO2_INTERFACES_NOT_ADMISSIBLE_FOR_NUMERICAL_CONSTRUCTION",
+  "audited_at_utc": "2026-08-16T17:40:44Z",
+  "question": "Can the current repository construct source-defensible SiO2/HfO2 and HfO2/TiN atomistic interfaces for GRACE or DFT?",
+  "answer": "No.",
+  "authoritative_material_scope": {
+    "path": "contracts/material-coverage.json",
+    "sha256": "1c1f529bdaadd6b80365607147ab918f19c385a3b5eb4764d53f4d36aa2d15ea",
+    "required_interfaces": [
+      "SiO2/HfO2",
+      "HfO2/TiN"
+    ],
+    "HfO2_required_phases": [
+      "amorphous",
+      "crystalline_monoclinic"
+    ],
+    "TiN_required_phases": [
+      "crystalline_rocksalt",
+      "polycrystalline"
+    ],
+    "HfO2_gate_status": "PENDING",
+    "TiN_gate_status": "PENDING",
+    "both_consumable": false
+  },
+  "observed_repository_sources": {
+    "construction_site_registry": {
+      "path": "benchmarks/nanosheet/material-templates/gaa-construction-site-sources-v2.json",
+      "sha256": "522ff3a4940db6f39bbe75b9afb2e666afabda17c609ab16899633f458c09a1d",
+      "HfO2_entry_present": false,
+      "TiN_entry": {
+        "id": "tin-rocksalt-construction",
+        "lattice_constant_A": 4.24,
+        "source_status": "CONSTRUCTION_TEMPLATE_ONLY",
+        "physical_phase_evidence": false,
+        "relaxed": false
+      }
+    },
+    "device_scene": {
+      "path": "benchmarks/nanosheet/threejs-ibm-nanostack-capsule-v1.json",
+      "sha256": "e1a6ebbfd78b98668aef80ac714429fd29d8e0e5f2f6c4b2d3e095772d8b1ca2",
+      "HfO2_label": "fluorite_HfO2",
+      "TiN_label": "rocksalt_TiN",
+      "declared_limit": "HfO2 and TiN are geometric placeholders and require independent replacement before numerical use."
+    },
+    "four_layer_construction_audit": {
+      "path": "benchmarks/nanosheet/four-layer-candidate-v2-audit-result.json",
+      "sha256": "21b6f4c5db9d7d784e769f10a5fc3ff95c958e9d1de6c3ff6a3d72cacae06d1b",
+      "construction_status": "PASS_CONSTRUCTION_SCENE_AUDIT",
+      "representation_limit": "HfO2 and TiN remain geometric placeholders; physical credit is none."
+    },
+    "four_layer_audit_plan": {
+      "path": "benchmarks/nanosheet/four-layer-candidate-v2-audit-plan.json",
+      "sha256": "b7350734cb85c05a77c3fd9fbc28766b8321469e8d05a4415f2ab34213736202"
+    }
+  },
+  "admission_requirements_not_met": {
+    "HfO2": [
+      "hash-bound atomistic structure for at least one required phase",
+      "phase and lattice provenance",
+      "orientation or amorphous preparation protocol",
+      "relaxation or independent reference state",
+      "surface termination appropriate to SiO2 and TiN interfaces"
+    ],
+    "TiN": [
+      "physical provenance for the existing 4.24 A construction constant",
+      "relaxed bulk reference or independent structural label",
+      "declared orientation and termination for HfO2 contact",
+      "polycrystalline representation if that device scope is claimed"
+    ],
+    "interfaces": [
+      "registry and orientation relationship",
+      "interfacial stoichiometry and termination",
+      "coherency or misfit-dislocation policy",
+      "construction uncertainty and reject conditions"
+    ]
+  },
+  "decision": {
+    "SiO2_HfO2": "DO_NOT_BUILD_OR_RUN_GRACE_FROM_CURRENT_PLACEHOLDERS",
+    "HfO2_TiN": "DO_NOT_BUILD_OR_RUN_GRACE_FROM_CURRENT_PLACEHOLDERS",
+    "reason": "Additional GRACE cases would only characterize arbitrary placeholder geometry and would not reduce the dominant construction uncertainty.",
+    "next_required_input": "A hash-bound HfO2 phase structure and a physically sourced TiN bulk/interface construction specification supplied locally or explicitly authorized for retrieval."
+  },
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "observed_evidence": "The repository explicitly marks HfO2/TiN scene structures and the TiN site template as placeholders or construction-only.",
+      "status": "BLOCKED_FOR_THESE_TWO_INTERFACES_BY_MISSING_SOURCE_STRUCTURES",
+      "largest_uncertainty": "The actual HfO2 phase, TiN state, orientation, termination, and registry are undefined.",
+      "next_action": "Acquire or supply attributable material structures before atomization."
+    },
+    "L2_numerical_executability": {
+      "observed_evidence": "Synthetic five-element slabs have executed under GRACE, but they are not admissible interface constructions.",
+      "status": "ENGINE_CAPABILITY_ONLY",
+      "largest_uncertainty": "The intended physical interface has not been constructed, so its executability is untested.",
+      "next_action": "Defer new GRACE execution until L1 is repaired."
+    },
+    "L3_physical_credibility": {
+      "observed_evidence": "No exact HfO2-containing interface DFT or experimental label is bound to the device model.",
+      "status": "NO_CREDIT",
+      "largest_uncertainty": "All material and interface energetics remain unknown.",
+      "next_action": "Plan independent bulk and interface labels after source structures exist."
+    },
+    "L4_decision_usability": {
+      "observed_evidence": "The audit prevents placeholder GRACE success from being misreported as device evidence.",
+      "status": "USABLE_AS_A_REJECT_CONDITION_ONLY",
+      "largest_uncertainty": "No gate-stack engineering decision is supportable.",
+      "next_action": "Continue with a repository-supported interface family while the missing sources are obtained."
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "audit_timing": {
+    "audit_plan_frozen_after_candidate_emission": true,
+    "candidate_generated_under_frozen_plan": true,
+    "reason": "Candidate generator thresholds and emission rules were frozen before emission; expected inventory and exact candidate hashes were then frozen for this independent no-builder-import audit.",
+    "response_blind": false
+  },
+  "candidate_id": "four-layer-capsule-v2-w12-d4p224",
+  "construction_credit": "SCENE_GEOMETRY_OWNERSHIP_AND_PBC_ONLY",
+  "critical_checks": {
+    "adjacent_region_minimum_gap_with_pbc": true,
+    "analytic_region_ownership": true,
+    "focused_cleanup_receipt_exact": true,
+    "global_minimum_pair_with_pbc": true,
+    "identity": true,
+    "inventory_and_stoichiometry": true,
+    "metadata_distance_receipt_matches_independent_parse": true,
+    "placeholder_credit_preserved": true,
+    "requested_and_resolved_depth_are_distinguished": true
+  },
+  "depth_resolution": {
+    "checks": {
+      "requested_depth_nm_exact": true,
+      "resolution_policy_exact": true,
+      "resolved_depth_A_matches_meta_and_cell": true,
+      "resolved_depth_differs_from_request_and_is_disclosed": true,
+      "resolved_depth_nm_exact_meta": true
+    },
+    "construction_deviation": "requested 4.99 nm resolved to approximately 4.2243 nm; not equivalent to the requested or archived V1 depth",
+    "parameters": {
+      "W_si_nm": 12.0,
+      "metal_nm": 1.0,
+      "nm_per_model_unit": 11.98,
+      "requested_depth_nm": 4.99,
+      "resolution_policy": "Nearest Si-repeat count that also fits an integer source-glass z period with at most 2% source-glass strain. The requested 4.99 nm is not an identity requirement; the resolved depth is a new explicit construction choice and must not be called 4.99 nm.",
+      "resolved_depth_A": 42.24287730613588,
+      "resolved_depth_nm": 4.224287730613588,
+      "resolved_minus_requested_depth_A": -7.657122693864125
+    }
+  },
+  "execution_source": {
+    "latest_path_commit": "4588ab3fbfeb2aff648ad3571c1669d048726db6",
+    "path": "benchmarks/nanosheet/four_layer_candidate_v2_audit.py",
+    "plan_path": "benchmarks/nanosheet/four-layer-candidate-v2-audit-plan.json",
+    "plan_sha256": "b7350734cb85c05a77c3fd9fbc28766b8321469e8d05a4415f2ab34213736202",
+    "sha256": "af518517d85859308d72ece806e7e6794ddd0de2915a9e9e3b93f9b2f0e56b3c"
+  },
+  "focused_cleanup": {
+    "additional_z_pbc_cleanup_removals": {
+      "high_k": 2,
+      "metal_gate": 0
+    },
+    "imposed_z_strain": {
+      "high_k_eps_z": 0.039440878595863205,
+      "il_eps_z": -0.0010213963765649536,
+      "metal_gate_eps_z": -0.0037057239118897306
+    }
+  },
+  "geometry_and_ownership": {
+    "actual_label_predicate_mismatch_count": 0,
+    "actual_label_predicate_mismatch_ids": [],
+    "coordinate_datum": "x=Lx/2,y=Ly/2; capsule extruded along z",
+    "mismatch_by_actual_label": {},
+    "predicate_membership_multiplicity": {
+      "1": 46372
+    },
+    "radial_mean_abs_y_from_center_A": {
+      "high_k": 25.03309551323921,
+      "il_oxide": 17.935337276636115,
+      "metal_gate": 33.685734196117465,
+      "si_core": 9.409473950945626
+    },
+    "radial_mean_order_pass": true
+  },
+  "identity": {
+    "cell_A": [
+      194.08,
+      109.28,
+      42.24287731
+    ],
+    "checks": {
+      "all_coordinates_finite": true,
+      "atom_count_exact": true,
+      "cell_matches_serialized_contract": true,
+      "duplicate_coordinate_count": 0,
+      "duplicate_serialized_row_count": 0,
+      "pbc_exact": true,
+      "property_schema_exact": true
+    },
+    "pbc": [
+      "F",
+      "F",
+      "T"
+    ]
+  },
+  "inventory": {
+    "high_k": {
+      "atom_count": 19903,
+      "element_counts": {
+        "Hf": 6679,
+        "O": 13224
+      },
+      "matches_frozen_inventory": true,
+      "stoichiometric_ratio": {
+        "name": "O/Hf",
+        "pass": true,
+        "relative_error": 0.010031441832609622,
+        "target": 2.0,
+        "value": 1.9799371163347808
+      }
+    },
+    "il_oxide": {
+      "atom_count": 1091,
+      "element_counts": {
+        "O": 728,
+        "Si": 363
+      },
+      "matches_frozen_inventory": true,
+      "stoichiometric_ratio": {
+        "name": "O/Si",
+        "pass": true,
+        "relative_error": 0.0027548209366390353,
+        "target": 2.0,
+        "value": 2.005509641873278
+      }
+    },
+    "metal_gate": {
+      "atom_count": 16072,
+      "element_counts": {
+        "N": 8036,
+        "Ti": 8036
+      },
+      "matches_frozen_inventory": true,
+      "stoichiometric_ratio": {
+        "name": "N/Ti",
+        "pass": true,
+        "relative_error": 0.0,
+        "target": 1.0,
+        "value": 1.0
+      }
+    },
+    "si_core": {
+      "atom_count": 9306,
+      "element_counts": {
+        "Si": 9306
+      },
+      "matches_frozen_inventory": true
+    }
+  },
+  "next_action": "add the next frozen geometry family to the cross-scene L1 suite; do not infer unrestricted generality or start a potential on placeholder HfO2/TiN",
+  "nonclaims": [
+    "This approximately 4.2243 nm periodic slice is not the requested or archived 4.99 nm slice.",
+    "HfO2 and TiN remain geometric placeholders; there are no W atoms.",
+    "Geometric adjacency is not a validated physical interface or process stack.",
+    "No free surface, port, contact, cut, termination, H, OH, phase, stress, or material stability is validated.",
+    "No potential, minimization, MD, or DFT is executed.",
+    "One passing scene does not establish unrestricted arbitrary-geometry generality."
+  ],
+  "numerical_credit": "NONE_NOT_RUN",
+  "periodic_distance_accounting": {
+    "adjacent_region_gap_checks": {
+      "high_k__metal_gate": {
+        "minimum_pair": {
+          "atom_a_element": "O",
+          "atom_a_id": 23789,
+          "atom_a_region": "high_k",
+          "atom_a_xyz_A": [
+            24.65,
+            76.23,
+            -3.96026975
+          ],
+          "atom_b_element": "Ti",
+          "atom_b_id": 36695,
+          "atom_b_image_shift_lattice": [
+            0,
+            0,
+            0
+          ],
+          "atom_b_region": "metal_gate",
+          "atom_b_xyz_A": [
+            22.84,
+            77.96,
+            -4.22428773
+          ],
+          "distance_A": 2.517678592228015
+        },
+        "pass": true,
+        "threshold_A": 2.5
+      },
+      "il_oxide__high_k": {
+        "minimum_pair": {
+          "atom_a_element": "O",
+          "atom_a_id": 10261,
+          "atom_a_region": "il_oxide",
+          "atom_a_xyz_A": [
+            155.02743301,
+            39.93249204,
+            20.12613925
+          ],
+          "atom_b_element": "O",
+          "atom_b_id": 30041,
+          "atom_b_image_shift_lattice": [
+            0,
+            0,
+            0
+          ],
+          "atom_b_region": "high_k",
+          "atom_b_xyz_A": [
+            156.73,
+            38.13,
+            19.80134874
+          ],
+          "distance_A": 2.5006400750781794
+        },
+        "pass": true,
+        "threshold_A": 2.5
+      },
+      "si_core__il_oxide": {
+        "minimum_pair": {
+          "atom_a_element": "Si",
+          "atom_a_id": 1055,
+          "atom_a_region": "si_core",
+          "atom_a_xyz_A": [
+            56.71725348,
+            35.631675,
+            5.76039236
+          ],
+          "atom_b_element": "O",
+          "atom_b_id": 9615,
+          "atom_b_image_shift_lattice": [
+            0,
+            0,
+            0
+          ],
+          "atom_b_region": "il_oxide",
+          "atom_b_xyz_A": [
+            55.84454672,
+            33.47338204,
+            6.67189542
+          ],
+          "distance_A": 2.5001366799686453
+        },
+        "pass": true,
+        "threshold_A": 2.5
+      }
+    },
+    "global_threshold_A": 1.4,
+    "metadata_distance_checks": {
+      "adjacent_region_minima_match_serialized": true,
+      "global_pbc_ids_match_serialized": true,
+      "global_pbc_image_matches_serialized": true,
+      "global_pbc_matches_serialized": true
+    },
+    "method": "independent explicit {-1,0,+1} image search on the declared z-periodic axis",
+    "nonperiodic_global_minimum": {
+      "atom_a_element": "Si",
+      "atom_a_id": 10272,
+      "atom_a_region": "il_oxide",
+      "atom_a_xyz_A": [
+        154.39913301,
+        66.14832611,
+        -20.56300658
+      ],
+      "atom_b_element": "O",
+      "atom_b_id": 10284,
+      "atom_b_image_shift_lattice": [
+        0,
+        0,
+        0
+      ],
+      "atom_b_region": "il_oxide",
+      "atom_b_xyz_A": [
+        155.32233301,
+        66.61592611,
+        -19.41278861
+      ],
+      "distance_A": 1.5472392764245897
+    },
+    "pbc_global_minimum": {
+      "atom_a_element": "Si",
+      "atom_a_id": 10272,
+      "atom_a_region": "il_oxide",
+      "atom_a_xyz_A": [
+        154.39913301,
+        66.14832611,
+        -20.56300658
+      ],
+      "atom_b_element": "O",
+      "atom_b_id": 10284,
+      "atom_b_image_shift_lattice": [
+        0,
+        0,
+        0
+      ],
+      "atom_b_region": "il_oxide",
+      "atom_b_xyz_A": [
+        155.32233301,
+        66.61592611,
+        -19.41278861
+      ],
+      "distance_A": 1.5472392764245897
+    },
+    "seam_pairs_below_nonperiodic_minimum_count": 0
+  },
+  "physical_credit": "NONE",
+  "representation": {
+    "contains_w_atoms": false,
+    "high_k": "GEOMETRIC_PLACEHOLDER",
+    "il_oxide": "PREASSEMBLED_GLASS_CONSTRUCTION_FIXTURE",
+    "metal_gate": "GEOMETRIC_PLACEHOLDER",
+    "physical_credit": "NONE",
+    "si_core": "CRYSTALLINE_CONSTRUCTION_FIXTURE"
+  },
+  "scene_id": "four-layer-capsule-v2-d4p224",
+  "schema": "bravais-bridge/four-layer-candidate-audit-result@2",
+  "scientific_credit": "CONSTRUCTION_ONLY",
+  "source_refs": {
+    "archived_v1_negative_result": {
+      "path": "benchmarks/nanosheet/four-layer-scene-audit-result.json",
+      "sha256": "c135759e8e5075febda4eb021fbac04f9611ef18c2b126961f6281f0aefa892f"
+    },
+    "candidate_extxyz": {
+      "path": "benchmarks/nanosheet/candidates/four-layer-capsule-v2-d4p224/nanosheet_4layer_v2.extxyz",
+      "sha256": "c4d0154bdf8cedaf6b0dc2fca9d8d99447483e6ba21328c3e8afebbcbe26bf30"
+    },
+    "candidate_meta": {
+      "path": "benchmarks/nanosheet/candidates/four-layer-capsule-v2-d4p224/nanosheet_4layer_v2_meta.json",
+      "sha256": "d8d757ac4247dfec368f4e4375430f801d063f7d1eaccf3e6fff9f48aca9aa1c"
+    },
+    "candidate_plan": {
+      "path": "benchmarks/nanosheet/four-layer-candidate-v2-plan.json",
+      "sha256": "61c04b3c1869dad9b322781602d5a13eff76b2b4e59b4dff1a874ca25f099d2b"
+    },
+    "candidate_source": {
+      "path": "benchmarks/nanosheet/four_layer_candidate_v2.py",
+      "sha256": "3cf143fd4fa80a4fdd88df39d8bfdb461a6261e61176ca6f5a26def24e02309f"
+    },
+    "independent_audit_primitives": {
+      "path": "benchmarks/nanosheet/four_layer_scene_audit.py",
+      "sha256": "8c50cb3e8dbe5f91fd39add7bc7761433c8d8d1992414c2bf757413975d3c712"
+    }
+  },
+  "status": "PASS_CONSTRUCTION_SCENE_AUDIT"
+}

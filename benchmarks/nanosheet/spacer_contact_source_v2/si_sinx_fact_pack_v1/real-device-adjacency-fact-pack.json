@@ -1,0 +1,259 @@
+{
+  "schema": "bravais-bridge/si-sinx-real-device-adjacency-fact-pack@1",
+  "audited_at_utc": "2026-08-26T14:02:27Z",
+  "question": "What real target-device facts define the putative Si/SiNx adjacency: CAD patch, local Si facet, Si:N:H:O chemistry, deposition or nitridation history, transition width and boundary type?",
+  "status": "PARTIALLY_FILLED_TARGET_HOLD_FOR_EXTERNAL_FACT",
+  "plain_answer": "The current repository does not contain a real target-device Si/SiNx adjacency. It contains a finite programmatic demonstration in which the Si channel and synthetic Si3N4 spacer are separated by a declared gap, with an observed minimum distance of 8.110049761205 A. Consequently no target CAD contact patch exists in the current scene and the remaining target-specific facet, chemistry, process, transition-width and boundary facts cannot be filled honestly from it. A real published GAA inner-spacer process is admitted below as CONTEXT_ONLY. It demonstrates LPCVD SiN cavity filling and etch-back, but its reported small cavity-fill void and thin SiO2 on a separate N-free exposed nanosheet-end patch do not establish whether the project target Si/SiNx patch is direct, oxide-mediated or separated.",
+  "scope_and_credit": {
+    "target": "REAL_PROJECT_GAA_DEVICE_SI_SINX_ADJACENCY",
+    "target_fact_credit": "NEGATIVE_CURRENT_FIXTURE_FINDING_PLUS_EXPLICIT_UNKNOWN_EXTERNAL_FACTS",
+    "literature_credit": "REAL_PROCESS_CONTEXT_ONLY_NOT_TARGET_TRANSFER",
+    "construction_authority": "NONE_FOR_A_REAL_SI_SINX_INTERFACE",
+    "atomistic_engine_authorized": false,
+    "local_or_remote_atomistic_model_run_performed": false,
+    "local_activity": "Repository text inspection, primary-source retrieval metadata and cryptographic file hashing only; no atomistic model or scientific engine was run."
+  },
+  "status_vocabulary": {
+    "OBSERVED_NEGATIVE_FOR_CURRENT_FIXTURE": "The present project artifact directly contradicts the requested positive target fact, but does not establish the external real-device state.",
+    "UNKNOWN_EXTERNAL_TARGET_FACT": "The requested target-specific fact is absent and may not be selected from a demonstration, generic convention or literature analog.",
+    "CONTEXT_ONLY_REAL_PROCESS_ANALOG": "A real published sample constrains plausible branches but is not evidence about the project target device.",
+    "COMPONENT_ONLY": "A material coordinate is admitted only as a bulk component and supplies no device-interface credit."
+  },
+  "target_fact_matrix": [
+    {
+      "order": 1,
+      "fact": "CAD patch and actual adjacency",
+      "target_status": "OBSERVED_NEGATIVE_FOR_CURRENT_FIXTURE",
+      "filled_fact": "No real Si/SiNx CAD contact patch is present in the current repository. The only spacer geometry is a pair of synthetic torus primitives named left-spacer and right-spacer. The atomization recipe declares channel__spacers_gap and the atom-lineage ledger measures a minimum channel-spacer distance of 8.110049761205 A. The only spacer adjacency entry is gate__spacers, between the TiN-role gate and the spacer, and it has construction-neighbor credit only.",
+      "target_unknown": "Whether the external real target contains direct Si/SiNx contact, an oxide-mediated contact or a void/gap, and the stable CAD solid/face identifiers if contact exists.",
+      "required_source_to_close": "A versioned CAD/B-rep or metrology-derived solid with units, datum and hash; stable Si and SiNx solid IDs; the two incident face/patch IDs; world-space normals; contact area; tolerance; and an explicit statement distinguishing direct contact, oxide-mediated contact and gap.",
+      "reject_rules": [
+        "Do not use left-spacer or right-spacer primitive IDs as CAD face IDs.",
+        "Do not infer contact from material-role names or the provisional interface list.",
+        "Do not repair the observed 8.110049761205 A gap by moving or relaxing atoms."
+      ],
+      "evidence": [
+        {
+          "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-canonical-v2.json",
+          "sha256": "14acb5836fc4d23f5cd6ecbc378f28a6c86f364fb55ba149868fb411d9a771f4"
+        },
+        {
+          "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atomization-recipe-v2.json",
+          "sha256": "f170bda27a0de586f647a79a7de687343793eddbd4b5f7cbb03228549cd2a438"
+        },
+        {
+          "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-atom-lineage-v2.json",
+          "sha256": "ca7c95cb266035067daa93506057afdce1f1ed4cd1cd443d015370823d8fd144"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "fact": "Local Si crystal plane and in-plane orientation",
+      "target_status": "UNKNOWN_EXTERNAL_TARGET_FACT",
+      "filled_fact": "The current spacer scene marks Si orientation UNSPECIFIED_FRONTEND_FIXTURE. A separate spacer-free educational capsule marks Si(001)/[110]/[1-10] as ASSUMED_NOT_CONFIRMED. Published interface method branches use mutually incompatible Si(100) and Si(111) surfaces. None identifies the real target patch.",
+      "target_unknown": "The local hkl of every Si face incident on the spacer, the in-plane zone or transport axis, the crystal-to-CAD transform and any facet variation across a curved or etched patch.",
+      "required_source_to_close": "A crystal-to-CAD rotation matrix tied to the wafer notch and device axes, plus TEM/SAED/EBSD or process-orientation evidence for the specific incident patch. For nonplanar patches, provide the permitted local facet family and miscut or roughness distribution.",
+      "reject_rules": [
+        "Do not transfer the educational capsule's assumed Si(001) orientation.",
+        "Do not equate a published (100) wafer orientation with the local vertical or lateral inner-spacer face without the fin direction and local face normal.",
+        "Do not select Si(100) or Si(111) because an atomistic method paper used it."
+      ],
+      "evidence": [
+        {
+          "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-canonical-v2.json",
+          "sha256": "14acb5836fc4d23f5cd6ecbc378f28a6c86f364fb55ba149868fb411d9a771f4"
+        },
+        {
+          "path": "benchmarks/nanosheet/device-spec-ibm-nanosheet.json",
+          "sha256": "044b60c43cb8ecf7f22efb79eb5abb79386322ca264c4d8cd8e4df5b3f56023b"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "fact": "Si:N:H:O chemical composition and spatial policy",
+      "target_status": "UNKNOWN_EXTERNAL_TARGET_FACT",
+      "filled_fact": "One admitted author-published periodic bulk a-Si3N4 coordinate contains Si120/N160, so its file ratio is Si:N=3:4 and no H or O atoms occur in that coordinate. This is COMPONENT_ONLY and does not establish a device film composition or an H/O-free interface. The real-process analog describes Si:N=3:4 as a commonly used spacer ratio but does not report a quantitative Si:N:H:O assay for its deposited film. Its thin SiO2 observation is on a separate exposed nanosheet-end patch that is reported N-free after etching, not on an identified Si/SiNx contact patch.",
+      "target_unknown": "Target Si:N ratio, H atomic fraction and bonding/termination distribution, O atomic fraction and oxide location, density, impurities, charge state and spatial composition profile across the interface.",
+      "required_source_to_close": "A sample- and process-matched XPS/ERDA/NRA/SIMS/EELS/EDS or equivalent composition record with calibration and uncertainty; Si:N:H:O atomic fractions; density; depth or distance profile; and an explicit rule for H/O placement or an ensemble definition for atomistic construction.",
+      "reject_rules": [
+        "Do not interpret absence of H/O in the bulk coordinate file as evidence that the device film is H/O-free.",
+        "Do not add H, OH or O by generic passivation rules.",
+        "Do not use solar-cell Si-rich SiN:H chemistry or stoichiometric H-free Si3N4 without an externally selected process branch."
+      ],
+      "evidence": [
+        {
+          "path": "benchmarks/nanosheet/spacer_contact_source_v2/asi3n4_component_admission_v1/evaluation.json",
+          "sha256": "8d288c260639798bebbb11cc8fe8c4ebe5a5db71b1be15d85f96dfc6c6a6813d"
+        },
+        {
+          "path": "benchmarks/nanosheet/spacer_contact_source_v2/asi3n4_component_admission_v1/selected/PBE_struc_001.xyz",
+          "sha256": "1d966ca2a4ad92dd1c1f1275ab192768c09f8c22e142867f1d77da98d9253816"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "fact": "Deposition, nitridation, etch and thermal history",
+      "target_status": "UNKNOWN_EXTERNAL_TARGET_FACT",
+      "filled_fact": "Every current frontend region is FRONTEND_GEOMETRY_ONLY. The admitted bulk coordinate was generated as amorphous bulk and is not a device deposition history. The individually reviewed sources admit LPCVD or PECVD deposition into a SiGe cavity and atomistic melt-quench constructions as chemically and structurally non-equivalent contexts. No individually reviewed source in this fact pack selects a target nitridation route.",
+      "target_unknown": "Whether the target spacer was deposited or formed by nitridation, precursor and plasma chemistry, substrate preparation, temperature-time-pressure history, post-deposition anneal, etch-back, clean, oxidation exposure and source/drain epitaxy sequence.",
+      "required_source_to_close": "The process traveler or an explicitly adopted published process branch with wafer clean and surface termination; deposition or nitridation tool; precursors and flows; pressure/power; substrate temperature; duration or cycle count; anneals; etch gases and bias; wet cleans; air breaks; and the ordering relative to cavity formation and source/drain epitaxy.",
+      "reject_rules": [
+        "Do not treat a melt-quench generator as a deposition or nitridation history.",
+        "Do not combine temperature, chemistry or interface details from different process branches.",
+        "Do not use a real-process analog as target authority without an explicit target mapping."
+      ],
+      "evidence": [
+        {
+          "path": "benchmarks/nanosheet/spacer_contact_source_v2/si-asi3n4-interface-source-admission-v2.json",
+          "sha256": "321b6e847a304c264367cf6bd308133328a8c69666a3b4895dc0093182c646bd"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "fact": "Transition, roughness or gap width",
+      "target_status": "UNKNOWN_EXTERNAL_TARGET_FACT",
+      "filled_fact": "No target chemical transition-width measurement or specification is present in the current evidence. The frontend torus tube radius of 3.5 A is a display/ownership dimension, not a chemical transition width. Literature supports distinct abrupt and graded-interphase hypotheses. The real GAA process analog reports a small unquantified void or gap in the cavity fill, but does not identify it as Si/SiNx interfacial separation; it also reports a thin unquantified SiO2 layer on a different, N-free exposed nanosheet-end patch. Neither observation supplies a target Si/SiNx transition width, and the paper's 40 nm deposited SiN film is not an interface-transition width.",
+      "target_unknown": "Whether the patch is abrupt, compositionally graded, oxide-mediated or separated by a gap, and the width distribution, roughness amplitude/correlation length and spatial definition of any transition zone.",
+      "required_source_to_close": "A registered HRTEM/STEM-EELS/EDS/XPS depth profile or process-calibrated morphology measurement with a stated width definition, spatial resolution, uncertainty and patch registration. Report direct-contact fraction separately from oxide and void fractions.",
+      "reject_rules": [
+        "Do not use the 3.5 A torus tube radius as transition width.",
+        "Do not use a deposited film thickness, cavity depth or simulation slab thickness as transition width.",
+        "Do not force an abrupt interface when the measurement cannot resolve or exclude an oxide/gap."
+      ],
+      "evidence": [
+        {
+          "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-canonical-v2.json",
+          "sha256": "14acb5836fc4d23f5cd6ecbc378f28a6c86f364fb55ba149868fb411d9a771f4"
+        },
+        {
+          "path": "benchmarks/nanosheet/spacer_contact_source_v2/si-asi3n4-interface-source-admission-v2.json",
+          "sha256": "321b6e847a304c264367cf6bd308133328a8c69666a3b4895dc0093182c646bd"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "fact": "Boundary type and omitted surrounding media",
+      "target_status": "UNKNOWN_EXTERNAL_TARGET_FACT",
+      "filled_fact": "The current frontend scene is finite/nonperiodic and contains a channel-spacer gap; the admitted a-Si3N4 component is periodic in all three directions; the Pham method branch uses a three-dimensionally periodic double-interface cell. These are mutually different boundary constructions and none establishes the target boundary. The real-process analog also does not classify the target Si/SiNx boundary: its small cavity-fill void and its oxide on a separate N-free exposed nanosheet-end patch cannot be transferred to the project contact patch.",
+      "target_unknown": "Direct-bond, oxide-mediated or gap boundary; single versus double interface; finite versus periodic directions; mechanical anchors; free or passivated surfaces; omitted gate/source-drain/dielectric media; charge, Fermi-level and electrostatic reservoir treatment.",
+      "required_source_to_close": "A target simulation-boundary declaration tied to the CAD patch: periodic axes and repeat lengths; finite cuts; included and omitted neighboring materials; surface termination; fixed/thermostatted atoms; net charge and electronic reservoir; electrostatic boundary; and the single- or double-interface interpretation.",
+      "reject_rules": [
+        "Do not inherit FFF from the display fixture or PPP from a bulk coordinate.",
+        "Do not silently convert a finite real interface into a symmetric periodic double-interface cell.",
+        "Do not omit oxide, void or surrounding electrodes after evidence indicates they mediate the boundary."
+      ],
+      "evidence": [
+        {
+          "path": "benchmarks/nanosheet/threejs-gaa-contact-spacer-canonical-v2.json",
+          "sha256": "14acb5836fc4d23f5cd6ecbc378f28a6c86f364fb55ba149868fb411d9a771f4"
+        },
+        {
+          "path": "benchmarks/nanosheet/spacer_contact_source_v2/si-asi3n4-interface-source-admission-v2.json",
+          "sha256": "321b6e847a304c264367cf6bd308133328a8c69666a3b4895dc0093182c646bd"
+        }
+      ]
+    }
+  ],
+  "real_process_context": {
+    "status": "CONTEXT_ONLY_REAL_PROCESS_ANALOG",
+    "source": {
+      "citation": "Li et al., Study of Silicon Nitride Inner Spacer Formation in Process of Gate-all-around Nano-Transistors, Nanomaterials 10, 793 (2020)",
+      "doi": "https://doi.org/10.3390/nano10040793",
+      "open_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7221596/"
+    },
+    "reported_sample_and_sequence": [
+      "Experiments used 8-inch (100) Si wafers, but the paper does not bind the local inner-spacer contact face hkl to the project CAD patch.",
+      "Three Si0.72Ge0.28/Si multilayer cycles were grown by RPCVD; the stack was patterned and etched; Si0.72Ge0.28 was selectively recessed with CF4/O2/He without bias to form 50-70 nm lateral cavities in the test structures.",
+      "The filling comparison deposited 40 nm SiN by PECVD at 400 C or LPCVD at 750 C, keeping growth below 800 C; LPCVD filled the tested cavities more conformally than PECVD.",
+      "The spacer was etched in an ICP tool with CH2F2/O2/CH4/Ar at an 80 C chuck temperature; the reported optimized recipe achieved high Si/SiO2 selectivity and anisotropy.",
+      "HRTEM of the optimized LPCVD/etch sample showed a small unquantified void or gap within the cavity fill; the paper does not identify it as separation at a Si/SiN interface. EDS showed SiN retained in the Si/SiGe cavity, while a different exposed nanosheet-end patch had no N residue and carried a thin unquantified SiO2 layer that the authors state can be removed during subsequent source/drain epitaxial growth."
+    ],
+    "chemistry_boundary": "The paper states that Si:N=3:4 is commonly used for spacer material, but does not provide a quantitative Si:N:H:O assay for the deposited target film. It therefore cannot close the project chemistry field.",
+    "nontransferable_items": [
+      "No project CAD face or face normal",
+      "No project local Si facet",
+      "No quantitative deposited-film H or O content",
+      "No numeric transition, oxide or gap width",
+      "No atomistic coordinates",
+      "No project boundary-condition declaration"
+    ]
+  },
+  "method_context": {
+    "status": "CONDITIONAL_METHOD_BRANCHES_NOT_TARGET_FACTS",
+    "source_admission": {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/si-asi3n4-interface-source-admission-v2.json",
+      "sha256": "321b6e847a304c264367cf6bd308133328a8c69666a3b4895dc0093182c646bd"
+    },
+    "branches": [
+      "Pham 2013: Si(100), stoichiometric H-free a-Si3N4, periodic double interface; method only, no exact public final coordinates.",
+      "Hintzsche 2015: Si(111), Si-rich hydrogenated a-SiN:H, 90-sample solar-cell ensemble; not an inner-spacer process substitute.",
+      "Butler 2011/2012: H-containing abrupt-versus-graded interphase hypotheses; no exact target coordinates.",
+      "Yang crystalline beta-Si3N4(0001)/Si(111): calibration method only and wrong phase for an amorphous inner spacer."
+    ]
+  },
+  "search_receipts": [
+    {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/si_sinx_fact_pack_v1/search-nanosheet-inner-spacer.json",
+      "sha256": "4674a7b58e5e4970f5138255db22111b29b32a03cf0f9a4187679a0e268c5ca1",
+      "bytes": 1025224,
+      "credit": "HEURISTIC_DISCOVERY_ONLY_PRIMARY_SOURCES_REQUIRE_INDIVIDUAL_REVIEW"
+    },
+    {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/si_sinx_fact_pack_v1/search-atomic-interface.json",
+      "sha256": "fc91bc112c61e352bd06f3b4e8fe6b746dd33555fe1cd42bcbc19123c59e1de8",
+      "bytes": 957987,
+      "provider_note": "The live search command reported a Scopus HTTP 400, but the saved 20-result JSON array does not preserve a provider-level failure receipt. It is therefore neither a bound Scopus negative nor a universal negative search receipt.",
+      "credit": "HEURISTIC_DISCOVERY_ONLY_PRIMARY_SOURCES_REQUIRE_INDIVIDUAL_REVIEW"
+    },
+    {
+      "path": "benchmarks/nanosheet/spacer_contact_source_v2/si_sinx_fact_pack_v1/search-chemistry-process.json",
+      "sha256": "6a014ce40efd928f44e6ebdcc07b03f8308af705c461334b2e96a9015d8d1ee8",
+      "bytes": 1322142,
+      "credit": "HEURISTIC_DISCOVERY_ONLY_PRIMARY_SOURCES_REQUIRE_INDIVIDUAL_REVIEW"
+    }
+  ],
+  "external_fact_acceptance_contract": {
+    "all_required_before_device_interface_construction": true,
+    "items": [
+      "Versioned CAD/B-rep or metrology surface with units, datum, hash, material solids, incident patch IDs, normals and explicit direct/oxide/gap adjacency.",
+      "Patch-specific Si hkl plus in-plane axis or a crystal-to-CAD transform with provenance and uncertainty.",
+      "Sample-matched Si:N:H:O composition, density and spatial profile with measurement method, calibration and uncertainty.",
+      "Ordered deposition or nitridation, clean, anneal, etch-back, air-break and source/drain epitaxy history with tool parameters.",
+      "Measured or explicitly selected transition/oxide/gap width and roughness definition with spatial resolution and uncertainty.",
+      "Simulation boundary declaration covering periodicity, included/omitted media, surfaces, anchors, charge and electrostatic/electronic reservoirs."
+    ],
+    "admission_rule": "A literature analog may fill a target field only after the project explicitly maps the target process and geometry to that analog. Conflicting branches remain separate; missing values remain UNKNOWN.",
+    "stop_rule": "Until all six items are closed for one mutually consistent branch, do not construct, relax, bend or run a device Si/SiNx interface. A separately authorized METHOD_REPRODUCTION_CONTROL may test workflow only and receives no target-device credit."
+  },
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "observed_evidence": "The current scene is proven to have a channel-spacer gap rather than a Si/SiNx interface; six target fact fields now have explicit status, evidence, acceptance inputs and reject rules. A real GAA process analog constrains deposition and etch-back context but does not resolve the target contact morphology.",
+      "status": "HOLD_NO_REAL_TARGET_ADJACENCY_OR_CONSISTENT_FACT_BRANCH",
+      "largest_uncertainty": "The external target CAD/process/metrology fact pack is absent.",
+      "next_action": "Obtain the six-item external fact pack and admit one internally consistent branch before atomistic construction."
+    },
+    "L2_numerical_executability": {
+      "observed_evidence": "No atomistic engine or model was invoked; there is still no admissible target interface to execute.",
+      "status": "NOT_TESTED_NOT_YET_CONSTRUCTIBLE",
+      "largest_uncertainty": "Target chemistry, geometry and boundary are not frozen.",
+      "next_action": "Keep Si/SiNx device-interface engines stopped until L1 admission and interaction-model resource admission; this does not constrain separately authorized work on other targets."
+    },
+    "L3_physical_credibility": {
+      "observed_evidence": "Primary experimental context constrains one plausible deposition and etch-back route and shows why patch registration matters; one bulk a-Si3N4 coordinate and several atomistic method branches remain non-target controls.",
+      "status": "CONTEXT_ONLY_NO_PROJECT_INTERFACE_LABEL",
+      "largest_uncertainty": "No target-specific composition profile, interface morphology or independent force/adhesion/defect/charge label exists.",
+      "next_action": "After L1, bind patch-registered microscopy/composition evidence and one independent planar discriminator."
+    },
+    "L4_decision_usability": {
+      "observed_evidence": "The fact pack supports a concrete data request and rejects six unsafe defaults: synthetic contact, assumed Si(001), H/O-free bulk transfer, mixed process recipes, invented transition width and inherited boundary conditions.",
+      "status": "USABLE_FOR_SOURCE_REQUEST_AND_STOP_DECISION_ONLY",
+      "largest_uncertainty": "No spacer thickness, reliability, curvature or device-performance decision is supported.",
+      "next_action": "Use the acceptance contract to collect the target files; do not spend remote compute on an invented interface."
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "authorization": "User 2026-11-16: start the two construction/boundary controls and convergence of three slabs, original thresholds unchanged; no further scientific branches.",
+  "order": [
+    "control-a-no-registration",
+    "control-b-extended-contact-boundary",
+    "slab_s1_si3n4_unconditioned",
+    "slab_s2_si3n4_pruned",
+    "slab_s3_si3n4_h_passivated"
+  ],
+  "case_wall_seconds": {
+    "control-a-no-registration": 14400,
+    "control-b-extended-contact-boundary": 14400,
+    "slab_s1_si3n4_unconditioned": 9030,
+    "slab_s2_si3n4_pruned": 9030,
+    "slab_s3_si3n4_h_passivated": 9030
+  },
+  "queue_wall_seconds": 55980,
+  "upload_files": {
+    "grace_worker.py": {
+      "bytes": 14850,
+      "sha256": "716f3dc1b040c14c95f711ba4d0ef5a32a5f2b86c2a2761d5d47d7f0373a19bf"
+    },
+    "slab_worker.py": {
+      "bytes": 7204,
+      "sha256": "4b80fdd2de94e06088a0e97952ce72f9780c0cb7ce49e740fbf5d4c607c7879b"
+    },
+    "queue_worker.py": {
+      "bytes": 3229,
+      "sha256": "c6a7b3f0edfbc3be3bd8b7d9bad18eaae7315ed482de4479613ac417d8986e33"
+    },
+    "locpot_reader.py": {
+      "bytes": 3109,
+      "sha256": "646510f668b796ee0419673dc809debd6b543cd8ee9d3c3dc48c1f2d097d3324"
+    },
+    "control-a-no-registration/input/candidate.atomic.data": {
+      "bytes": 276670,
+      "sha256": "da94e980279a527dc57ca7039ec773292bce845aef357a6ffeae4481f286e411"
+    },
+    "control-a-no-registration/anchors.include.lmp": {
+      "bytes": 2797,
+      "sha256": "0b6a4a7cb47f355a80a8f393c835747b3932b832bb24741bb3a8d3164b48fb36"
+    },
+    "control-a-no-registration/in_relax.lmp": {
+      "bytes": 1820,
+      "sha256": "596752fdef1ce8e6e874cd37859b580bebd36f83751481e2ce667b6a88a4035a"
+    },
+    "control-a-no-registration/expected.json": {
+      "bytes": 606,
+      "sha256": "ac6fadc006a64831aecc75ea09b513a55ce833fb375b705c1aba2aa787b611c5"
+    },
+    "control-b-extended-contact-boundary/input/candidate.atomic.data": {
+      "bytes": 309800,
+      "sha256": "6554008ad5c7fd2224dab957b133d2ae1f6eac7e3aea6e488653492497e92d6b"
+    },
+    "control-b-extended-contact-boundary/anchors.include.lmp": {
+      "bytes": 2695,
+      "sha256": "e2514dbd7df3a2fe2acfc411258fb0ecabdd16d508f17a68e825b175285c6bfd"
+    },
+    "control-b-extended-contact-boundary/in_relax.lmp": {
+      "bytes": 1820,
+      "sha256": "596752fdef1ce8e6e874cd37859b580bebd36f83751481e2ce667b6a88a4035a"
+    },
+    "control-b-extended-contact-boundary/expected.json": {
+      "bytes": 606,
+      "sha256": "527cbb14e2b5f637c11e6dbdfca55eeb1e1ef829f6fcc3e0dfe049dce2a75738"
+    },
+    "slab_s1_si3n4_unconditioned/POSCAR": {
+      "bytes": 2387,
+      "sha256": "2b78403ebb93cf2270e2f7fbcb59783c0c5f59ae428d9a31f8b54c40049406ee"
+    },
+    "slab_s1_si3n4_unconditioned/INCAR_relax": {
+      "bytes": 352,
+      "sha256": "2c2fcfcb59799b7a70e6fcb5039fba5685d5d106ad946b0854fbfce4d444215c"
+    },
+    "slab_s1_si3n4_unconditioned/INCAR_elec": {
+      "bytes": 516,
+      "sha256": "f57b65b496dafab8f8e4c4c1e71b7dd8ac2e0ce7ce9e4b54dcd279b22b3e90b4"
+    },
+    "slab_s1_si3n4_unconditioned/KPOINTS_relax": {
+      "bytes": 40,
+      "sha256": "a4d6d00aacf8b3d8e9fc808ac4c62f4b767bdbe17c4debecf92c8db2728b6d33"
+    },
+    "slab_s1_si3n4_unconditioned/KPOINTS_elec": {
+      "bytes": 40,
+      "sha256": "5ec53b1531065c2e539aea69ed1451bec542a9296dbe77df7e7c9a7692f20f22"
+    },
+    "slab_s1_si3n4_unconditioned/case.json": {
+      "bytes": 1500,
+      "sha256": "2f9571c17413efe2ab919bc568bca18f0b2ddf5d42551b4f63af10676d4fa76d"
+    },
+    "slab_s2_si3n4_pruned/POSCAR": {
+      "bytes": 2129,
+      "sha256": "cc3fbcf5ae36255c348d467e2ae10e6152ca3950f4927a14a44a43ad9df2a961"
+    },
+    "slab_s2_si3n4_pruned/INCAR_relax": {
+      "bytes": 339,
+      "sha256": "d3c4faf44f9bc69b136f5da544e04fc4ad820c6f452c77abc5feaa417aaaec3a"
+    },
+    "slab_s2_si3n4_pruned/INCAR_elec": {
+      "bytes": 503,
+      "sha256": "8d1ab9f761ebf8837573d9ae0b38880d15eedbf8774c573cc6343502f7262ea2"
+    },
+    "slab_s2_si3n4_pruned/KPOINTS_relax": {
+      "bytes": 40,
+      "sha256": "a4d6d00aacf8b3d8e9fc808ac4c62f4b767bdbe17c4debecf92c8db2728b6d33"
+    },
+    "slab_s2_si3n4_pruned/KPOINTS_elec": {
+      "bytes": 40,
+      "sha256": "5ec53b1531065c2e539aea69ed1451bec542a9296dbe77df7e7c9a7692f20f22"
+    },
+    "slab_s2_si3n4_pruned/case.json": {
+      "bytes": 1486,
+      "sha256": "76ff41506d9d0502afa3d2bf87c3ed8c610f94cfc72f8b692413926f454ba84c"
+    },
+    "slab_s3_si3n4_h_passivated/POSCAR": {
+      "bytes": 3688,
+      "sha256": "014f9accba95a1d6f2e7476dadc230d77abc7fa8df051f627fb5bbc3dc081d0a"
+    },
+    "slab_s3_si3n4_h_passivated/INCAR_relax": {
+      "bytes": 352,
+      "sha256": "bf936eb9284ecdfe99b9d2bf7e0b42489599b63e0c0fc0915a5a25a449ccd6b2"
+    },
+    "slab_s3_si3n4_h_passivated/INCAR_elec": {
+      "bytes": 516,
+      "sha256": "a96c20c1cd67a565e38dde4adeb3e9597b5a2fa1d30373961ddf98e8f43ce472"
+    },
+    "slab_s3_si3n4_h_passivated/KPOINTS_relax": {
+      "bytes": 40,
+      "sha256": "a4d6d00aacf8b3d8e9fc808ac4c62f4b767bdbe17c4debecf92c8db2728b6d33"
+    },
+    "slab_s3_si3n4_h_passivated/KPOINTS_elec": {
+      "bytes": 40,
+      "sha256": "5ec53b1531065c2e539aea69ed1451bec542a9296dbe77df7e7c9a7692f20f22"
+    },
+    "slab_s3_si3n4_h_passivated/case.json": {
+      "bytes": 1507,
+      "sha256": "4a016e183dfc6da7eaff922869b2157c2a808dec2e4444469f68c435a2f619d6"
+    }
+  },
+  "output_bounds": {
+    "remote_cases_bytes": 12392000000,
+    "public_total_bytes": 992000000
+  },
+  "thresholds": {
+    "GRACE_free_max_force_eV_A": 0.05,
+    "DFT_max_force_eV_A": 0.02,
+    "DFT_EDIFF_eV": 1e-06,
+    "original_C3_C4_C5_C6": "Preserved; later calibrated C3 also reported separately, never substituted for original C3; 197 W core and original C6 cohort fixed."
+  },
+  "failure_policy": "Preserve each bounded result; no scientific retries; static only after ionic qualification; no sixth case.",
+  "construction_control_scope": "B changes source/drain continuation only; gate/spacer original anchors retained, no universal boundary convergence claim."
+}

@@ -1,0 +1,235 @@
+{
+  "answer": "The experimental monoclinic-HfO2 and rocksalt-TiN bulk phase sources are now coordinate-admissible. A standalone one-seed a-HfO2 construction can be pre-registered after an engine-reimplementation preflight. Exact interface coordinates and device-stack construction remain inadmissible.",
+  "audited_at_utc": "2026-08-22T10:30:00Z",
+  "coherent_HfO2_TiN_lattice_match": {
+    "PRB_reported_TiN_engineering_strain_to_HfO2_percent": [
+      4.29610046265696,
+      0.9541984732824416
+    ],
+    "PRB_reported_relaxed_rectangles_A": {
+      "HfO2": [
+        15.78,
+        5.29
+      ],
+      "TiN": [
+        15.13,
+        5.24
+      ]
+    },
+    "TiN_engineering_strain_to_HfO2_percent": [
+      2.2572374847859678,
+      -0.5698013772225785
+    ],
+    "experimental_CIF_derived_rectangles_A": {
+      "HfO2": [
+        15.343499999999999,
+        5.1682
+      ],
+      "TiN": [
+        15.004805896778537,
+        5.197817234185903
+      ]
+    },
+    "interpretation": "Independent experimental bulk cells reproduce a low-misfit coherent orientation family. They do not determine the interfacial separation, lateral registry, termination, alternating O/N row coordinates, or relaxed interface.",
+    "repeat_relation": "5 TiN short surface repeats : 3 HfO2 a repeats",
+    "source_relation": "TiN(111) rectangular cell matched to monoclinic-HfO2(001)",
+    "status": "PASS_ORIENTATION_HYPOTHESIS_ONLY"
+  },
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "largest_uncertainty": "No source fixes exact interface registry, termination, mixing width, relaxed coordinates, or curved-device phase/grain ownership.",
+      "next_action": "Run the crystalline Ref.40 potential reimplementation preflight; do not atomize the full gate stack.",
+      "observed_evidence": "Official coordinate-bearing monoclinic-HfO2 and rocksalt-TiN bulk sources are now hash-bound; their experimental cells reproduce the published low-misfit TiN(111)/m-HfO2(001) orientation family.",
+      "status": "BULK_PHASE_SOURCE_GAP_REDUCED_INTERFACES_STILL_BLOCKED"
+    },
+    "L2_numerical_executability": {
+      "largest_uncertainty": "LAMMPS table/Coulomb unit translation and 1500-atom numerical stability are unobserved.",
+      "next_action": "Execute one local 5x5x5 crystalline static/minimization preflight with no response-driven tuning.",
+      "observed_evidence": "The published Ref.40 functional form, parameters, cutoffs, source engine and melt-quench schedule are now recovered, but no project HfO2 run has yet observed them.",
+      "status": "PREPARABLE_NOT_YET_OBSERVED"
+    },
+    "L3_physical_credibility": {
+      "largest_uncertainty": "Whether the reimplemented potential reproduces the source phase and whether any project-generated amorphous seed is physically representative.",
+      "next_action": "Use source structure preservation as the preflight discriminator, then pre-register one standalone aHfO2 seed if it passes.",
+      "observed_evidence": "Experimental bulk diffraction constrains both crystalline phases and literature constrains HfO2 short-range structure; no exact project HfO2 or interface DFT/experimental label exists.",
+      "status": "LITERATURE_BULK_ONLY_NO_INTERFACE_CREDIT"
+    },
+    "L4_decision_usability": {
+      "largest_uncertainty": "No gate-stack, process, bend, reliability, or device decision is supportable.",
+      "next_action": "Consume the sources only in the bounded HfO2 component preflight; keep scene HfO2/TiN placeholders non-numerical.",
+      "observed_evidence": "The audit now distinguishes usable bulk phase sources from unusable interface coordinates and excludes HZO as a silent HfO2 substitute.",
+      "status": "USABLE_TO_START_A_COMPONENT_PREFLIGHT_ONLY"
+    }
+  },
+  "interface_admission": {
+    "HfO2_TiN": {
+      "reason": "PRB 74, 195304 supplies TiN(111)/m-HfO2(001), approximate coherent dimensions and stoichiometry variants, but no coordinate table; the authors explicitly characterize their atomic configuration as largely arbitrary and trend-only.",
+      "status": "NOT_ADMITTED"
+    },
+    "SiO2_HfO2": {
+      "reason": "A staged preparation hypothesis exists, but no exact source coordinates or complete deterministic construction contract exists.",
+      "status": "NOT_ADMITTED"
+    },
+    "full_device_gate_stack": {
+      "reason": "Bulk source structures do not resolve curved-device orientation, grains, interfaces, terminations, or process state.",
+      "status": "NOT_ADMITTED"
+    }
+  },
+  "next_smallest_falsifiable_experiment": {
+    "failure_action": "stop the aHfO2 route and diagnose the potential translation; do not tune against an amorphous response",
+    "id": "ref40_m_hfo2_lammps_reimplementation_preflight_v1",
+    "question": "Does a source-bound LAMMPS implementation of the published Ref.40 potential remain finite and preserve the experimental monoclinic-HfO2 phase before any melt-quench is attempted?",
+    "scope": "one fully occupied 5x5x5 Pathak combined-cell supercell, fixed potential parameters, static/minimization preflight only",
+    "success_credit": "ENGINE_REIMPLEMENTATION_PREFLIGHT_ONLY",
+    "why_first": "It can falsify the engine/unit/potential translation cheaply before spending 430,000 MD steps on one amorphous seed."
+  },
+  "nonconsumable_retrievals": [
+    {
+      "artifact": "benchmarks/nanosheet/gate_stack_source_v2/papers/prapplied-2019/arxiv_2508.17781.pdf",
+      "reason": "paper-fetch DOI query misresolved to an unrelated black-hole paper",
+      "sha256": "b06e87d10ff9328ffaca4d71704faf1945f369cdc306846178acd3e282f11306"
+    },
+    {
+      "artifact": "benchmarks/nanosheet/gate_stack_source_v2/papers/jap-2022/doi_10.48550_arxiv.2404.15825.pdf",
+      "reason": "paper-fetch DOI query misresolved to a different HZO FeFET paper",
+      "sha256": "d8c8f788fccc4c4b97e50386b5a22808b6b5406163c12df3c01db7367ed63e21"
+    },
+    {
+      "artifact": "benchmarks/nanosheet/gate_stack_source_v2/retrieval-failures/hfo2-monoclinic-pathak-2020-cloudflare.html",
+      "reason": "Cloudflare HTML response, not a CIF; the valid CIF was recovered from scripts.iucr.org",
+      "sha256": "beddf199c84c265d162799bf494f3f4f66a2d10d24547a71ebe062834ae6b94a"
+    }
+  ],
+  "question": "Do newly recovered primary sources admit reproducible HfO2 and TiN bulk phases, amorphous HfO2, and the SiO2/HfO2 or HfO2/TiN interfaces?",
+  "recovered_ref40_interaction_model": {
+    "charges_e": {
+      "Hf": 2.4,
+      "O": -1.2
+    },
+    "doi": "10.1088/0965-0393/22/6/065006",
+    "limit": "A LAMMPS implementation is a project reimplementation and must first pass analytic table and crystalline-source checks; it is not DL_POLY byte replay.",
+    "morse_parameters": {
+      "Hf-O": {
+        "C_eVA12": 1.0,
+        "D_eV": 0.324143,
+        "a_A-1": 2.5702,
+        "r0_A": 2.3472
+      },
+      "O-O": {
+        "C_eVA12": 22.0,
+        "D_eV": 0.042395,
+        "a_A-1": 1.3793,
+        "r0_A": 3.6187
+      }
+    },
+    "potential": "partial-charge Coulomb + Morse + C/r^12",
+    "reference_execution": {
+      "PBC": [
+        true,
+        true,
+        true
+      ],
+      "atoms": 1500,
+      "coulomb": "Ewald, 11 A cutoff, 1e-4 accuracy",
+      "engine": "DL_POLY 2.19",
+      "ensemble": "NVT",
+      "replicas_per_density": 3,
+      "schedule": "4000 K for 40 ps; cool 4000 to 300 K over 740 ps; stabilize 300 K for 80 ps",
+      "short_range_cutoff_A": 5.5,
+      "thermostat": "Berendsen",
+      "timestep_ps": 0.002
+    },
+    "status": "SUFFICIENT_TO_PRE_REGISTER_PROJECT_REIMPLEMENTATION",
+    "title": "Molecular dynamics simulation of amorphous HfO2 for resistive RAM applications"
+  },
+  "schema": "bravais-bridge/gate-stack-source-admission-audit@2",
+  "source_inventory": {
+    "HZO_scope_exclusion": {
+      "allowed_use": "separate crystalline termination/ECR control only",
+      "artifact": "benchmarks/nanosheet/gate_stack_source_v2/papers/exact/arxiv_2204.13864.pdf",
+      "reason": "Hf0.5Zr0.5O2 contains Zr and cannot silently replace pure HfO2.",
+      "sha256": "8137b6d56d3f71d0142172519dcc9d7657511ef815f6807a484763262404c8f9",
+      "status": "EXCLUDED_AS_MATERIAL_SUBSTITUTE",
+      "title": "orthorhombic Hf0.5Zr0.5O2/SiO2/Si crystalline interface study"
+    },
+    "crystalline_and_amorphous_Si_SiO2_HfO2_stacks": {
+      "artifact": "benchmarks/nanosheet/gate_stack_source_v2/papers/exact/prapplied_12_064012.pdf",
+      "doi": "10.1103/PhysRevApplied.12.064012",
+      "missing": [
+        "initial and final coordinates and random seed",
+        "enlargement factor and exact cell-z",
+        "Langevin damping/friction and exact fixed-atom masks",
+        "quantitative coordination fractions, cutoffs, RDF tolerances, and mixing-width gates"
+      ],
+      "observed_method": {
+        "crystalline_phases": [
+          "beta-cristobalite SiO2",
+          "monoclinic HfO2"
+        ],
+        "lateral_cell_A": [
+          10.86,
+          10.86
+        ],
+        "orientation": "(001)",
+        "printed_cooling_rate_issue": "The paper prints 9.4 K/s, while 4700 K over 500 ns equals 9.4e9 K/s; this is unresolved and must not be silently corrected.",
+        "program": "QuantumATK 2018.6",
+        "qualitative_aHfO2_checks": {
+          "Hf_coordination": "mainly 6, with some 5 and 7",
+          "O_coordination": "mainly 3, with some 2 and 4",
+          "RDF_peak_A": {
+            "Hf-Hf": 3.5,
+            "Hf-O": 2.1,
+            "O-O": 2.8
+          }
+        },
+        "staged_melt": "make cSi/aSiO2 first; insert crystalline HfO2; melt HfO2 while keeping SiO2 fixed to avoid oxide mixing",
+        "temperature_schedule": "enlarged cell 5000 K for 50 ns; restored cell 5000 K for 50 ns; 5000 to 300 K over 500 ns",
+        "thermostat": "Langevin",
+        "timestep_fs": 1.0
+      },
+      "sha256": "2807723d83a0b98ebded9da64ddacd87addbee615045034de32e9582617abd02",
+      "status": "PASS_METHOD_HYPOTHESIS_FAIL_INDEPENDENT_COORDINATE_REPLAY",
+      "title": "Characterizing the Charge Trapping across Crystalline and Amorphous Si/SiO2/HfO2 Stacks from First-Principle Calculations"
+    },
+    "monoclinic_HfO2": {
+      "Hf_refined_occupancy": 0.9979,
+      "artifact": "benchmarks/nanosheet/gate_stack_source_v2/sources/hfo2-monoclinic-pathak-2020.cif",
+      "asymmetric_sites": 3,
+      "cell_A_deg": {
+        "Z": 4,
+        "a": 5.1145,
+        "alpha": 90.0,
+        "b": 5.1682,
+        "beta": 99.211,
+        "c": 5.29,
+        "gamma": 90.0,
+        "volume_A3": 138.025
+      },
+      "conventional_cell_atoms": 12,
+      "doi": "10.1107/S2053229620013960",
+      "formula": "HfO2",
+      "limit": "A fully occupied ideal HfO2 construction is a declared projection, not a byte-identical experimental occupancy model.",
+      "selected_data_block": "combined",
+      "selection_reason": "joint synchrotron-XRD and neutron refinement at 295 K",
+      "sha256": "d3583544658c4b4d8053a37f8d33100b17a9c29126174ede9796582d01ba63d4",
+      "space_group": "P 21/c",
+      "status": "PASS_EXPERIMENTAL_BULK_COORDINATE_SOURCE",
+      "title": "Crystal structure of monoclinic hafnia (HfO2) revisited with synchrotron X-ray, neutron diffraction and first-principles calculations"
+    },
+    "rocksalt_TiN": {
+      "artifact": "benchmarks/nanosheet/gate_stack_source_v2/sources/tin-rocksalt-cod-1011099.cif",
+      "cell_A": 4.244,
+      "cod_id": 1011099,
+      "conventional_cell_atoms": 8,
+      "database": "Crystallography Open Database",
+      "formula": "TiN",
+      "limit": "This is a single-crystal phase source, not a polycrystalline film or an interface model.",
+      "occupancy": 1.0,
+      "sha256": "9396dc26572edf5154f2bc02bc957b3889e368bbc8f8d3b69aaf0f9115ed4b9d",
+      "space_group": "F m -3 m",
+      "status": "PASS_EXPERIMENTAL_BULK_COORDINATE_SOURCE",
+      "title": "An X-ray examination of titanium nitride III"
+    }
+  },
+  "status": "BULK_PHASE_SOURCES_ADMITTED_INTERFACES_NOT_ADMITTED"
+}

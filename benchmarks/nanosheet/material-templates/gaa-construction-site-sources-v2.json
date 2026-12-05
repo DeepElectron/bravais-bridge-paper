@@ -1,0 +1,348 @@
+{
+  "schema": "bravais-bridge/csg-atom-site-sources@1",
+  "sources": [
+    {
+      "basis": [
+        {
+          "fractional_position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "id": "si-000",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "id": "si-011",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "id": "si-111q",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.25,
+            0.75,
+            0.75
+          ],
+          "id": "si-133q",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "id": "si-101",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "id": "si-110",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.75,
+            0.25,
+            0.75
+          ],
+          "id": "si-313q",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.75,
+            0.75,
+            0.25
+          ],
+          "id": "si-331q",
+          "species": "Si"
+        }
+      ],
+      "declared_composition": {
+        "Si": 8
+      },
+      "id": "si-diamond-construction",
+      "parameter_provenance": "Repository-local nanosheet construction constant A0=5.430950 and explicit diamond basis; copied into this hash-bound mapping fixture without physical-phase promotion.",
+      "physical_phase_evidence": false,
+      "reference_lattice_vectors_A": [
+        [
+          5.43095,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.43095,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.43095
+        ]
+      ],
+      "relaxed": false,
+      "source_status": "CONSTRUCTION_TEMPLATE_ONLY"
+    },
+    {
+      "basis": [
+        {
+          "fractional_position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "id": "n-000",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "id": "n-011",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "id": "n-101",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "id": "n-110",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "id": "ti-001",
+          "species": "Ti"
+        },
+        {
+          "fractional_position": [
+            0.0,
+            0.5,
+            0.0
+          ],
+          "id": "ti-010",
+          "species": "Ti"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "id": "ti-100",
+          "species": "Ti"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "id": "ti-111",
+          "species": "Ti"
+        }
+      ],
+      "declared_composition": {
+        "N": 4,
+        "Ti": 4
+      },
+      "id": "tin-rocksalt-construction",
+      "parameter_provenance": "Repository-local TiN construction template with a=4.24 A and explicit rock-salt basis; mapping-only and not relaxed evidence.",
+      "physical_phase_evidence": false,
+      "reference_lattice_vectors_A": [
+        [
+          4.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.24,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.24
+        ]
+      ],
+      "relaxed": false,
+      "source_status": "CONSTRUCTION_TEMPLATE_ONLY"
+    },
+    {
+      "basis": [
+        {
+          "fractional_position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "id": "w-000",
+          "species": "W"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "id": "w-111h",
+          "species": "W"
+        }
+      ],
+      "declared_composition": {
+        "W": 2
+      },
+      "id": "w-bcc-literature-construction-v1",
+      "parameter_provenance": "Conventional two-site bcc W construction template. a=3.1651709263907075 A is derived from the 293.15 K molar-volume benchmark 9.548 +/- 0.002 cm^3/mol using the exact SI Avogadro constant and two atoms per conventional bcc cell; derivation and DOI lineage are frozen in benchmarks/nanosheet/material-templates/bcc-w-construction-parameter-v1.json (sha256 e61f88e46230a6b3e2b4599581c7a389a9f4bc90c7a212e7d44e3872c8edd570). Mapping-only: no orientation, interface, relaxation, MLIP, or decision credit.",
+      "physical_phase_evidence": false,
+      "reference_lattice_vectors_A": [
+        [
+          3.1651709263907075,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.1651709263907075,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.1651709263907075
+        ]
+      ],
+      "relaxed": false,
+      "source_status": "CONSTRUCTION_TEMPLATE_ONLY"
+    },
+    {
+      "basis": [
+        {
+          "fractional_position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "id": "si3n4-n-000",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.0,
+            0.5,
+            0.5
+          ],
+          "id": "si3n4-n-011",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "id": "si3n4-n-101",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "id": "si3n4-n-110",
+          "species": "N"
+        },
+        {
+          "fractional_position": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "id": "si3n4-si-111q",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.25,
+            0.75,
+            0.75
+          ],
+          "id": "si3n4-si-133q",
+          "species": "Si"
+        },
+        {
+          "fractional_position": [
+            0.75,
+            0.25,
+            0.75
+          ],
+          "id": "si3n4-si-313q",
+          "species": "Si"
+        }
+      ],
+      "declared_composition": {
+        "N": 4,
+        "Si": 3
+      },
+      "id": "si3n4-synthetic-mapping",
+      "parameter_provenance": "Synthetic seven-site stoichiometric mapping fixture selected only to exercise Si3N4-labelled spacer ownership; it is not crystalline, amorphous, relaxed, or numerically admissible Si3N4.",
+      "physical_phase_evidence": false,
+      "reference_lattice_vectors_A": [
+        [
+          7.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          7.0
+        ]
+      ],
+      "relaxed": false,
+      "source_status": "SYNTHETIC_MAPPING_FIXTURE"
+    }
+  ]
+}

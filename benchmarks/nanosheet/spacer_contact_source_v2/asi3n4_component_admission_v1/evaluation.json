@@ -1,0 +1,167 @@
+{
+  "archive_audit": {
+    "eligible_xyz_count": 300,
+    "regular_files": 300,
+    "rejected": [],
+    "safe": true,
+    "selected_member": "PBE_struc/PBE_struc_001.xyz"
+  },
+  "decision": {
+    "bulk_component_source": "ADMITTED_ONE_PUBLISHED_PBE_CONFIGURATION",
+    "exact_Si_aSi3N4_interface": "NOT_ADMITTED",
+    "next_action": "Only after preserving this one-coordinate admission, define a separate Pham-style planar Si(100)/a-Si3N4 method-reproduction construction; do not call it an exact paper-coordinate replay.",
+    "reason": "A published amorphous bulk coordinate can replace the synthetic ownership fixture for component work, but it has no Si surface, interface registry, transition region, curvature, or interface force label.",
+    "replace_synthetic_seven_site_fixture": true
+  },
+  "evaluated_at_utc": "2026-08-22T11:45:00Z",
+  "failed_gates": [],
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "largest_uncertainty": "The 300-structure population, spacer surface cut, Si facet, interface chemistry and curvature remain unvalidated.",
+      "next_action": "Keep this artifact as a bulk component source; do not splice it to Si without a new construction contract.",
+      "observed_evidence": "A response-blind selected author-published PBE a-Si3N4 coordinate is identity-, composition-, cell-, clash-, and connectivity-audited.",
+      "status": "ONE_BULK_AMORPHOUS_COMPONENT_SOURCE_ADMITTED"
+    },
+    "L2_numerical_executability": {
+      "largest_uncertainty": "No Si3N4-specific runtime or interface model has been observed in this project.",
+      "next_action": "Defer execution until L1 defines a valid component or interface question.",
+      "observed_evidence": "Published generator inputs were acquired safely but not executed; the selected PBE coordinate itself required no new engine run.",
+      "status": "SOURCE_ARTIFACT_EXECUTABILITY_NOT_TESTED"
+    },
+    "L3_physical_credibility": {
+      "largest_uncertainty": "No independent project DFT replay, population comparison, experiment, or interface label exists.",
+      "next_action": "Do not infer force-model or spacer-interface accuracy from publication provenance alone.",
+      "observed_evidence": "The selected coordinate is an author-published PBE cell-and-geometry optimized structure from a 300-member dataset.",
+      "status": "PUBLISHED_DFT_COORDINATE_PROVENANCE_ONE_CONFIGURATION"
+    },
+    "L4_decision_usability": {
+      "largest_uncertainty": "No spacer, bend, process, reliability, or device decision is enabled.",
+      "next_action": "Use the coordinate only for bounded component/source work.",
+      "observed_evidence": "The old synthetic seven-site Si3N4 ownership fixture now has a concrete published bulk replacement candidate with explicit credit limits.",
+      "status": "USABLE_FOR_BULK_COMPONENT_CONSTRUCTION_ONLY"
+    }
+  },
+  "gate_results": {
+    "archive_identity": true,
+    "archive_population": true,
+    "archive_safety": true,
+    "catastrophic_geometry": true,
+    "cell": true,
+    "composition": true,
+    "generator_archive_safety": true,
+    "network": true,
+    "selected_file": true
+  },
+  "generator_archive": {
+    "credit": "SOURCE_INPUT_BYTES_ACQUIRED_NOT_EXECUTED",
+    "regular_file_inventory": [
+      "lammps_inputs/data.input",
+      "lammps_inputs/data.table",
+      "lammps_inputs/in.amorph",
+      "lammps_inputs/in.cool",
+      "lammps_inputs/in.melt"
+    ],
+    "safety": {
+      "regular_files": 5,
+      "rejected": [],
+      "safe": true
+    }
+  },
+  "schema": "bravais-bridge/asi3n4-published-component-admission-evaluation@1",
+  "selection": {
+    "rule": "Normalize regular tar member names, retain case-sensitive *.xyz files, sort bytewise by full normalized member name, and select the first. Do not inspect structural metrics before selection.",
+    "selected_bytes": 18243,
+    "selected_member": "PBE_struc/PBE_struc_001.xyz",
+    "selected_path": "benchmarks/nanosheet/spacer_contact_source_v2/asi3n4_component_admission_v1/selected/PBE_struc_001.xyz",
+    "selected_sha256": "1d966ca2a4ad92dd1c1f1275ab192768c09f8c22e142867f1d77da98d9253816"
+  },
+  "source_identity": {
+    "benchmarks/nanosheet/spacer_contact_source_v2/sources/asi3n4-zenodo-18887677/PBE_struc.tar.gz": {
+      "expected": {
+        "bytes": 1839531,
+        "md5": "0c14e33c2dfc4e4a9d6fa3b05a0d306b",
+        "sha256": "05113fe760b1095384e17d57f804792b5d5a88cfa365062ae1749d1d5a2f524b"
+      },
+      "observed": {
+        "bytes": 1839531,
+        "md5": "0c14e33c2dfc4e4a9d6fa3b05a0d306b",
+        "pass": true,
+        "sha256": "05113fe760b1095384e17d57f804792b5d5a88cfa365062ae1749d1d5a2f524b"
+      }
+    },
+    "benchmarks/nanosheet/spacer_contact_source_v2/sources/asi3n4-zenodo-18887677/lammps_inputs.tar.gz": {
+      "expected": {
+        "bytes": 4678873,
+        "md5": "e726aecaac9afb023a48a4de19be2155",
+        "sha256": "1c3e8a53e496b90bb4783cb5bcdc0c6ffb64f371ce62fca0c18660b95d92885a"
+      },
+      "observed": {
+        "bytes": 4678873,
+        "md5": "e726aecaac9afb023a48a4de19be2155",
+        "pass": true,
+        "sha256": "1c3e8a53e496b90bb4783cb5bcdc0c6ffb64f371ce62fca0c18660b95d92885a"
+      }
+    },
+    "benchmarks/nanosheet/spacer_contact_source_v2/sources/asi3n4-zenodo-18887677/record.json": {
+      "expected": {
+        "bytes": 6828,
+        "sha256": "6078454de227853a49c23c3676a83518f5add7b40a511257ecdcda638c39c499"
+      },
+      "observed": {
+        "bytes": 6828,
+        "pass": true,
+        "sha256": "6078454de227853a49c23c3676a83518f5add7b40a511257ecdcda638c39c499"
+      }
+    },
+    "record_metadata": {
+      "conceptdoi": "10.5281/zenodo.8239085",
+      "doi": "10.5281/zenodo.18887677",
+      "id": 18887677,
+      "license": "cc-by-4.0",
+      "pass": true
+    }
+  },
+  "structure": {
+    "PBC": [
+      true,
+      true,
+      true
+    ],
+    "atom_count": 280,
+    "cell_A": [
+      14.760221,
+      14.760221,
+      14.760221
+    ],
+    "composition": {
+      "N": 160,
+      "Si": 120
+    },
+    "metrics": {
+      "Si_N_RDF_peak_estimate_A_0p02_bin": 1.75,
+      "connected_component_count": 1,
+      "coordination_histograms": {
+        "N": {
+          "2": 9,
+          "3": 138,
+          "4": 13
+        },
+        "Si": {
+          "4": 116,
+          "5": 4
+        }
+      },
+      "density_g_cm3": 2.8975869850982385,
+      "duplicate_wrapped_coordinate_rows": 0,
+      "edge_counts": {
+        "N-Si": 484
+      },
+      "largest_connected_component_atoms": 280,
+      "minimum_pair_A": 1.601554439382706,
+      "minimum_pair_species": "N-Si",
+      "neighbor_cutoff_A": 2.25
+    },
+    "periodicity_provenance": "The selected XYZ records ABC cell lengths but no explicit pbc field. Three-dimensional periodicity is inherited from the same published generator archive, whose in.melt, in.cool and in.amorph each declare boundary p p p."
+  },
+  "verdict": "PUBLISHED_PBE_A_SI3N4_COMPONENT_ONE_CONFIGURATION_ADMITTED"
+}

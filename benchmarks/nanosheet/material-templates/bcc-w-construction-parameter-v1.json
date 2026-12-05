@@ -1,0 +1,56 @@
+{
+  "schema": "bravais-bridge/literature-derived-construction-parameter@1",
+  "parameter_id": "bcc-w-293K-conventional-cell-v1",
+  "status": "LITERATURE_DERIVED_CONSTRUCTION_PARAMETER_ONLY",
+  "material": "W",
+  "phase": "bcc",
+  "temperature_K": 293.15,
+  "source_observation": {
+    "quantity": "molar_volume",
+    "value_cm3_per_mol": 9.548,
+    "uncertainty_cm3_per_mol": 0.002,
+    "scope": "benchmark value from a critical analysis of 38 experimental measurements"
+  },
+  "derivation": {
+    "conventional_bcc_atoms_per_cell": 2,
+    "avogadro_constant_per_mol": 6.02214076e+23,
+    "avogadro_constant_status": "EXACT_SI",
+    "formula": "a_A = (2 * V_m_cm3_per_mol * 1e24 / N_A) ** (1/3)",
+    "lattice_parameter_A": 3.1651709263907075,
+    "lower_A_from_volume_minus_uncertainty": 3.164949910334798,
+    "upper_A_from_volume_plus_uncertainty": 3.165391911584918,
+    "symmetric_half_range_A": 0.0002210006250600305
+  },
+  "sources": [
+    {
+      "role": "primary_critical_experimental_assessment",
+      "citation": "J. W. Arblaster, Thermodynamic Properties of Tungsten, Journal of Phase Equilibria and Diffusion 39, 891-907 (2018)",
+      "doi": "10.1007/s11669-018-0689-1"
+    },
+    {
+      "role": "open_equation_of_state_crosscheck_and_reported_benchmark",
+      "citation": "N. V. Kozyrev and V. V. Gordeev, Thermodynamic Properties and Equation of State for Tungsten, Crystals 13, 1470 (2023)",
+      "doi": "10.3390/cryst13101470",
+      "url": "https://www.mdpi.com/2073-4352/13/10/1470"
+    }
+  ],
+  "search_receipts": [
+    {
+      "path": "benchmarks/nanosheet/bcc-w-literature-search-v1.json",
+      "sha256": "e1f7a7245c30536587b6156f6494434e7faf9b945a3e3762b5cc6df089c4c121"
+    },
+    {
+      "path": "benchmarks/nanosheet/bcc-w-parameter-source-search-v1.json",
+      "sha256": "1aecbd827e7e0bafc70ffb41c0118c54994e66a073c4a47cb2179792928a4841"
+    }
+  ],
+  "credit_limits": {
+    "bulk_phase_topology": "LITERATURE_SUPPORTED_BCC",
+    "construction_parameter": "LITERATURE_DERIVED",
+    "orientation": "NONE",
+    "interface": "NONE",
+    "relaxation": "NONE",
+    "mlip": "NONE",
+    "decision": "NONE"
+  }
+}

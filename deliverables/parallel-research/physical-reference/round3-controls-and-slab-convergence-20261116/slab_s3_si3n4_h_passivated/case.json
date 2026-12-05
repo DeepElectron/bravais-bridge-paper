@@ -1,0 +1,37 @@
+{
+  "source_CONTCAR": {
+    "path": "deliverables/parallel-research/physical-reference/electronic-pdos-dipole-dft-v1/collection/response/cases/slab_s3_si3n4_h_passivated/vasp_relax/CONTCAR",
+    "bytes": 3688,
+    "sha256": "014f9accba95a1d6f2e7476dadc230d77abc7fa8df051f627fb5bbc3dc081d0a"
+  },
+  "source_INCAR_relax": {
+    "path": "deliverables/parallel-research/physical-reference/electronic-pdos-dipole-dft-v1/cases/slab_s3_si3n4_h_passivated/INCAR_relax",
+    "bytes": 351,
+    "sha256": "8b4228054d6a36b5b0903cc14d890b57fe9b70a8d09841c2d5b1f2ec70d21532"
+  },
+  "only_relax_input_change": "NSW 60 -> 180; POSCAR is saved CONTCAR",
+  "force_eV_A": 0.02,
+  "EDIFF_eV": 1e-06,
+  "atoms": 26,
+  "species_order": [
+    "Si",
+    "N",
+    "H"
+  ],
+  "mpi_ranks": 32,
+  "relax_wall_seconds": 7200,
+  "static_wall_seconds": 1800,
+  "whole_seconds": 9030,
+  "remote_bytes_max": 4000000000,
+  "public_bytes_max": 200000000,
+  "restart": "Geometry continuation; original MAGMOM seed; no inherited CHGCAR/WAVECAR, no same magnetic branch claim",
+  "static": "Only after ionic force + required-accuracy + electronic convergence; fresh-density Normal mixer with original final EDIFF, magnetic seed and electronic k mesh; fixed previous DIPOL reference.",
+  "binary_expected": {
+    "bytes": 19978184,
+    "sha256": "ae9c0c2586c4ac6f54a4704be17dc6dfbcddddf3072540793299f949cd97f9b1"
+  },
+  "mpi_expected": {
+    "bytes": 190592,
+    "sha256": "c181f8588baf67bca84ed23683ab56a710ec8819d3e1fc4d148abc56504f39d1"
+  }
+}

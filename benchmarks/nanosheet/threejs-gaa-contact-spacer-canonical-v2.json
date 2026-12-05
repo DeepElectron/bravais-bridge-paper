@@ -1,0 +1,610 @@
+{
+  "cell": {
+    "pbc": [
+      false,
+      false,
+      false
+    ],
+    "vectors_A": [
+      [
+        240.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        160.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        120.0
+      ]
+    ]
+  },
+  "coordinate_frame": {
+    "forward_axis": "+x",
+    "handedness": "right",
+    "up_axis": "+z"
+  },
+  "credit_limits": {
+    "construction": "ANALYTIC_FRONTEND_FIXTURE_WITH_ORDERED_CSG_AND_PARENT_TRS",
+    "decision": "NOT_DECISION_READY",
+    "numerical": "NONE_NO_ATOMS_OR_ENGINE",
+    "physical": "NONE_PLACEHOLDER_DIMENSIONS_AND_MATERIAL_PHASES"
+  },
+  "materials": [
+    {
+      "display": {
+        "base_color_srgb": "#d5d8dc",
+        "metalness": 0.82,
+        "opacity": 1.0,
+        "roughness": 0.28
+      },
+      "id": "contact-material",
+      "physical": {
+        "chemical_formula": "W",
+        "credit": "DECLARED_ROLE_ONLY",
+        "device_role": "SOURCE_DRAIN_AND_GATE_CONTACT",
+        "elements": [
+          "W"
+        ],
+        "material_id": "W",
+        "representation": "GEOMETRIC_PLACEHOLDER"
+      }
+    },
+    {
+      "display": {
+        "base_color_srgb": "#c06c44",
+        "metalness": 0.72,
+        "opacity": 0.62,
+        "roughness": 0.32
+      },
+      "id": "gate-material",
+      "physical": {
+        "chemical_formula": "TiN",
+        "credit": "DECLARED_ROLE_ONLY",
+        "device_role": "GATE_ELECTRODE",
+        "elements": [
+          "Ti",
+          "N"
+        ],
+        "material_id": "TiN",
+        "representation": "GEOMETRIC_PLACEHOLDER"
+      }
+    },
+    {
+      "display": {
+        "base_color_srgb": "#4c78a8",
+        "metalness": 0.0,
+        "opacity": 1.0,
+        "roughness": 0.52
+      },
+      "id": "si-channel-material",
+      "physical": {
+        "chemical_formula": "Si",
+        "credit": "DECLARED_ROLE_ONLY",
+        "device_role": "TWIST_TAPER_CHANNEL",
+        "elements": [
+          "Si"
+        ],
+        "material_id": "Si",
+        "orientation_status": "UNSPECIFIED_FRONTEND_FIXTURE",
+        "representation": "GEOMETRIC_PLACEHOLDER"
+      }
+    },
+    {
+      "display": {
+        "base_color_srgb": "#72b7b2",
+        "metalness": 0.0,
+        "opacity": 0.78,
+        "roughness": 0.46
+      },
+      "id": "spacer-material",
+      "physical": {
+        "chemical_formula": "Si3N4",
+        "credit": "DECLARED_ROLE_ONLY",
+        "device_role": "INNER_SPACER",
+        "elements": [
+          "Si",
+          "N"
+        ],
+        "material_id": "Si3N4",
+        "representation": "GEOMETRIC_PLACEHOLDER"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "geometry": {
+        "axis": "x",
+        "curve_segments": 24,
+        "depth_A": 90.0,
+        "end": {
+          "height_A": 7.0,
+          "width_A": 12.0
+        },
+        "kind": "tapered_capsule",
+        "start": {
+          "height_A": 9.0,
+          "width_A": 17.0
+        },
+        "twist_rad": 0.35
+      },
+      "id": "channel",
+      "kind": "region",
+      "material_id": "si-channel-material",
+      "parent": "device-frame",
+      "semantic": {
+        "physical_role": "CHANNEL_SEMICONDUCTOR",
+        "process_status": "FRONTEND_GEOMETRY_ONLY"
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "kernel": {
+          "evaluation": "ordered_left_fold",
+          "name": "three-bvh-csg",
+          "version": "0.0.18"
+        },
+        "kind": "ordered_csg",
+        "steps": [
+          {
+            "id": "source-frustum",
+            "operation": "base",
+            "primitive": {
+              "axis": "x",
+              "depth_A": 24.0,
+              "end_radius_A": 9.0,
+              "kind": "frustum",
+              "radial_segments": 32,
+              "start_radius_A": 13.0
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                -51.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "id": "drain-frustum",
+            "operation": "union",
+            "primitive": {
+              "axis": "x",
+              "depth_A": 24.0,
+              "end_radius_A": 13.0,
+              "kind": "frustum",
+              "radial_segments": 32,
+              "start_radius_A": 9.0
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                51.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "id": "gate-via",
+            "operation": "union",
+            "primitive": {
+              "axis": "z",
+              "depth_A": 22.0,
+              "kind": "cylinder",
+              "radial_segments": 32,
+              "radius_A": 6.0
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                0.0,
+                0.0,
+                27.0
+              ]
+            }
+          }
+        ]
+      },
+      "id": "contacts",
+      "kind": "region",
+      "material_id": "contact-material",
+      "parent": "contacts-frame",
+      "semantic": {
+        "physical_role": "CONTACTS",
+        "process_status": "FRONTEND_GEOMETRY_ONLY"
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "contacts-frame",
+      "kind": "group",
+      "parent": "device-frame",
+      "transform": {
+        "rotation_rad": [
+          0.04,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "device-frame",
+      "kind": "group",
+      "parent": "gaa-demo-root",
+      "transform": {
+        "rotation_rad": [
+          0.08,
+          -0.12,
+          0.18
+        ],
+        "scale": [
+          1.0,
+          1.05,
+          0.95
+        ],
+        "translation_A": [
+          120.0,
+          80.0,
+          50.0
+        ]
+      }
+    },
+    {
+      "id": "gaa-demo-root",
+      "kind": "group",
+      "parent": null,
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "kernel": {
+          "evaluation": "ordered_left_fold",
+          "name": "three-bvh-csg",
+          "version": "0.0.18"
+        },
+        "kind": "ordered_csg",
+        "steps": [
+          {
+            "id": "gate-outer",
+            "operation": "base",
+            "primitive": {
+              "axis": "x",
+              "curve_segments": 32,
+              "depth_A": 44.0,
+              "height_A": 30.0,
+              "kind": "capsule",
+              "width_A": 38.0
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "id": "gate-inner",
+            "operation": "difference",
+            "primitive": {
+              "axis": "x",
+              "curve_segments": 32,
+              "depth_A": 54.0,
+              "height_A": 18.0,
+              "kind": "capsule",
+              "width_A": 26.0
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "id": "gate-window",
+            "operation": "intersection",
+            "primitive": {
+              "kind": "box",
+              "size_A": [
+                32.0,
+                52.0,
+                46.0
+              ]
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "id": "gate-riser",
+            "operation": "union",
+            "primitive": {
+              "kind": "box",
+              "size_A": [
+                18.0,
+                14.0,
+                12.0
+              ]
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                0.0,
+                0.0,
+                18.0
+              ]
+            }
+          }
+        ]
+      },
+      "id": "gate",
+      "kind": "region",
+      "material_id": "gate-material",
+      "parent": "device-frame",
+      "semantic": {
+        "physical_role": "WRAP_GATE_WITH_RISER",
+        "process_status": "FRONTEND_GEOMETRY_ONLY"
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "kernel": {
+          "evaluation": "ordered_left_fold",
+          "name": "three-bvh-csg",
+          "version": "0.0.18"
+        },
+        "kind": "ordered_csg",
+        "steps": [
+          {
+            "id": "left-spacer",
+            "operation": "base",
+            "primitive": {
+              "axis": "x",
+              "kind": "torus",
+              "major_radius_A": 18.0,
+              "radial_segments": 20,
+              "tube_radius_A": 3.5,
+              "tubular_segments": 40
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                -24.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "id": "right-spacer",
+            "operation": "union",
+            "primitive": {
+              "axis": "x",
+              "kind": "torus",
+              "major_radius_A": 18.0,
+              "radial_segments": 20,
+              "tube_radius_A": 3.5,
+              "tubular_segments": 40
+            },
+            "transform": {
+              "rotation_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation_A": [
+                24.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        ]
+      },
+      "id": "spacers",
+      "kind": "region",
+      "material_id": "spacer-material",
+      "parent": "device-frame",
+      "semantic": {
+        "physical_role": "INNER_SPACERS",
+        "process_status": "FRONTEND_GEOMETRY_ONLY"
+      },
+      "transform": {
+        "rotation_rad": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation_A": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "provenance": {
+    "fixture_kind": "COMBINED_GAA_CONTACT_SPACER_FRONTEND",
+    "source_status": "PROGRAMMATIC_DEMONSTRATION_NOT_MEASURED_DEVICE",
+    "use": "EXERCISE_V2_PRIMITIVES_ORDERED_CSG_AND_PARENT_TRS"
+  },
+  "scene_id": "threejs-gaa-contact-spacer-canonical-v2",
+  "schema": "bravais-bridge/threejs-semiconductor-scene@2",
+  "units": {
+    "angle": "radian",
+    "length": "angstrom"
+  }
+}

@@ -1,0 +1,2175 @@
+{
+  "conditioning_policy": "PHASE_SELECTIVE_SPACER_PRUNING_PLUS_SMOOTH_CONTACT_REGISTRATION_AND_OUTER_ANCHORS",
+  "kept_atom_count": 4360,
+  "parent_atom_count": 4441,
+  "pruned_atom_count": 81,
+  "removed_atoms": [
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3740,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0217",
+        -2,
+        -2,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        101.88248423698265,
+        54.415561219440285,
+        47.16260599295896
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3781,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0171",
+        -2,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        101.77612097598015,
+        58.50716727929607,
+        53.243891035550455
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3792,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0219",
+        -2,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.94554303963163,
+        60.959766732720034,
+        51.661820214577205
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3796,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0253",
+        -2,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        98.0472257276252,
+        59.65790434737563,
+        60.65426016245663
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3809,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0037",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        102.48648365897458,
+        74.87951087982304,
+        30.610157029940346
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3837,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0184",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.00405875676263,
+        73.06693723796573,
+        29.74902378274364
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3856,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0275",
+        -2,
+        -1,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.69061241768352,
+        76.92753527777842,
+        29.459718278355094
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3858,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0237",
+        -2,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        100.76127825310962,
+        66.29377660612138,
+        36.3267183402619
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3867,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0056",
+        -2,
+        -1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.11721892391706,
+        74.78705044352328,
+        65.0114816254763
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3885,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0194",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.35244494521366,
+        76.63650683137809,
+        61.58525082990917
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3891,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0212",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.38346283299272,
+        79.26829691277986,
+        62.848664974945486
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3892,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0221",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        93.09059186209043,
+        67.60115399932292,
+        62.922339651720264
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3896,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0240",
+        -2,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        91.78045680687279,
+        71.59723952102752,
+        63.23608884297102
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3919,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0069",
+        -2,
+        0,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        98.74265395473182,
+        81.9206959011877,
+        33.54108730490769
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3926,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0135",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.71937249074793,
+        92.57658267110486,
+        35.266541535284915
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3932,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0177",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        99.89228341416262,
+        83.9870636095591,
+        29.420709297051754
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3938,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0210",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        93.15466973878478,
+        88.88300533246424,
+        33.835089977075064
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3942,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0250",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        100.67455636681791,
+        81.12862735697087,
+        28.496833047663173
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3960,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0048",
+        -2,
+        0,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        91.34275507052938,
+        92.19313576352383,
+        44.162302349860134
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3971,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0145",
+        -2,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        90.94009629436968,
+        94.29322671367218,
+        42.36376583277974
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3981,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0212",
+        -2,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.38346292353867,
+        94.02851784358595,
+        48.08844399344052
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3999,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0025",
+        -2,
+        0,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.69419684988456,
+        91.06252576697004,
+        57.37318506854884
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4037,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0184",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.00405844059345,
+        87.8271583152583,
+        59.26946961791834
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4039,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0199",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        94.93906276985588,
+        86.75127725128779,
+        63.70154946941289
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4041,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0211",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        94.68502710219899,
+        87.23133593110036,
+        56.66816133946673
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4049,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0241",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        94.39138286750546,
+        84.2337875980792,
+        64.68736110712504
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4053,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0261",
+        -2,
+        0,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.3276626957381,
+        80.36322314094967,
+        65.38604057541664
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4060,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0125",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        96.067357381916,
+        96.82763822234699,
+        42.15204682988064
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4061,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0129",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.92796181762641,
+        95.22545257530837,
+        38.865007159327654
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4062,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0133",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.60598529812206,
+        96.7011208920959,
+        48.70715129933999
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4064,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0186",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        90.24002602641013,
+        95.22337434637647,
+        45.52929750294984
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4068,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0277",
+        -2,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        95.79281247137,
+        96.81590482641596,
+        45.47687900624381
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4072,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0269",
+        -2,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        92.09334151821066,
+        96.19623291000678,
+        55.05556809039695
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4085,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0166",
+        1,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.98750436372552,
+        63.62671387740523,
+        58.13736131214511
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4086,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0185",
+        1,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.19864729062294,
+        63.994338600843996,
+        57.87267106855788
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4087,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0231",
+        1,
+        -2,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.18085883343446,
+        64.7645411176701,
+        60.32966620164344
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4111,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0140",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.5968077917646,
+        77.52495666023468,
+        37.59137680416844
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4117,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0180",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.0326388759641,
+        75.35696923363697,
+        39.39279938551996
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4118,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0183",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.3217083470903,
+        70.51220673725811,
+        37.96376908226624
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4122,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0227",
+        1,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        146.48066861329002,
+        68.32974417702924,
+        39.864187518381684
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4144,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0098",
+        1,
+        -1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.61346365691256,
+        65.77654380833279,
+        64.28016281732788
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4147,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0124",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.423042631343,
+        66.61660683433296,
+        58.7146717717418
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4158,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0226",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.90309950731782,
+        71.97341706298978,
+        62.30082834356937
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4160,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0230",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        146.03426317318971,
+        69.07459642213459,
+        57.20020188464031
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4164,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0251",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.57681692636964,
+        67.23830273687933,
+        61.52543899275696
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4166,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0258",
+        1,
+        -1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        147.09030927729162,
+        71.04027024229043,
+        65.02405859011733
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4173,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0040",
+        1,
+        -1,
+        1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        139.01920467804305,
+        78.32898490363635,
+        70.73792914326873
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4179,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0093",
+        1,
+        -1,
+        1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.33587156552875,
+        71.89428594227313,
+        69.91335274896562
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4184,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0157",
+        1,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.79901444790548,
+        75.65532274227294,
+        66.50884739183505
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4204,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0091",
+        1,
+        0,
+        -2
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        145.10127052025732,
+        85.13948098930851,
+        33.08719272199517
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4207,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0135",
+        1,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.00003299737136,
+        92.57658383385403,
+        35.26653833843775
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4240,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0219",
+        1,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.2262068577892,
+        90.4802061853607,
+        36.90159970100659
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4249,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0027",
+        1,
+        0,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.60264308777457,
+        94.17395445784544,
+        64.30528695357546
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4253,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0004",
+        1,
+        0,
+        1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        139.01033130266467,
+        80.9978343914023,
+        72.06329867503766
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4281,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0188",
+        1,
+        0,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.04059469559698,
+        92.64351838186467,
+        69.86192740398752
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4292,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0266",
+        1,
+        0,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.5535428659228,
+        87.30900721117234,
+        68.80177394177291
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4295,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0278",
+        1,
+        0,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.0944101493646,
+        82.74224076973307,
+        68.13926821115646
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4320,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0129",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.20862476602184,
+        95.22544994224683,
+        38.86500691877018
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4325,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0167",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        138.48500246139477,
+        99.12107738309695,
+        44.594048833315355
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4333,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0207",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.11653653120638,
+        99.55330963818922,
+        41.365821931995264
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4341,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0250",
+        1,
+        1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        144.955220731241,
+        95.88885208972184,
+        43.2570537590763
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4359,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0072",
+        1,
+        1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.6399276413657,
+        104.3738389758175,
+        53.27397045102256
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4368,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0122",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.33305286888248,
+        97.64064602043719,
+        64.56205937329551
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4371,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0141",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.93844477933135,
+        100.36438290298109,
+        64.07365928642632
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4373,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0163",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.05944408275218,
+        103.9286311680167,
+        57.17764126964129
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4374,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0165",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.91083538084058,
+        101.32593237568774,
+        59.45702680249311
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4383,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0207",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.11653998772977,
+        99.55329679148848,
+        56.12604535209398
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4385,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0216",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        138.3173654700477,
+        104.51929532063058,
+        60.32731811499962
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4392,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0255",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.83341780707647,
+        100.2098227685302,
+        51.64532186467204
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4393,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0256",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        141.5308791853739,
+        98.76381285486221,
+        59.83511443694345
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4395,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0266",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.55354129496416,
+        102.06922503001125,
+        54.041553851734136
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4398,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0277",
+        1,
+        1,
+        0
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.07347465472267,
+        96.81589981484909,
+        60.23709921801976
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4405,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0214",
+        1,
+        1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        137.27655502278387,
+        98.47764094071192,
+        67.08423446118611
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4421,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0144",
+        2,
+        -1,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        149.78059619885724,
+        68.93776003391602,
+        47.89354425773008
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4439,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 1,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0102",
+        2,
+        0,
+        -1
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        149.55944106103377,
+        80.63084734772598,
+        36.40766782411238
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3864,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0031",
+        -2,
+        -1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        97.1094299564619,
+        75.14536353420895,
+        61.93496409867494
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3943,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0251",
+        -2,
+        0,
+        -2
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        98.29615962240878,
+        81.9985222517147,
+        32.00500808398905
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 3977,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0192",
+        -2,
+        0,
+        -1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        92.13352671482149,
+        93.55305309379091,
+        44.64718471945577
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4078,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0009",
+        1,
+        -2,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        143.71445685307603,
+        65.43500675050052,
+        58.912528964803336
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4194,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0232",
+        1,
+        -1,
+        1
+      ],
+      "species": "N",
+      "type": 3,
+      "unlike_species_only": true,
+      "xyz_A": [
+        140.6596334774626,
+        78.06067714760307,
+        71.58949611031315
+      ]
+    },
+    {
+      "cutoff_A": 2.25,
+      "material": "aSi3N4",
+      "observed_coordination": 1,
+      "original_engine_id": 4354,
+      "reason": "MIN_COORDINATION_PRUNED",
+      "region": "spacers",
+      "required_min_coordination": 2,
+      "round": 2,
+      "source_key": [
+        "aSi3N4",
+        "zenodo-18887677-pbe-struc-001",
+        "pbe-struc-001-0046",
+        1,
+        1,
+        0
+      ],
+      "species": "Si",
+      "type": 1,
+      "unlike_species_only": true,
+      "xyz_A": [
+        142.49198915646463,
+        100.86959560964785,
+        62.52865822082098
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "removed_by_region": {
+        "spacers": 75
+      },
+      "removed_by_species": {
+        "N": 62,
+        "Si": 13
+      },
+      "removed_count": 75,
+      "round": 1
+    },
+    {
+      "removed_by_region": {
+        "spacers": 6
+      },
+      "removed_by_species": {
+        "N": 3,
+        "Si": 3
+      },
+      "removed_count": 6,
+      "round": 2
+    }
+  ],
+  "rules": {
+    "channel": {
+      "cutoff_A": 3.095965953313314,
+      "min_coordination_by_species": {
+        "Si": 0
+      },
+      "rationale": "Preserve 100% of crystalline Si diamond channel sublattice and Si-W contact-clamping neck bonds.",
+      "unlike_species_only": false
+    },
+    "contacts": {
+      "cutoff_A": 2.953144677982493,
+      "min_coordination_by_species": {
+        "W": 0
+      },
+      "rationale": "Preserve 100% of crystalline BCC W sublattice.",
+      "unlike_species_only": false
+    },
+    "gate": {
+      "cutoff_A": 2.5590663761154806,
+      "min_coordination_by_species": {
+        "N": 0,
+        "Ti": 0
+      },
+      "rationale": "Preserve 100% of crystalline rocksalt TiN sublattice and symmetric +Z/-Z inner-bore facets.",
+      "unlike_species_only": true
+    },
+    "spacers": {
+      "cutoff_A": 2.25,
+      "min_coordination_by_species": {
+        "N": 2,
+        "Si": 2
+      },
+      "rationale": "Remove 0/1-coordinated dangling N and Si radicals on torus-clipped a-Si3N4 surfaces (preventing unphysical N2 gas dimerization) while preserving the continuous Si-N network.",
+      "unlike_species_only": true
+    }
+  },
+  "schema": "bravais-bridge/conditioned-termination-and-anchoring@1"
+}

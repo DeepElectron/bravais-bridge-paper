@@ -1,0 +1,273 @@
+{
+  "answer": "Yes through the 2002 Pnma refinement for the ambient B31 bulk phase; the 1951 source establishes phase and lattice provenance but its transformed atomic model is not selected. No exact NiSi/Si interface is admitted.",
+  "audited_at_utc": "2026-08-22T11:25:00Z",
+  "canonical_source": {
+    "Pearson": "oP8",
+    "atoms": {
+      "Ni": 4,
+      "Si": 4
+    },
+    "authors": [
+      "M. Kh. Rabadanov",
+      "M. B. Ataev"
+    ],
+    "cell_A": [
+      5.1752,
+      3.3321,
+      5.6094
+    ],
+    "cod_id": 1532040,
+    "minimum_pair_A": 2.2763715804941618,
+    "path": "benchmarks/nanosheet/spacer_contact_source_v2/sources/nisi-cod-1532040-modern.cif",
+    "phase": "ambient B31 NiSi",
+    "replay_path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-rabadanov-2002-pnma.extxyz",
+    "replay_sha256": "3cd357c1c77a37eac621ea77710d80f1bcc5023b1cc4d7bf0d1a26b127a13573",
+    "sha256": "8776bf1daf29582766f124fdc45e05abad352fd78ded407ada9c24b73c6b735d",
+    "space_group": "Pnma #62",
+    "title": "Atomic structure and enormous anisotropy of thermal expansion in NiSi single crystals. I. Refinement of structure models",
+    "year": 2002
+  },
+  "excluded_substitute": "NiSi2/Si interface models are a different CaF2-type silicide phase and cannot substitute for NiSi/Si without process evidence.",
+  "four_layer_progress": {
+    "L1_construction_accuracy": {
+      "largest_uncertainty": "Real contact morphology, setting-aware orientation, termination and lateral registry remain unspecified.",
+      "next_action": "Run only a bounded 2D coincidence feasibility search; do not hand-pick an interface registry.",
+      "observed_evidence": "The 2002 experimental refinement replays a chemically plausible Pnma oP8 eight-site NiSi cell; the 1951 source independently fixes phase/lattice provenance but its transformed coordinates are explicitly not selected.",
+      "status": "BULK_COMPONENT_SOURCE_ADMITTED_INTERFACE_NOT_ADMITTED"
+    },
+    "L2_numerical_executability": {
+      "largest_uncertainty": "The selected bulk phase and any future interface have no observed engine response.",
+      "next_action": "Defer engine execution until a coincidence branch passes L1.",
+      "observed_evidence": "No NiSi-capable project runtime or interface execution is bound to this construction.",
+      "status": "NOT_TESTED"
+    },
+    "L3_physical_credibility": {
+      "largest_uncertainty": "No exact interface energy, force or structural label exists.",
+      "next_action": "Use DFT only after termination/registry enumeration under a passing geometry branch.",
+      "observed_evidence": "Bulk phase and several morphology-dependent orientation relations are experimentally constrained.",
+      "status": "BULK_AND_ORIENTATION_LITERATURE_ONLY"
+    },
+    "L4_decision_usability": {
+      "largest_uncertainty": "Contact resistance, adhesion, bend and device behavior remain unsupported.",
+      "next_action": "Keep NiSi/Si adjacency conditional in all device claims.",
+      "observed_evidence": "The repository can now replace an unspecified NiSi bulk placeholder with an experimental B31 source while preserving conditional interface status.",
+      "status": "USABLE_FOR_BULK_PHASE_SELECTION_ONLY"
+    }
+  },
+  "historical_source_crosscheck": {
+    "author": "K. Toman",
+    "cell_A": [
+      5.18,
+      3.34,
+      5.62
+    ],
+    "cell_relative_difference_from_1951": [
+      0.0009266409266408537,
+      0.0023652694610777347,
+      0.001886120996441365
+    ],
+    "cod_id": 2310975,
+    "coordinate_comparison": {
+      "fractional_RMS": 0.27164926338939327,
+      "fractional_max": 0.384151358191013,
+      "mapping": [
+        {
+          "element": "Ni",
+          "fractional_torus_distance": 0.0037919124462466227,
+          "modern_fractional": [
+            0.00785,
+            0.25,
+            0.18731
+          ],
+          "toman_fractional": [
+            0.006,
+            0.25,
+            0.184
+          ]
+        },
+        {
+          "element": "Ni",
+          "fractional_torus_distance": 0.003791912446246656,
+          "modern_fractional": [
+            0.49215,
+            0.75,
+            0.68731
+          ],
+          "toman_fractional": [
+            0.494,
+            0.75,
+            0.6839999999999999
+          ]
+        },
+        {
+          "element": "Ni",
+          "fractional_torus_distance": 0.0037919124462466075,
+          "modern_fractional": [
+            0.50785,
+            0.25,
+            0.31269
+          ],
+          "toman_fractional": [
+            0.506,
+            0.25,
+            0.316
+          ]
+        },
+        {
+          "element": "Ni",
+          "fractional_torus_distance": 0.003791912446246656,
+          "modern_fractional": [
+            0.99215,
+            0.75,
+            0.81269
+          ],
+          "toman_fractional": [
+            0.994,
+            0.75,
+            0.8160000000000001
+          ]
+        },
+        {
+          "element": "Si",
+          "fractional_torus_distance": 0.3841513581910129,
+          "modern_fractional": [
+            0.82152,
+            0.75,
+            0.41834
+          ],
+          "toman_fractional": [
+            0.16999999999999998,
+            0.75,
+            0.58
+          ]
+        },
+        {
+          "element": "Si",
+          "fractional_torus_distance": 0.384151358191013,
+          "modern_fractional": [
+            0.67848,
+            0.25,
+            0.91834
+          ],
+          "toman_fractional": [
+            0.33,
+            0.25,
+            0.08
+          ]
+        },
+        {
+          "element": "Si",
+          "fractional_torus_distance": 0.384151358191013,
+          "modern_fractional": [
+            0.32152,
+            0.75,
+            0.08166
+          ],
+          "toman_fractional": [
+            0.6699999999999999,
+            0.75,
+            0.92
+          ]
+        },
+        {
+          "element": "Si",
+          "fractional_torus_distance": 0.3841513581910129,
+          "modern_fractional": [
+            0.17848000000000003,
+            0.25,
+            0.58166
+          ],
+          "toman_fractional": [
+            0.8300000000000001,
+            0.25,
+            0.42
+          ]
+        }
+      ]
+    },
+    "doi": "10.1107/S0365110X51001458",
+    "maximum_cell_relative_difference": 0.0023652694610777347,
+    "minimum_pair_A": 1.6094362878971007,
+    "path": "benchmarks/nanosheet/spacer_contact_source_v2/sources/nisi-cod-2310975-toman-1951.cif",
+    "reason": "The cells differ by at most 0.237%, but the transformed 1951 Si sublattice differs strongly from the 2002 refinement and yields a 1.609 A minimum pair under the COD Pnma model. The modern refinement is therefore the construction coordinate source.",
+    "replay_path": "benchmarks/nanosheet/spacer_contact_source_v2/nisi-toman-1951-pnma.extxyz",
+    "replay_sha256": "48fb159d6e89112b17e8dbd0315c36ec62673b5d4a8c19b28aac60c87a8c6871",
+    "sha256": "180439826b4ccef9e4366ae085ff5307939b7105ce32ecf4ca60b854cd543704",
+    "status": "PASS_PHASE_AND_LATTICE_PROVENANCE_ONLY_COORDINATES_NOT_SELECTED",
+    "title": "The structure of NiSi",
+    "year": 1951
+  },
+  "interface_evidence": {
+    "exact_interface_status": "NOT_ADMITTED",
+    "missing": [
+      "CAD-selected Si facet and process morphology",
+      "unique complete in-plane orientation for planar contact",
+      "Si reconstruction and NiSi termination branch",
+      "absolute interface separation and lateral registry",
+      "machine-readable relaxed interface coordinates"
+    ],
+    "nanowire_branch": {
+      "common_direction": {
+        "Si": "[1-10]Si",
+        "historical_Pbnm": "[1-12]NiSi",
+        "standard_Pnma": "[-1,2,1]NiSi"
+      },
+      "doi": "10.1021/nl071046u",
+      "source_internal_plane_inconsistency": {
+        "literal_orientation_text": {
+          "historical_Pbnm": "(31-1)NiSi",
+          "mismatch_to_Si111_percent_using_aSi_5p431A": -0.8007730372570854,
+          "modern_COD1532040_twice_d_A": 3.110480358199496,
+          "standard_Pnma": "(1,-1,3)NiSi"
+        },
+        "paper_reported_mismatch_percent": 5.62,
+        "rule": "Keep literal-OR and spacing-facet interpretations as separate branches; do not combine the literal plane with the reported mismatch.",
+        "spacing_and_replacement_text": {
+          "historical_Pbnm": "(131)NiSi",
+          "mismatch_to_Si111_percent_using_aSi_5p431A": -5.73892659551789,
+          "modern_COD1532040_twice_d_A": 2.9556401430180608,
+          "standard_Pnma": "(3,1,1)NiSi"
+        }
+      },
+      "status": "MORPHOLOGY_SPECIFIC_OR_WITH_SOURCE_INTERNAL_PLANE_AMBIGUITY_AND_NO_INTERFACE_COORDINATES"
+    },
+    "planar_film": {
+      "doi": "10.1063/1.2937183",
+      "observation": "NiSi {211}/{202} tendencies align to Si {110} through axiotaxy, with epitaxial, axiotaxial and random components.",
+      "status": "ORIENTATION_ENSEMBLE_NOT_UNIQUE_INTERFACE"
+    },
+    "planar_theory_branch": {
+      "bulk_cut_termination": "mixed stoichiometric Ni-Si plane at Pnma y=1/4 or 3/4",
+      "dois": [
+        "10.1103/PhysRevB.84.115323",
+        "10.1016/j.spmi.2016.10.043"
+      ],
+      "orientation": "NiSi(010)/Si(001)",
+      "status": "MODELED_HYPOTHESIS_NO_MACHINE_READABLE_REGISTRY"
+    },
+    "transrotational_14nm_film": {
+      "doi": "10.1107/S0108768105022585",
+      "status": "CONTINUOUSLY_BENT_DOMAINS_NOT_RIGID_SINGLE_ORIENTATION"
+    }
+  },
+  "next_smallest_falsifiable_experiment": {
+    "action": "Before any atomistic registry or DFT, perform a bounded 2D coincidence-lattice Pareto search for the planar (010)/(001) hypothesis and two separately frozen nanowire interpretations (literal orientation plane versus spacing-consistent facet), after explicit Pbnm-to-Pnma conversion.",
+    "failure_meaning": "No small coherent periodic coupon exists inside the frozen atom/strain budget; use a semicoherent, dislocated or axiotaxial model instead.",
+    "id": "nisi_si_2d_coincidence_feasibility_v1",
+    "outputs": [
+      "surface-repeat determinant",
+      "atom count",
+      "two in-plane strains",
+      "shear",
+      "setting transform"
+    ]
+  },
+  "question": "Can the ambient device-relevant NiSi bulk phase be reconstructed from coordinate-bearing primary experimental sources?",
+  "schema": "bravais-bridge/nisi-bulk-source-admission@1",
+  "setting_contract": {
+    "canonical": "standard Pnma: a~5.18, b~3.34, c~5.62 A",
+    "historical_Toman_paper": "nonstandard Pbnm: a~5.62, b~5.18, c~3.34 A",
+    "rule": "Every Miller index and direction must bind its setting transformation before interface construction."
+  },
+  "status": "BULK_NISI_B31_MODERN_EXPERIMENTAL_SOURCE_ADMITTED_TOMAN_COORDINATES_NOT_SELECTED"
+}
